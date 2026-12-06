@@ -1,0 +1,28 @@
+{
+  "power": 0.4,
+  "result": {
+    "id": "touhou_little_maid_spell:soul_book",
+    "count": 1
+  },
+  "entity": "minecraft:item",
+  "group": "altar_recipe",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:book"
+    },
+    {
+      "item": "minecraft:golden_apple"
+    },
+    {
+      "tag": "c:gems/diamond"
+    },
+    {
+      "item": "minecraft:totem_of_undying"
+    },
+    {
+      "item": "minecraft:ghast_tear"
+    }
+  ],
+  "type": "touhou_little_maid:altar_recipe_serializers"
+}

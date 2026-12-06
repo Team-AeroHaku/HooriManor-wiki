@@ -1,0 +1,23 @@
+{
+  "results": [
+    {
+      "id": "minecraft:cactus",
+      "count": 3
+    }
+  ],
+  "input": {
+    "plant": "mio_icif:eatingplant",
+    "min_gain": 8,
+    "max_gain": 15,
+    "type": "mio_icif:crop_seed"
+  },
+  "soil": {
+    "item": "minecraft:sand"
+  },
+  "time": 1440,
+  "render": {
+    "block": "minecraft:cactus",
+    "type": "immersiveengineering:generic"
+  },
+  "type": "immersiveengineering:cloche"
+}

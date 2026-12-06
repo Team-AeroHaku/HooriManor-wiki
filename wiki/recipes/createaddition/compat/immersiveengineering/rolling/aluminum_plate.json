@@ -1,0 +1,14 @@
+{
+  "ingredients": [
+    {
+      "tag": "c:plates/aluminum"
+    }
+  ],
+  "results": [
+    {
+      "id": "immersiveengineering:wire_aluminum",
+      "count": 2
+    }
+  ],
+  "type": "createaddition:rolling"
+}

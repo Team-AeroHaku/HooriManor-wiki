@@ -1,0 +1,23 @@
+{
+  "key": {
+    "c": {
+      "tag": "c:concrete",
+      "amount": 1000,
+      "type": "immersiveengineering:fluid_stack"
+    },
+    "r": {
+      "tag": "c:rods/netherite"
+    }
+  },
+  "pattern": [
+    "rrr",
+    "rcr",
+    "rrr"
+  ],
+  "result": {
+    "id": "immersiveengineering:concrete_reinforced",
+    "count": 4
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

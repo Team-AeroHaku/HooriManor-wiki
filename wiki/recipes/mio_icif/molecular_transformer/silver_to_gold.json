@@ -1,0 +1,17 @@
+{
+  "eu_cost": 500000,
+  "duration": 1,
+  "process": {
+    "kind": "nuclear",
+    "from": "Ag",
+    "to": "Au"
+  },
+  "input": {
+    "tag": "c:ingots/silver"
+  },
+  "result": {
+    "id": "minecraft:gold_ingot",
+    "count": 1
+  },
+  "type": "mio_icif:molecular_transformer"
+}

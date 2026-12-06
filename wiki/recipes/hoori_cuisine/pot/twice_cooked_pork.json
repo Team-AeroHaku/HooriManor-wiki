@@ -1,0 +1,23 @@
+{
+  "result": {
+    "id": "hoori_cuisine:twice_cooked_pork",
+    "count": 1
+  },
+  "experience": 0.35,
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    {
+      "item": "butchery:raw_pork_belly"
+    },
+    {
+      "item": "farmersdelight:cabbage"
+    },
+    {
+      "item": "farmersdelight:onion"
+    },
+    {
+      "item": "butchery:animal_fat"
+    }
+  ],
+  "type": "farmersdelight:cooking"
+}

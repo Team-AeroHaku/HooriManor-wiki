@@ -1,0 +1,14 @@
+{
+  "ingredients": [
+    {
+      "tag": "c:plates/steel"
+    }
+  ],
+  "results": [
+    {
+      "id": "immersiveengineering:wire_steel",
+      "count": 2
+    }
+  ],
+  "type": "createaddition:rolling"
+}

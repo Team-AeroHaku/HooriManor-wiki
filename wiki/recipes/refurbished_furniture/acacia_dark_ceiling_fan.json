@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "refurbished_furniture:acacia_dark_ceiling_fan",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "refurbished_furniture:acacia_light_ceiling_fan"
+    },
+    {
+      "item": "minecraft:black_dye"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

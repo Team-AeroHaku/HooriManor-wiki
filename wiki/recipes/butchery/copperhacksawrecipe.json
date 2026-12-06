@@ -1,0 +1,21 @@
+{
+  "key": {
+    "a": {
+      "item": "minecraft:stick"
+    },
+    "b": {
+      "item": "minecraft:copper_ingot"
+    }
+  },
+  "pattern": [
+    "aaa",
+    "abb"
+  ],
+  "result": {
+    "id": "butchery:copper_hacksaw",
+    "count": 1
+  },
+  "group": "hacksaw",
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,24 @@
+{
+  "key": {
+    "c": {
+      "tag": "c:ingots/copper"
+    },
+    "g": {
+      "item": "immersiveengineering:component_iron"
+    },
+    "i": {
+      "tag": "c:sheetmetals/iron"
+    }
+  },
+  "pattern": [
+    "igi",
+    "gcg",
+    "igi"
+  ],
+  "result": {
+    "id": "immersiveengineering:light_engineering",
+    "count": 4
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

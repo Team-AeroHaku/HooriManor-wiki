@@ -1,0 +1,20 @@
+{
+  "results": [
+    {
+      "id": "farmersdelight:rice_panicle",
+      "count": 2
+    }
+  ],
+  "input": {
+    "item": "farmersdelight:rice"
+  },
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 1000,
+  "render": {
+    "block": "farmersdelight:rice_panicles",
+    "type": "immersiveengineering:crop"
+  },
+  "type": "immersiveengineering:cloche"
+}

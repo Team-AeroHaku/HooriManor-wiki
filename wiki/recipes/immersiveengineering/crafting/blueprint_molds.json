@@ -1,0 +1,28 @@
+{
+  "key": {
+    "P": {
+      "tag": "c:plates/iron"
+    },
+    "d": {
+      "tag": "c:dyes/blue"
+    },
+    "p": {
+      "tag": "c:paper"
+    }
+  },
+  "pattern": [
+    " P ",
+    "ddd",
+    "ppp"
+  ],
+  "result": {
+    "id": "immersiveengineering:blueprint",
+    "count": 1,
+    "components": {
+      "immersiveengineering:blueprint": "molds"
+    }
+  },
+  "show_notification": false,
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

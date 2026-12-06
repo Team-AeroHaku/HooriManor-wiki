@@ -1,0 +1,24 @@
+{
+  "result": {
+    "id": "hoori_cuisine:beef_wellington",
+    "count": 1
+  },
+  "experience": 0.35,
+  "cookingtime": 400,
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    {
+      "item": "minecraft:beef"
+    },
+    {
+      "item": "farmersdelight:wheat_dough"
+    },
+    {
+      "item": "minecraft:brown_mushroom"
+    },
+    {
+      "item": "croptopia:butter"
+    }
+  ],
+  "type": "farmersdelight:cooking"
+}

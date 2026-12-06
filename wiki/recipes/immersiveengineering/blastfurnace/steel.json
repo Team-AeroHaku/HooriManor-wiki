@@ -1,0 +1,13 @@
+{
+  "result": {
+    "tag": "c:ingots/steel"
+  },
+  "input": {
+    "tag": "c:ingots/iron"
+  },
+  "time": 1200,
+  "slag": {
+    "tag": "c:slag"
+  },
+  "type": "immersiveengineering:blast_furnace"
+}

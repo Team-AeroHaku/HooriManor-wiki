@@ -1,0 +1,31 @@
+{
+  "key": {
+    "S": {
+      "tag": "c:casings/titanium"
+    },
+    "P": {
+      "tag": "c:plates/titanium"
+    },
+    "A": {
+      "tag": "c:circuits/advanced"
+    },
+    "M": {
+      "item": "mio_icif:generator/block_drop_generator",
+      "type": "mio_icif:electric"
+    },
+    "C": {
+      "tag": "c:circuits/elite"
+    }
+  },
+  "pattern": [
+    "SPS",
+    "AMA",
+    "SCS"
+  ],
+  "result": {
+    "id": "mio_icif:generator/block_advanced_drop_generator",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

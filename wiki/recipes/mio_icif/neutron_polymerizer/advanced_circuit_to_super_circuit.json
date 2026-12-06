@@ -1,0 +1,17 @@
+{
+  "processingtime": 1500,
+  "energyPerTick": 1536,
+  "process": {
+    "density_to": 2.1,
+    "kind": "structure",
+    "density_from": 1.9
+  },
+  "ingredient": {
+    "tag": "c:circuits/advanced"
+  },
+  "result": {
+    "id": "mio_icif:normal/item_super_circuit",
+    "count": 1
+  },
+  "type": "mio_icif:neutron_polymerizer"
+}

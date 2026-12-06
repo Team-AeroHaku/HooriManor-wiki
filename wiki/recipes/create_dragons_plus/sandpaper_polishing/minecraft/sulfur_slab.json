@@ -1,0 +1,13 @@
+{
+  "ingredients": [
+    {
+      "item": "minecraft:sulfur_slab"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:polished_sulfur_slab"
+    }
+  ],
+  "type": "create:sandpaper_polishing"
+}

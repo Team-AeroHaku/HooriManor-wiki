@@ -1,0 +1,22 @@
+{
+  "results": [
+    {
+      "id": "croptopia:zucchini"
+    },
+    {
+      "id": "croptopia:zucchini_seed"
+    }
+  ],
+  "input": {
+    "item": "croptopia:zucchini_seed"
+  },
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 640,
+  "render": {
+    "block": "croptopia:zucchini_crop",
+    "type": "immersiveengineering:crop"
+  },
+  "type": "immersiveengineering:cloche"
+}

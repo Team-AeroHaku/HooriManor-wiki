@@ -1,0 +1,22 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "hoori_cuisine:crepe",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "farmersdelight:wheat_dough"
+    },
+    {
+      "item": "minecraft:egg"
+    },
+    {
+      "item": "farmersdelight:milk_bottle"
+    },
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

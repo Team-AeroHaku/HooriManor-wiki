@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "pages": 14904,
+  "recipes": 12818,
+  "files": 27725,
+  "itemBindings": 8446,
+  "registryFactPages": 14411,
+  "internalLinks": 15465,
+  "pagesWithAcquisition": 11340,
+  "bundleBytes": 3533046,
+  "bundleHash": "f6b153a9ddec51998de2b68a4aac69577e49409929ce83b9488769f9d3c27fa9",
+  "searchIndexAndQueryMs": 2213,
+  "searchTotalHits": 14904,
+  "sampleTopBrass": "create:item/brass_ingot",
+  "sampleTopSingleCjk": "minecraft:item/iron_ore",
+  "sampleTopCuisine": "hoori_cuisine:item/dongpo_pork",
+  "sampleTopMio": "mio_icif:item/item_iron_lathing_tool",
+  "sampleTopIE": "immersiveengineering:item/arc_furnace",
+  "sampleTopToms": "toms_storage:item/inventory_connector",
+  "sampleTopMaidSpell": "touhou_little_maid_spell:item/dream_cat_crystal",
+  "sampleTopMurasame": "murasame:item/embedded_stone"
+}

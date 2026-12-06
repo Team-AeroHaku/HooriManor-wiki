@@ -1,0 +1,11 @@
+{
+  "result": {
+    "id": "mio_icif:normal/item_hydrant_cell",
+    "count": 1
+  },
+  "ingredient": {
+    "fluid": "minecraft:water",
+    "type": "mio_icif:fluid_cell"
+  },
+  "type": "mio_icif:extractor"
+}

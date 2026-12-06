@@ -1,0 +1,23 @@
+{
+  "group": "fd_dough",
+  "category": "misc",
+  "result": {
+    "id": "farmersdelight:wheat_dough",
+    "count": 3
+  },
+  "ingredients": [
+    {
+      "tag": "c:crops/wheat"
+    },
+    {
+      "tag": "c:crops/wheat"
+    },
+    {
+      "tag": "c:crops/wheat"
+    },
+    {
+      "tag": "c:eggs"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

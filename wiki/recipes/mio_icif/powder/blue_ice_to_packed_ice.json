@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "item": "minecraft:blue_ice"
+  },
+  "result": {
+    "id": "minecraft:packed_ice",
+    "count": 9
+  },
+  "type": "mio_icif:powder"
+}

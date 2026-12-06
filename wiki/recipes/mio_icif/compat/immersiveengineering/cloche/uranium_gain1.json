@@ -1,0 +1,28 @@
+{
+  "results": [
+    {
+      "id": "mio_icif:resource/item_uran_238_small",
+      "count": 3
+    }
+  ],
+  "input": {
+    "plant": "mio_icif:uranium",
+    "min_gain": 8,
+    "max_gain": 15,
+    "type": "mio_icif:crop_seed"
+  },
+  "soil": [
+    {
+      "tag": "c:ores/uranium"
+    },
+    {
+      "tag": "c:storage_blocks/uranium"
+    }
+  ],
+  "time": 1920,
+  "render": {
+    "block": "minecraft:fern",
+    "type": "immersiveengineering:generic"
+  },
+  "type": "immersiveengineering:cloche"
+}

@@ -1,0 +1,13 @@
+{
+  "result": {
+    "basePredicate": {
+      "tag": "c:dusts/nickel"
+    },
+    "count": 2
+  },
+  "input": {
+    "tag": "c:ores/nickel"
+  },
+  "energy": 6000,
+  "type": "immersiveengineering:crusher"
+}

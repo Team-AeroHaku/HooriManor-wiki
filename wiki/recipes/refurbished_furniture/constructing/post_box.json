@@ -1,0 +1,27 @@
+{
+  "materials": [
+    {
+      "ingredient": {
+        "item": "minecraft:iron_ingot"
+      },
+      "count": 10
+    },
+    {
+      "ingredient": {
+        "tag": "minecraft:planks"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:blue_dye"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "id": "refurbished_furniture:post_box",
+    "count": 1
+  },
+  "type": "refurbished_furniture:workbench_constructing"
+}

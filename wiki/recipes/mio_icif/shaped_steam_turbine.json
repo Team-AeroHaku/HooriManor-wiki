@@ -1,0 +1,28 @@
+{
+  "key": {
+    "S": {
+      "tag": "c:casings/steel"
+    },
+    "G": {
+      "item": "mio_icif:generator/block_thermal_generator",
+      "type": "mio_icif:electric"
+    },
+    "E": {
+      "item": "mio_icif:resource/item_motor"
+    },
+    "T": {
+      "item": "mio_icif:normal/item_steam_turbin"
+    }
+  },
+  "pattern": [
+    "SSS",
+    "GET",
+    "SSS"
+  ],
+  "result": {
+    "id": "mio_icif:generator/block_steam_turbine",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

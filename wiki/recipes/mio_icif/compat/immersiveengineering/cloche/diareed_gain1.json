@@ -1,0 +1,28 @@
+{
+  "results": [
+    {
+      "id": "mio_icif:resource/item_diamond_dust_small"
+    },
+    {
+      "output": {
+        "id": "mio_icif:resource/item_diamond_dust_small"
+      },
+      "chance": 0.5
+    }
+  ],
+  "input": {
+    "plant": "mio_icif:diareed",
+    "min_gain": 8,
+    "max_gain": 15,
+    "type": "mio_icif:crop_seed"
+  },
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 2400,
+  "render": {
+    "block": "minecraft:sugar_cane",
+    "type": "immersiveengineering:generic"
+  },
+  "type": "immersiveengineering:cloche"
+}

@@ -1,0 +1,20 @@
+{
+  "results": [
+    {
+      "id": "minecraft:pitcher_plant"
+    }
+  ],
+  "input": {
+    "item": "minecraft:pitcher_pod"
+  },
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 1200,
+  "render": {
+    "block": "minecraft:pitcher_crop",
+    "doublingAge": 3,
+    "type": "immersiveengineering:doublecrop"
+  },
+  "type": "immersiveengineering:cloche"
+}

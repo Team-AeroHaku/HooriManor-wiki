@@ -1,0 +1,26 @@
+{
+  "key": {
+    "c": {
+      "item": "immersiveengineering:component_iron"
+    },
+    "p": {
+      "item": "immersiveengineering:fluid_pipe"
+    },
+    "r": {
+      "tag": "c:dusts/redstone"
+    },
+    "s": {
+      "tag": "c:rods/iron"
+    }
+  },
+  "pattern": [
+    "pc",
+    "sr"
+  ],
+  "result": {
+    "id": "immersiveengineering:pipe_valve",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

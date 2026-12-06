@@ -1,0 +1,23 @@
+{
+  "results": [
+    {
+      "id": "minecraft:purple_dye",
+      "count": 3
+    }
+  ],
+  "input": {
+    "plant": "mio_icif:tulip",
+    "min_gain": 8,
+    "max_gain": 15,
+    "type": "mio_icif:crop_seed"
+  },
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 800,
+  "render": {
+    "block": "minecraft:allium",
+    "type": "immersiveengineering:generic"
+  },
+  "type": "immersiveengineering:cloche"
+}

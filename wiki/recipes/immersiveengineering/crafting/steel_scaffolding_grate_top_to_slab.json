@@ -1,0 +1,16 @@
+{
+  "key": {
+    "s": {
+      "item": "immersiveengineering:steel_scaffolding_grate_top"
+    }
+  },
+  "pattern": [
+    "sss"
+  ],
+  "result": {
+    "id": "immersiveengineering:slab_steel_scaffolding_grate_top",
+    "count": 6
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

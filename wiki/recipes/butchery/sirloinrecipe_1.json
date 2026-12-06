@@ -1,0 +1,14 @@
+{
+  "result": {
+    "id": "butchery:cooked_sirloin_steak",
+    "count": 1
+  },
+  "experience": 0.65,
+  "cookingtime": 240,
+  "group": "beef",
+  "category": "misc",
+  "ingredient": {
+    "item": "butchery:raw_sirloin_steak"
+  },
+  "type": "minecraft:smelting"
+}

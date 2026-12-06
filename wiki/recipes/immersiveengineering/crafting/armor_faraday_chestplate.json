@@ -1,0 +1,18 @@
+{
+  "key": {
+    "x": {
+      "tag": "c:plates/aluminum"
+    }
+  },
+  "pattern": [
+    "x x",
+    "xxx",
+    "xxx"
+  ],
+  "result": {
+    "id": "immersiveengineering:armor_faraday_chestplate",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

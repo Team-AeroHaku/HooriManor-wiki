@@ -1,0 +1,27 @@
+{
+  "result": {
+    "id": "hoori_cuisine:mapo_tofu",
+    "count": 1
+  },
+  "experience": 0.35,
+  "cookingtime": 150,
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    {
+      "item": "croptopia:tofu"
+    },
+    {
+      "item": "farmersdelight:minced_beef"
+    },
+    {
+      "item": "croptopia:chile_pepper"
+    },
+    {
+      "item": "croptopia:soy_sauce"
+    },
+    {
+      "item": "farmersdelight:onion"
+    }
+  ],
+  "type": "farmersdelight:cooking"
+}

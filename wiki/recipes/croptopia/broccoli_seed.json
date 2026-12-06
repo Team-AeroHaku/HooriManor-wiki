@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:broccoli_seed",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:broccoli"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

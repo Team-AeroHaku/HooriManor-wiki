@@ -1,0 +1,15 @@
+{
+  "materials": [
+    {
+      "ingredient": {
+        "item": "minecraft:warped_planks"
+      },
+      "count": 2
+    }
+  ],
+  "result": {
+    "id": "refurbished_furniture:warped_cutting_board",
+    "count": 1
+  },
+  "type": "refurbished_furniture:workbench_constructing"
+}

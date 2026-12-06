@@ -1,0 +1,12 @@
+{
+  "result": {
+    "id": "minecraft:white_wool",
+    "count": 1
+  },
+  "processingtime": 100,
+  "energypertick": 10,
+  "ingredient": {
+    "tag": "minecraft:wool"
+  },
+  "type": "mio_icif:extractor"
+}

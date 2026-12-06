@@ -1,0 +1,22 @@
+{
+  "results": [
+    {
+      "id": "croptopia:tea_leaves"
+    },
+    {
+      "id": "croptopia:tea_seed"
+    }
+  ],
+  "input": {
+    "item": "croptopia:tea_seed"
+  },
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 640,
+  "render": {
+    "block": "croptopia:tea_crop",
+    "type": "immersiveengineering:crop"
+  },
+  "type": "immersiveengineering:cloche"
+}

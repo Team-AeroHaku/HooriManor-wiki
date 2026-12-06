@@ -1,0 +1,35 @@
+{
+  "power": 0.5,
+  "result": {
+    "id": "touhou_little_maid:entity_placeholder",
+    "count": 1,
+    "components": {
+      "touhou_little_maid:recipe_id": "spawn_box"
+    }
+  },
+  "entity": "touhou_little_maid:box",
+  "lang": "jei.touhou_little_maid.altar_craft.spawn_box.result",
+  "group": "altar_recipe",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:gems/diamond"
+    },
+    {
+      "tag": "c:gems/lapis"
+    },
+    {
+      "tag": "c:ingots/gold"
+    },
+    {
+      "tag": "c:dusts/redstone"
+    },
+    {
+      "tag": "c:ingots/iron"
+    },
+    {
+      "item": "minecraft:coal"
+    }
+  ],
+  "type": "touhou_little_maid:altar_recipe_serializers"
+}

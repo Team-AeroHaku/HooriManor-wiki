@@ -1,0 +1,21 @@
+{
+  "key": {
+    "B": {
+      "tag": "c:rotor_blades/carbon"
+    },
+    "A": {
+      "tag": "c:shafts/adviron"
+    }
+  },
+  "pattern": [
+    " B ",
+    "BAB",
+    " B "
+  ],
+  "result": {
+    "id": "mio_icif:rotors/item_carbon_rotor",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "refurbished_furniture:brown_toilet",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "refurbished_furniture:wooden_toilets"
+    },
+    {
+      "item": "minecraft:brown_dye"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

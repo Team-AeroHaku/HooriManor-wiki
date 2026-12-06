@@ -1,0 +1,30 @@
+{
+  "result": {
+    "basePredicate": {
+      "tag": "c:dusts/copper"
+    },
+    "count": 2
+  },
+  "input": {
+    "tag": "c:ores/copper"
+  },
+  "energy": 6000,
+  "secondaries": [
+    {
+      "output": {
+        "tag": "c:dusts/gold"
+      },
+      "chance": 0.1,
+      "conditions": [
+        {
+          "value": {
+            "tag": "c:dusts/gold",
+            "type": "neoforge:tag_empty"
+          },
+          "type": "neoforge:not"
+        }
+      ]
+    }
+  ],
+  "type": "immersiveengineering:crusher"
+}

@@ -1,0 +1,14 @@
+{
+  "result": {
+    "id": "butchery:cooked_silverfish_chunks",
+    "count": 1
+  },
+  "experience": 1.0,
+  "cookingtime": 100,
+  "group": "silverfish",
+  "category": "misc",
+  "ingredient": {
+    "item": "butchery:raw_silverfish_chunks"
+  },
+  "type": "minecraft:smoking"
+}

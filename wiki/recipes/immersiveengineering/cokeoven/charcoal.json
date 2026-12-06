@@ -1,0 +1,14 @@
+{
+  "result": {
+    "id": "minecraft:charcoal"
+  },
+  "input": {
+    "basePredicate": {
+      "tag": "minecraft:logs_that_burn"
+    },
+    "count": 8
+  },
+  "time": 3000,
+  "creosote": 250,
+  "type": "immersiveengineering:coke_oven"
+}

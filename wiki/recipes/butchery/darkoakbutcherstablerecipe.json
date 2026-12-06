@@ -1,0 +1,25 @@
+{
+  "key": {
+    "a": {
+      "item": "minecraft:stripped_dark_oak_wood"
+    },
+    "b": {
+      "item": "minecraft:dark_oak_planks"
+    },
+    "c": {
+      "item": "minecraft:dark_oak_slab"
+    }
+  },
+  "pattern": [
+    "aaa",
+    "bcb",
+    "b b"
+  ],
+  "result": {
+    "id": "butchery:dark_oak_butchers_table",
+    "count": 1
+  },
+  "group": "butchers_table",
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

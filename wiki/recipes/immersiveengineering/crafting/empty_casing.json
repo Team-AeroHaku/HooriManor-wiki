@@ -1,0 +1,18 @@
+{
+  "key": {
+    "c": {
+      "tag": "c:plates/copper"
+    }
+  },
+  "pattern": [
+    "c c",
+    "c c",
+    " c "
+  ],
+  "result": {
+    "id": "immersiveengineering:empty_casing",
+    "count": 5
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

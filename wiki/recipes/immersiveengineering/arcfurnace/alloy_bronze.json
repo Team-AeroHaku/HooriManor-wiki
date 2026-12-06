@@ -1,0 +1,24 @@
+{
+  "results": [
+    {
+      "basePredicate": {
+        "tag": "c:ingots/bronze"
+      },
+      "count": 4
+    }
+  ],
+  "time": 100,
+  "energy": 51200,
+  "input": {
+    "basePredicate": {
+      "tag": "c:ingots/copper"
+    },
+    "count": 3
+  },
+  "additives": [
+    {
+      "tag": "c:ingots/tin"
+    }
+  ],
+  "type": "immersiveengineering:arc_furnace"
+}

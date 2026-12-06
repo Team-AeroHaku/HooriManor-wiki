@@ -1,0 +1,25 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "hoori_cuisine:black_forest_cake_platter",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "hoori_cuisine:black_forest_cake"
+    },
+    {
+      "item": "hoori_cuisine:black_forest_cake"
+    },
+    {
+      "item": "hoori_cuisine:black_forest_cake"
+    },
+    {
+      "item": "hoori_cuisine:black_forest_cake"
+    },
+    {
+      "item": "hoori_cuisine:wooden_plate"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,22 @@
+{
+  "results": [
+    {
+      "id": "minecraft:yellow_dye",
+      "count": 6
+    }
+  ],
+  "input": {
+    "plant": "mio_icif:dandelion",
+    "min_gain": 24,
+    "type": "mio_icif:crop_seed"
+  },
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 640,
+  "render": {
+    "block": "minecraft:dandelion",
+    "type": "immersiveengineering:generic"
+  },
+  "type": "immersiveengineering:cloche"
+}

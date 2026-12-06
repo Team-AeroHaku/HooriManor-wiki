@@ -1,0 +1,24 @@
+{
+  "key": {
+    "G": {
+      "item": "minecraft:glass"
+    },
+    "R": {
+      "tag": "c:dusts/silver"
+    },
+    "D": {
+      "tag": "c:dusts/energium"
+    }
+  },
+  "pattern": [
+    "GGG",
+    "DRD",
+    "GGG"
+  ],
+  "result": {
+    "id": "mio_icif:wiring/cable/block_glass_cable",
+    "count": 6
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

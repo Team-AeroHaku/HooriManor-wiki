@@ -1,0 +1,14 @@
+{
+  "result": {
+    "basePredicate": {
+      "tag": "c:rods/electrum"
+    },
+    "count": 2
+  },
+  "input": {
+    "tag": "c:ingots/electrum"
+  },
+  "mold": "immersiveengineering:mold_rod",
+  "energy": 2400,
+  "type": "immersiveengineering:metal_press"
+}

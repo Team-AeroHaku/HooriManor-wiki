@@ -1,0 +1,28 @@
+{
+  "key": {
+    "G": {
+      "tag": "c:plates/titanium"
+    },
+    "C": {
+      "tag": "c:circuits/advanced"
+    },
+    "T": {
+      "item": "minecraft:bucket"
+    },
+    "M": {
+      "item": "mio_icif:oilrig/block_oil_rig_base",
+      "type": "mio_icif:electric"
+    }
+  },
+  "pattern": [
+    "GCG",
+    "TMT",
+    "GCG"
+  ],
+  "result": {
+    "id": "mio_icif:oilrig/block_oil_rig_output",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

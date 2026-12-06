@@ -1,0 +1,16 @@
+{
+  "ingredients": [
+    {
+      "item": "immersiveengineering:concrete"
+    },
+    {
+      "tag": "c:plates/lead"
+    }
+  ],
+  "results": [
+    {
+      "id": "immersiveengineering:concrete_leaded"
+    }
+  ],
+  "type": "create:item_application"
+}

@@ -1,0 +1,31 @@
+{
+  "power": 0.15,
+  "result": {
+    "id": "touhou_little_maid_spell:sliver_cercis",
+    "count": 1
+  },
+  "entity": "minecraft:item",
+  "group": "altar_recipe",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:amethyst_shard"
+    },
+    {
+      "tag": "c:ingots/iron"
+    },
+    {
+      "item": "minecraft:sweet_berries"
+    },
+    {
+      "item": "minecraft:nether_star"
+    },
+    {
+      "item": "minecraft:pufferfish"
+    },
+    {
+      "tag": "c:ingots/iron"
+    }
+  ],
+  "type": "touhou_little_maid:altar_recipe_serializers"
+}

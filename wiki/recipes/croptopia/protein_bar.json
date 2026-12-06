@@ -1,0 +1,28 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:protein_bar",
+    "count": 3
+  },
+  "ingredients": [
+    {
+      "tag": "c:nuts"
+    },
+    {
+      "tag": "c:nuts"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "tag": "c:caramel"
+    },
+    {
+      "tag": "c:chocolates"
+    },
+    {
+      "tag": "c:salts"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,21 @@
+{
+  "key": {
+    "S": {
+      "tag": "c:ingots/iridium"
+    },
+    "A": {
+      "tag": "c:plates/niobium_titanium"
+    }
+  },
+  "pattern": [
+    "ASA",
+    "ASA",
+    "ASA"
+  ],
+  "result": {
+    "id": "mio_icif:resource/item_super_iridium_alloy",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

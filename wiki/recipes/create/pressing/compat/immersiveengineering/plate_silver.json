@@ -1,0 +1,13 @@
+{
+  "ingredients": [
+    {
+      "tag": "c:ingots/silver"
+    }
+  ],
+  "results": [
+    {
+      "id": "immersiveengineering:plate_silver"
+    }
+  ],
+  "type": "create:pressing"
+}

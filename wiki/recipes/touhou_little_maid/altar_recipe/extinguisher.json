@@ -1,0 +1,32 @@
+{
+  "power": 0.2,
+  "result": {
+    "id": "touhou_little_maid:extinguisher",
+    "count": 1
+  },
+  "entity": "minecraft:item",
+  "lang": "jei.touhou_little_maid.altar_craft.item_craft.result",
+  "group": "altar_recipe",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:clay_ball"
+    },
+    {
+      "item": "minecraft:clay_ball"
+    },
+    {
+      "item": "minecraft:clay_ball"
+    },
+    {
+      "item": "minecraft:clay_ball"
+    },
+    {
+      "tag": "c:dyes/orange"
+    },
+    {
+      "tag": "c:dyes/red"
+    }
+  ],
+  "type": "touhou_little_maid:altar_recipe_serializers"
+}

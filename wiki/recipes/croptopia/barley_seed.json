@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:barley_seed",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:barley"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

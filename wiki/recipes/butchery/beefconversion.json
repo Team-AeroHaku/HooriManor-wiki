@@ -1,0 +1,16 @@
+{
+  "key": {
+    "a": {
+      "tag": "butchery:raw_beef"
+    }
+  },
+  "pattern": [
+    "a"
+  ],
+  "result": {
+    "id": "minecraft:beef",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

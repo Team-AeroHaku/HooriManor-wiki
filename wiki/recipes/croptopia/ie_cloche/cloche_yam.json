@@ -1,0 +1,22 @@
+{
+  "results": [
+    {
+      "id": "croptopia:yam"
+    },
+    {
+      "id": "croptopia:yam_seed"
+    }
+  ],
+  "input": {
+    "item": "croptopia:yam_seed"
+  },
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 640,
+  "render": {
+    "block": "croptopia:yam_crop",
+    "type": "immersiveengineering:crop"
+  },
+  "type": "immersiveengineering:cloche"
+}

@@ -1,0 +1,31 @@
+{
+  "key": {
+    "B": {
+      "items": [
+        "slashblade:slashblade"
+      ],
+      "request": {
+        "refine": 10,
+        "name": "slashblade:sabigatana",
+        "proud_soul": 1000,
+        "kill": 100
+      },
+      "type": "slashblade:blade"
+    },
+    "P": {
+      "item": "slashblade:proudsoul_sphere"
+    }
+  },
+  "pattern": [
+    "  P",
+    " B ",
+    "P  "
+  ],
+  "result": {
+    "id": "slashblade:slashblade",
+    "count": 1
+  },
+  "blade": "slashblade:doutanuki",
+  "category": "equipment",
+  "type": "slashblade:shaped_blade"
+}

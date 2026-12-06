@@ -1,0 +1,12 @@
+{
+  "result": {
+    "id": "mio_icif:normal/item_tin_empty_can",
+    "count": 1
+  },
+  "processingtime": 50,
+  "energypertick": 5,
+  "ingredient": {
+    "item": "mio_icif:normal/item_tin_filled_can"
+  },
+  "type": "mio_icif:extractor"
+}

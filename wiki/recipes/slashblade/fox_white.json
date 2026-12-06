@@ -1,0 +1,48 @@
+{
+  "key": {
+    "B": {
+      "item": "minecraft:blaze_powder"
+    },
+    "C": {
+      "items": [
+        "slashblade:slashblade"
+      ],
+      "request": {
+        "enchantments": [
+          {
+            "id": "minecraft:looting"
+          }
+        ],
+        "name": "slashblade:ruby"
+      },
+      "type": "slashblade:blade"
+    },
+    "E": {
+      "tag": "c:obsidians"
+    },
+    "F": {
+      "tag": "c:feathers"
+    },
+    "Q": {
+      "item": "minecraft:quartz_block"
+    },
+    "S": {
+      "item": "slashblade:proudsoul_crystal"
+    },
+    "W": {
+      "tag": "c:crops/wheat"
+    }
+  },
+  "pattern": [
+    " EF",
+    "BCS",
+    "WQ "
+  ],
+  "result": {
+    "id": "slashblade:slashblade",
+    "count": 1
+  },
+  "blade": "slashblade:fox_white",
+  "category": "equipment",
+  "type": "slashblade:shaped_blade"
+}

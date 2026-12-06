@@ -1,0 +1,17 @@
+{
+  "key": {
+    "s": {
+      "item": "immersiveengineering:slab_clinker_brick"
+    }
+  },
+  "pattern": [
+    "s",
+    "s"
+  ],
+  "result": {
+    "id": "immersiveengineering:clinker_brick",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

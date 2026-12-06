@@ -1,0 +1,24 @@
+{
+  "key": {
+    "g": {
+      "item": "immersiveengineering:wooden_grip"
+    },
+    "h": {
+      "item": "immersiveengineering:heavy_engineering"
+    },
+    "r": {
+      "tag": "c:rods/steel"
+    }
+  },
+  "pattern": [
+    "  g",
+    "rhg",
+    "r  "
+  ],
+  "result": {
+    "id": "immersiveengineering:buzzsaw",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

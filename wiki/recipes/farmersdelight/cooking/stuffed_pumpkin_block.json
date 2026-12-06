@@ -1,0 +1,40 @@
+{
+  "result": {
+    "id": "farmersdelight:stuffed_pumpkin_block",
+    "count": 1
+  },
+  "container": {
+    "id": "minecraft:pumpkin",
+    "count": 1
+  },
+  "experience": 2.0,
+  "cookingtime": 400,
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    {
+      "tag": "c:crops/rice"
+    },
+    {
+      "tag": "c:crops/onion"
+    },
+    {
+      "item": "minecraft:brown_mushroom"
+    },
+    {
+      "tag": "c:crops/potato"
+    },
+    {
+      "tag": "c:foods/berry"
+    },
+    {
+      "base": {
+        "tag": "c:foods/vegetable"
+      },
+      "subtracted": {
+        "item": "minecraft:melon_slice"
+      },
+      "type": "neoforge:difference"
+    }
+  ],
+  "type": "farmersdelight:cooking"
+}

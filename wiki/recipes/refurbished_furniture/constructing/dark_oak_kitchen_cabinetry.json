@@ -1,0 +1,21 @@
+{
+  "materials": [
+    {
+      "ingredient": {
+        "item": "minecraft:dark_oak_planks"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:white_dye"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "id": "refurbished_furniture:dark_oak_kitchen_cabinetry",
+    "count": 1
+  },
+  "type": "refurbished_furniture:workbench_constructing"
+}

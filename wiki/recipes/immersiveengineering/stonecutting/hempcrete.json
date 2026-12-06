@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "item": "immersiveengineering:hempcrete_pillar"
+  },
+  "result": {
+    "id": "immersiveengineering:hempcrete",
+    "count": 1
+  },
+  "type": "minecraft:stonecutting"
+}

@@ -1,0 +1,24 @@
+{
+  "key": {
+    "d": {
+      "tag": "c:dyes/red"
+    },
+    "i": {
+      "tag": "c:plates/steel"
+    },
+    "p": {
+      "item": "immersiveengineering:fluid_pipe"
+    }
+  },
+  "pattern": [
+    "pi ",
+    "idi",
+    " id"
+  ],
+  "result": {
+    "id": "immersiveengineering:toolupgrade_drill_capacity",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

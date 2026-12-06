@@ -1,0 +1,13 @@
+{
+  "result": {
+    "id": "immersiveengineering:ingot_aluminum",
+    "count": 1
+  },
+  "experience": 0.0,
+  "cookingtime": 200,
+  "category": "misc",
+  "ingredient": {
+    "item": "immersiveengineering:dust_aluminum"
+  },
+  "type": "minecraft:smelting"
+}

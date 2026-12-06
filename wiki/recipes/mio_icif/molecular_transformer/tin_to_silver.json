@@ -1,0 +1,17 @@
+{
+  "eu_cost": 500000,
+  "duration": 1,
+  "process": {
+    "kind": "nuclear",
+    "from": "Sn",
+    "to": "Ag"
+  },
+  "input": {
+    "tag": "c:ingots/tin"
+  },
+  "result": {
+    "id": "mio_icif:resource/item_silver_ingot",
+    "count": 1
+  },
+  "type": "mio_icif:molecular_transformer"
+}

@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "tag": "simplymirrorsplus:mirrors"
+  },
+  "result": {
+    "id": "simplymirrorsplus:mirror",
+    "count": 1
+  },
+  "type": "minecraft:stonecutting"
+}

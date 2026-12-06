@@ -1,0 +1,16 @@
+{
+  "minheat": 1000,
+  "secondaryCount": 1,
+  "primaryResult": {
+    "id": "mio_icif:resource/item_iron_dust_small",
+    "count": 1
+  },
+  "secondaryResult": {
+    "id": "mio_icif:resource/item_tin_dust",
+    "count": 1
+  },
+  "ingredient": {
+    "tag": "c:purified_ores/tin"
+  },
+  "type": "mio_icif:centrifuge"
+}

@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "item": "minecraft:blaze_rod"
+  },
+  "result": {
+    "id": "minecraft:blaze_powder",
+    "count": 5
+  },
+  "type": "mio_icif:powder"
+}

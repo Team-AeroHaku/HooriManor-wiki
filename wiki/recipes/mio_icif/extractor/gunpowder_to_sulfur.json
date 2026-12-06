@@ -1,0 +1,12 @@
+{
+  "result": {
+    "id": "mio_icif:resource/item_sulfur_dust",
+    "count": 1
+  },
+  "processingtime": 150,
+  "energypertick": 12,
+  "ingredient": {
+    "item": "minecraft:gunpowder"
+  },
+  "type": "mio_icif:extractor"
+}

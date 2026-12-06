@@ -1,0 +1,14 @@
+{
+  "result": {
+    "id": "butchery:cooked_donkey_steak",
+    "count": 1
+  },
+  "experience": 1.0,
+  "cookingtime": 200,
+  "group": "donkey",
+  "category": "misc",
+  "ingredient": {
+    "item": "butchery:raw_donkey_steak"
+  },
+  "type": "minecraft:smelting"
+}

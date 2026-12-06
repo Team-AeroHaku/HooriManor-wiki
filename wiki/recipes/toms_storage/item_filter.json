@@ -1,0 +1,24 @@
+{
+  "key": {
+    "R": {
+      "tag": "c:dusts/redstone"
+    },
+    "W": {
+      "tag": "minecraft:wool"
+    },
+    "S": {
+      "tag": "c:rods/wooden"
+    }
+  },
+  "pattern": [
+    "RSR",
+    "SWS",
+    "RSR"
+  ],
+  "result": {
+    "id": "toms_storage:item_filter",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

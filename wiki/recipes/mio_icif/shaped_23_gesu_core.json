@@ -1,0 +1,34 @@
+{
+  "key": {
+    "F": {
+      "item": "mio_icif:normal/item_field_generator"
+    },
+    "C": {
+      "tag": "c:plates/neutron"
+    },
+    "I": {
+      "item": "mio_icif:wiring/block_gesu_input_iv",
+      "type": "mio_icif:electric"
+    },
+    "O": {
+      "item": "mio_icif:wiring/block_gesu_output_iv",
+      "type": "mio_icif:electric"
+    },
+    "B": {
+      "item": "mio_icif:wiring/block_eesu",
+      "type": "mio_icif:electric"
+    }
+  },
+  "pattern": [
+    "CFC",
+    "IBO",
+    "CFC"
+  ],
+  "result": {
+    "id": "mio_icif:wiring/block_gesu_core",
+    "count": 1
+  },
+  "group": "mio_icif",
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

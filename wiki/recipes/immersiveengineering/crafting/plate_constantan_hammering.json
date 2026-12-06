@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "immersiveengineering:plate_constantan",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:ingots/constantan"
+    },
+    {
+      "item": "immersiveengineering:hammer"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

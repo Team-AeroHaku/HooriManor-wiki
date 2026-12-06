@@ -1,0 +1,17 @@
+{
+  "key": {
+    "s": {
+      "item": "immersiveengineering:slab_sheetmetal_aluminum"
+    }
+  },
+  "pattern": [
+    "s",
+    "s"
+  ],
+  "result": {
+    "id": "immersiveengineering:sheetmetal_aluminum",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

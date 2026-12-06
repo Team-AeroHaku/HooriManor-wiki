@@ -1,0 +1,30 @@
+{
+  "key": {
+    "c": {
+      "item": "immersiveengineering:component_iron"
+    },
+    "e": {
+      "item": "immersiveengineering:component_electronic_adv"
+    },
+    "h": {
+      "item": "immersiveengineering:capacitor_hv"
+    },
+    "i": {
+      "tag": "c:plates/aluminum"
+    },
+    "l": {
+      "item": "immersiveengineering:coil_mv"
+    }
+  },
+  "pattern": [
+    "iii",
+    " l ",
+    "ehc"
+  ],
+  "result": {
+    "id": "immersiveengineering:tesla_coil",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

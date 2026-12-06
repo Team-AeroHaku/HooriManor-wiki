@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "immersiveengineering:wire_copper",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:plates/copper"
+    },
+    {
+      "item": "immersiveengineering:wirecutter"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,14 @@
+{
+  "result": {
+    "id": "butchery:cooked_tbone_steak",
+    "count": 1
+  },
+  "experience": 1.0,
+  "cookingtime": 125,
+  "group": "beef",
+  "category": "misc",
+  "ingredient": {
+    "item": "butchery:raw_tbone_steak"
+  },
+  "type": "minecraft:smoking"
+}

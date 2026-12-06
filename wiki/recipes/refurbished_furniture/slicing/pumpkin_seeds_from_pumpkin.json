@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "item": "minecraft:pumpkin"
+  },
+  "result": {
+    "id": "minecraft:pumpkin_seeds",
+    "count": 5
+  },
+  "type": "refurbished_furniture:cutting_board_slicing"
+}

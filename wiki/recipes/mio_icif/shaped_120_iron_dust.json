@@ -1,0 +1,18 @@
+{
+  "key": {
+    "X": {
+      "tag": "c:dusts/small_iron"
+    }
+  },
+  "pattern": [
+    "XXX",
+    "XXX",
+    "XXX"
+  ],
+  "result": {
+    "id": "mio_icif:resource/item_iron_dust",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,21 @@
+{
+  "key": {
+    "c": {
+      "item": "immersiveengineering:connector_lv"
+    },
+    "r": {
+      "tag": "c:rods/iron"
+    }
+  },
+  "pattern": [
+    "crc",
+    "crc",
+    "crc"
+  ],
+  "result": {
+    "id": "immersiveengineering:toolupgrade_shield_shock",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

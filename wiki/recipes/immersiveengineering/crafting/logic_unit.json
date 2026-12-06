@@ -1,0 +1,21 @@
+{
+  "key": {
+    "t": {
+      "item": "immersiveengineering:electron_tube"
+    },
+    "w": {
+      "item": "immersiveengineering:basic_engineering"
+    }
+  },
+  "pattern": [
+    " t ",
+    "twt",
+    " t "
+  ],
+  "result": {
+    "id": "immersiveengineering:logic_unit",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

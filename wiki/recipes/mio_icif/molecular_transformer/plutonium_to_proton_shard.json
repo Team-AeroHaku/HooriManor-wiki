@@ -1,0 +1,15 @@
+{
+  "eu_cost": 15500000,
+  "duration": 1,
+  "process": {
+    "kind": "exotic"
+  },
+  "input": {
+    "item": "mio_icif:resource/item_plutonium"
+  },
+  "result": {
+    "id": "mio_icif:reactor/item_proton_shard",
+    "count": 1
+  },
+  "type": "mio_icif:molecular_transformer"
+}

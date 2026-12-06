@@ -1,0 +1,20 @@
+{
+  "key": {
+    "S": {
+      "tag": "c:slime_balls"
+    },
+    "P": {
+      "item": "minecraft:piston"
+    }
+  },
+  "pattern": [
+    "S",
+    "P"
+  ],
+  "result": {
+    "id": "minecraft:sticky_piston",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

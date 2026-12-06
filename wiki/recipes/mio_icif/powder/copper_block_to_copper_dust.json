@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "item": "minecraft:copper_block"
+  },
+  "result": {
+    "id": "mio_icif:resource/item_copper_dust",
+    "count": 9
+  },
+  "type": "mio_icif:powder"
+}

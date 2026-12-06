@@ -1,0 +1,34 @@
+{
+  "key": {
+    "E": {
+      "item": "mio_icif:resource/item_heatconductor"
+    },
+    "B": {
+      "item": "mio_icif:normal/item_lithium_battery",
+      "type": "mio_icif:electric"
+    },
+    "G": {
+      "item": "mio_icif:build/block_alloy_glass"
+    },
+    "F": {
+      "fluid": "minecraft:empty",
+      "type": "mio_icif:fluid_cell"
+    },
+    "C": {
+      "tag": "c:circuits/advanced"
+    },
+    "S": {
+      "tag": "c:rubber"
+    }
+  },
+  "pattern": [
+    "EBE",
+    "FGF",
+    "SCS"
+  ],
+  "result": {
+    "id": "mio_icif:armor/item_armor_diving_mask",
+    "count": 1
+  },
+  "type": "mio_icif:charge_carrying"
+}

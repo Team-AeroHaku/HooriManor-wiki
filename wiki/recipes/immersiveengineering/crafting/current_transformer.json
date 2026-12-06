@@ -1,0 +1,27 @@
+{
+  "key": {
+    "b": {
+      "tag": "immersiveengineering:connector_insulator"
+    },
+    "e": {
+      "item": "immersiveengineering:component_electronic"
+    },
+    "i": {
+      "tag": "c:ingots/iron"
+    },
+    "m": {
+      "item": "immersiveengineering:voltmeter"
+    }
+  },
+  "pattern": [
+    " m ",
+    " b ",
+    "iei"
+  ],
+  "result": {
+    "id": "immersiveengineering:current_transformer",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

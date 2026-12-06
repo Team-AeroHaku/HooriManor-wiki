@@ -1,0 +1,18 @@
+{
+  "results": [
+    {
+      "id": "minecraft:chorus_fruit"
+    }
+  ],
+  "input": {
+    "item": "minecraft:chorus_flower"
+  },
+  "soil": {
+    "item": "minecraft:end_stone"
+  },
+  "time": 480,
+  "render": {
+    "type": "immersiveengineering:chorus"
+  },
+  "type": "immersiveengineering:cloche"
+}

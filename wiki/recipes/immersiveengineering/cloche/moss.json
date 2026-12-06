@@ -1,0 +1,19 @@
+{
+  "results": [
+    {
+      "id": "minecraft:moss_block"
+    }
+  ],
+  "input": {
+    "item": "minecraft:moss_block"
+  },
+  "soil": {
+    "tag": "c:cobblestones"
+  },
+  "time": 1200,
+  "render": {
+    "block": "minecraft:moss_carpet",
+    "type": "immersiveengineering:generic"
+  },
+  "type": "immersiveengineering:cloche"
+}

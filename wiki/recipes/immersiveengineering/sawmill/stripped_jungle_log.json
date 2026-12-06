@@ -1,0 +1,22 @@
+{
+  "result": {
+    "id": "minecraft:jungle_planks",
+    "count": 6
+  },
+  "input": [
+    {
+      "item": "minecraft:stripped_jungle_log"
+    },
+    {
+      "item": "minecraft:stripped_jungle_wood"
+    }
+  ],
+  "energy": 800,
+  "strippingSecondaries": [],
+  "secondaryOutputs": [
+    {
+      "tag": "c:dusts/wood"
+    }
+  ],
+  "type": "immersiveengineering:sawmill"
+}

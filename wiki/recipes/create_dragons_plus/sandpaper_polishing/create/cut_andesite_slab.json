@@ -1,0 +1,13 @@
+{
+  "ingredients": [
+    {
+      "item": "create:cut_andesite_slab"
+    }
+  ],
+  "results": [
+    {
+      "id": "create:polished_cut_andesite_slab"
+    }
+  ],
+  "type": "create:sandpaper_polishing"
+}

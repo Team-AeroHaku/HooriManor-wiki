@@ -1,0 +1,14 @@
+{
+  "result": {
+    "id": "butchery:cooked_horse_meat",
+    "count": 1
+  },
+  "experience": 1.0,
+  "cookingtime": 200,
+  "group": "horse",
+  "category": "misc",
+  "ingredient": {
+    "item": "butchery:raw_horse_meat"
+  },
+  "type": "minecraft:smelting"
+}

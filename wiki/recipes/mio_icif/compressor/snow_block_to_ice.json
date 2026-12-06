@@ -1,0 +1,12 @@
+{
+  "processingtime": 100,
+  "energypertick": 5,
+  "ingredient": {
+    "item": "minecraft:snow_block"
+  },
+  "result": {
+    "id": "minecraft:ice",
+    "count": 1
+  },
+  "type": "mio_icif:compressor"
+}

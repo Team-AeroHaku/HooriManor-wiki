@@ -1,0 +1,16 @@
+{
+  "key": {
+    "a": {
+      "tag": "butchery:raw_pork"
+    }
+  },
+  "pattern": [
+    "a"
+  ],
+  "result": {
+    "id": "minecraft:porkchop",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

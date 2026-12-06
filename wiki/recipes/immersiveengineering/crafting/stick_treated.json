@@ -1,0 +1,18 @@
+{
+  "key": {
+    "w": {
+      "tag": "immersiveengineering:treated_wood"
+    }
+  },
+  "pattern": [
+    "w",
+    "w"
+  ],
+  "result": {
+    "id": "immersiveengineering:stick_treated",
+    "count": 4
+  },
+  "group": "sticks",
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

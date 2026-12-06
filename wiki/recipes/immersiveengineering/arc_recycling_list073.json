@@ -1,0 +1,38 @@
+{
+  "results": [
+    {
+      "id": "create:zinc_ingot"
+    },
+    {
+      "basePredicate": {
+        "tag": "c:nuggets/zinc"
+      },
+      "count": 2
+    }
+  ],
+  "time": 100,
+  "energy": 51200,
+  "input": {
+    "item": "minecraft:chain"
+  },
+  "additives": [],
+  "specialRecipeType": "recycling",
+  "type": "immersiveengineering:arc_furnace",
+  "flexwiki_runtime": {
+    "kind": "ie_arc_recycling",
+    "parent_recipe": "immersiveengineering:arc_recycling_list",
+    "native_recipe_id": "immersiveengineering:arc_recycling_list073",
+    "output_basis": "undamaged_input",
+    "damage_scaled": true,
+    "fractional_outputs": [
+      {
+        "item": {
+          "id": "create:zinc_ingot",
+          "count": 1
+        },
+        "amount": 1.2222222222222223
+      }
+    ],
+    "fractional_total": 1
+  }
+}

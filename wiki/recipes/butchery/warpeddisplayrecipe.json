@@ -1,0 +1,27 @@
+{
+  "key": {
+    "a": {
+      "item": "minecraft:iron_ingot"
+    },
+    "b": {
+      "item": "minecraft:glass_pane"
+    },
+    "c": {
+      "tag": "butchery:raw_meat"
+    },
+    "d": {
+      "item": "minecraft:warped_planks"
+    }
+  },
+  "pattern": [
+    "aba",
+    "aca",
+    "ddd"
+  ],
+  "result": {
+    "id": "butchery:warped_butcher_display",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

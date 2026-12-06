@@ -1,0 +1,20 @@
+{
+  "key": {
+    "i": {
+      "tag": "c:ingots/steel"
+    },
+    "s": {
+      "tag": "c:rods/steel"
+    }
+  },
+  "pattern": [
+    "isi",
+    "i i"
+  ],
+  "result": {
+    "id": "immersiveengineering:connector_structural",
+    "count": 8
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

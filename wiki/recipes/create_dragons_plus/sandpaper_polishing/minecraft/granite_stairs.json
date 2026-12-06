@@ -1,0 +1,13 @@
+{
+  "ingredients": [
+    {
+      "item": "minecraft:granite_stairs"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:polished_granite_stairs"
+    }
+  ],
+  "type": "create:sandpaper_polishing"
+}

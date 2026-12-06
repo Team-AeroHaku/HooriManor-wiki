@@ -1,0 +1,14 @@
+{
+  "result": {
+    "id": "butchery:cooked_polar_bear_meat",
+    "count": 1
+  },
+  "experience": 1.0,
+  "cookingtime": 275,
+  "group": "polar_bear",
+  "category": "misc",
+  "ingredient": {
+    "item": "butchery:raw_polar_bear_meat"
+  },
+  "type": "minecraft:smelting"
+}

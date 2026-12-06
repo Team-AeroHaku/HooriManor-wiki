@@ -1,0 +1,33 @@
+{
+  "key": {
+    "B": {
+      "item": "slashblade:slashblade_bamboo"
+    },
+    "D": {
+      "tag": "c:dyes/black"
+    },
+    "E": {
+      "item": "minecraft:egg"
+    },
+    "I": {
+      "tag": "c:ingots/iron"
+    },
+    "P": {
+      "item": "minecraft:paper"
+    },
+    "S": {
+      "tag": "c:strings"
+    }
+  },
+  "pattern": [
+    " EI",
+    "SBD",
+    "PS "
+  ],
+  "result": {
+    "id": "slashblade:slashblade_silverbamboo",
+    "count": 1
+  },
+  "category": "equipment",
+  "type": "slashblade:shaped_blade"
+}

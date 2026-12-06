@@ -1,0 +1,34 @@
+{
+  "key": {
+    "S": {
+      "tag": "c:plates/niobium_titanium"
+    },
+    "B": {
+      "tag": "c:crystals/energy",
+      "type": "mio_icif:electric"
+    },
+    "L": {
+      "item": "mio_icif:normal/item_diamond_lens"
+    },
+    "J": {
+      "tag": "c:ingots/iridium"
+    },
+    "C": {
+      "tag": "c:circuits/elite"
+    },
+    "D": {
+      "item": "mio_icif:item_tool_electric_rifle",
+      "type": "mio_icif:electric"
+    }
+  },
+  "pattern": [
+    "SSB",
+    "LJC",
+    "SSD"
+  ],
+  "result": {
+    "id": "mio_icif:item_tool_advanced_electric_rifle",
+    "count": 1
+  },
+  "type": "mio_icif:charge_carrying"
+}

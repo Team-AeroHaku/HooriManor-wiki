@@ -1,0 +1,19 @@
+{
+  "results": [
+    {
+      "id": "minecraft:glow_berries"
+    }
+  ],
+  "input": {
+    "item": "minecraft:glow_berries"
+  },
+  "soil": {
+    "item": "minecraft:moss_block"
+  },
+  "time": 640,
+  "render": {
+    "block": "minecraft:cave_vines",
+    "type": "immersiveengineering:crop"
+  },
+  "type": "immersiveengineering:cloche"
+}

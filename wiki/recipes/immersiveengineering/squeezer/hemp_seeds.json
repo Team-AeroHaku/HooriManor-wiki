@@ -1,0 +1,11 @@
+{
+  "fluid": {
+    "id": "immersiveengineering:plantoil",
+    "amount": 120
+  },
+  "input": {
+    "item": "immersiveengineering:seed"
+  },
+  "energy": 6400,
+  "type": "immersiveengineering:squeezer"
+}

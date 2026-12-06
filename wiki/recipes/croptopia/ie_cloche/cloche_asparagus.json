@@ -1,0 +1,22 @@
+{
+  "results": [
+    {
+      "id": "croptopia:asparagus"
+    },
+    {
+      "id": "croptopia:asparagus_seed"
+    }
+  ],
+  "input": {
+    "item": "croptopia:asparagus_seed"
+  },
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 640,
+  "render": {
+    "block": "croptopia:asparagus_crop",
+    "type": "immersiveengineering:crop"
+  },
+  "type": "immersiveengineering:cloche"
+}

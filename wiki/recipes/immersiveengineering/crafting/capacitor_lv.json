@@ -1,0 +1,28 @@
+{
+  "key": {
+    "a": {
+      "tag": "c:plates/lead"
+    },
+    "e": {
+      "tag": "c:ingots/copper"
+    },
+    "r": {
+      "tag": "c:redstone_acid",
+      "amount": 1000,
+      "type": "immersiveengineering:fluid_stack"
+    },
+    "w": {
+      "item": "immersiveengineering:basic_engineering"
+    }
+  },
+  "pattern": [
+    "ere",
+    "awa"
+  ],
+  "result": {
+    "id": "immersiveengineering:capacitor_lv",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,13 @@
+{
+  "ingredients": [
+    {
+      "item": "minecraft:exposed_copper_bulb"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:copper_bulb"
+    }
+  ],
+  "type": "create:sandpaper_polishing"
+}

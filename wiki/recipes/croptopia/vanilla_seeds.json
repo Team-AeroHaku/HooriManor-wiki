@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:vanilla_seeds",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:vanilla"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

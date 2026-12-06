@@ -1,0 +1,14 @@
+{
+  "result": {
+    "id": "butchery:cooked_turtle_meat",
+    "count": 1
+  },
+  "experience": 1.0,
+  "cookingtime": 100,
+  "group": "turtle",
+  "category": "misc",
+  "ingredient": {
+    "item": "butchery:raw_turtle_meat"
+  },
+  "type": "minecraft:smoking"
+}

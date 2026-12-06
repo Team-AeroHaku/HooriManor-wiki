@@ -1,0 +1,25 @@
+{
+  "key": {
+    "P": {
+      "tag": "minecraft:planks"
+    },
+    "C": {
+      "item": "mio_icif:wiring/cable/block_tin_cable_1"
+    },
+    "B": {
+      "item": "mio_icif:normal/item_bat_lev0",
+      "type": "mio_icif:electric"
+    }
+  },
+  "pattern": [
+    "PCP",
+    "BBB",
+    "PPP"
+  ],
+  "result": {
+    "id": "mio_icif:wiring/block_bat_box",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

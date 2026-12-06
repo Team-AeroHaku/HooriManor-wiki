@@ -1,0 +1,27 @@
+{
+  "result": {
+    "id": "hoori_cuisine:chili_con_carne",
+    "count": 1
+  },
+  "experience": 0.35,
+  "cookingtime": 250,
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    {
+      "item": "farmersdelight:minced_beef"
+    },
+    {
+      "item": "farmersdelight:tomato"
+    },
+    {
+      "item": "farmersdelight:tomato"
+    },
+    {
+      "item": "farmersdelight:onion"
+    },
+    {
+      "item": "butchery:animal_fat"
+    }
+  ],
+  "type": "farmersdelight:cooking"
+}

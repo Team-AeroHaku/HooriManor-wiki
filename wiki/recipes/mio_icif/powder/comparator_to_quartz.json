@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "item": "minecraft:comparator"
+  },
+  "result": {
+    "id": "minecraft:quartz",
+    "count": 3
+  },
+  "type": "mio_icif:powder"
+}

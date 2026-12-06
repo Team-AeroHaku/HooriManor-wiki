@@ -1,0 +1,26 @@
+{
+  "key": {
+    "1": {
+      "tag": "c:potatoes"
+    },
+    "2": {
+      "item": "croptopia:frying_pan"
+    },
+    "3": {
+      "tag": "c:olive_oils"
+    },
+    "4": {
+      "item": "croptopia:knife"
+    }
+  },
+  "pattern": [
+    "123",
+    " 4 "
+  ],
+  "result": {
+    "id": "croptopia:hashed_brown",
+    "count": 4
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

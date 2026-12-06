@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "minecraft:resin_clump",
+    "count": 9
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:resin_block"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

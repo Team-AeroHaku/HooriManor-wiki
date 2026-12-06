@@ -1,0 +1,23 @@
+{
+  "key": {
+    "c": {
+      "tag": "immersiveengineering:connector_insulator"
+    },
+    "i": {
+      "tag": "c:ingots/copper"
+    },
+    "l": {
+      "item": "minecraft:lever"
+    }
+  },
+  "pattern": [
+    " l ",
+    "cic"
+  ],
+  "result": {
+    "id": "immersiveengineering:breaker_switch",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

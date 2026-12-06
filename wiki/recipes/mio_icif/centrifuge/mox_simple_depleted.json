@@ -1,0 +1,20 @@
+{
+  "secondaryCount": 3,
+  "tertiaryResult": {
+    "id": "mio_icif:resource/item_iron_dust",
+    "count": 1
+  },
+  "tertiaryCount": 1,
+  "primaryResult": {
+    "id": "mio_icif:resource/item_plutonium_small",
+    "count": 1
+  },
+  "secondaryResult": {
+    "id": "mio_icif:resource/item_plutonium",
+    "count": 1
+  },
+  "ingredient": {
+    "item": "mio_icif:reactor/item_reactor_mox_simple_depleted"
+  },
+  "type": "mio_icif:centrifuge"
+}

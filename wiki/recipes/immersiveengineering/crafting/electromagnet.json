@@ -1,0 +1,27 @@
+{
+  "key": {
+    "c": {
+      "item": "immersiveengineering:component_electronic"
+    },
+    "i": {
+      "tag": "c:ingots/iron"
+    },
+    "p": {
+      "tag": "c:rods/steel"
+    },
+    "w": {
+      "item": "immersiveengineering:wirecoil_copper"
+    }
+  },
+  "pattern": [
+    "pcp",
+    "wiw",
+    "pwp"
+  ],
+  "result": {
+    "id": "immersiveengineering:electromagnet",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,18 @@
+{
+  "key": {
+    "s": {
+      "item": "immersiveengineering:treated_wood_packaged"
+    }
+  },
+  "pattern": [
+    "s  ",
+    "ss ",
+    "sss"
+  ],
+  "result": {
+    "id": "immersiveengineering:stairs_treated_wood_packaged",
+    "count": 4
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

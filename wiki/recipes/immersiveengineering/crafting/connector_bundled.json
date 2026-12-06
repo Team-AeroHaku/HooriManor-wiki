@@ -1,0 +1,21 @@
+{
+  "key": {
+    "c": {
+      "item": "immersiveengineering:connector_redstone"
+    },
+    "w": {
+      "tag": "c:wires/aluminum"
+    }
+  },
+  "pattern": [
+    " w ",
+    "wcw",
+    " w "
+  ],
+  "result": {
+    "id": "immersiveengineering:connector_bundled",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

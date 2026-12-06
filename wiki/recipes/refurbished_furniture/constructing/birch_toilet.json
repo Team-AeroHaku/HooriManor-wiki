@@ -1,0 +1,33 @@
+{
+  "materials": [
+    {
+      "ingredient": {
+        "item": "minecraft:birch_planks"
+      },
+      "count": 3
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:quartz_block"
+      },
+      "count": 5
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:iron_ingot"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:copper_ingot"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "id": "refurbished_furniture:birch_toilet",
+    "count": 1
+  },
+  "type": "refurbished_furniture:workbench_constructing"
+}

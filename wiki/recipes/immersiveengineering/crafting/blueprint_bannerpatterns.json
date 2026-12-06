@@ -1,0 +1,28 @@
+{
+  "key": {
+    "b": {
+      "tag": "minecraft:banners"
+    },
+    "d": {
+      "tag": "c:dyes/blue"
+    },
+    "p": {
+      "tag": "c:paper"
+    }
+  },
+  "pattern": [
+    " b ",
+    "ddd",
+    "ppp"
+  ],
+  "result": {
+    "id": "immersiveengineering:blueprint",
+    "count": 1,
+    "components": {
+      "immersiveengineering:blueprint": "bannerpatterns"
+    }
+  },
+  "show_notification": false,
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

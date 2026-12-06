@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "refurbished_furniture:dough",
+    "count": 2
+  },
+  "ingredients": [
+    {
+      "item": "refurbished_furniture:wheat_flour"
+    },
+    {
+      "item": "minecraft:water_bucket"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "item": "minecraft:allium"
+  },
+  "result": {
+    "id": "minecraft:magenta_dye",
+    "count": 2
+  },
+  "type": "refurbished_furniture:cutting_board_slicing"
+}

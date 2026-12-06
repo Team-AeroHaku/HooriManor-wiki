@@ -1,0 +1,15 @@
+{
+  "materials": [
+    {
+      "ingredient": {
+        "item": "minecraft:deepslate"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "id": "refurbished_furniture:deepslate_stepping_stones",
+    "count": 1
+  },
+  "type": "refurbished_furniture:workbench_constructing"
+}

@@ -1,0 +1,13 @@
+{
+  "result": {
+    "tag": "c:dusts/hop_graphite"
+  },
+  "input": {
+    "basePredicate": {
+      "tag": "c:dusts/coal_coke"
+    },
+    "count": 8
+  },
+  "energy": 19200,
+  "type": "immersiveengineering:squeezer"
+}

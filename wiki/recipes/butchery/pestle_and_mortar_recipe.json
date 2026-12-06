@@ -1,0 +1,21 @@
+{
+  "key": {
+    "a": {
+      "item": "minecraft:stone"
+    },
+    "b": {
+      "tag": "minecraft:wooden_slabs"
+    }
+  },
+  "pattern": [
+    "a a",
+    " a ",
+    "bbb"
+  ],
+  "result": {
+    "id": "butchery:pestle_and_mortar",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

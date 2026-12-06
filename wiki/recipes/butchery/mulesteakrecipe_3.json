@@ -1,0 +1,14 @@
+{
+  "result": {
+    "id": "butchery:cooked_mule_steak",
+    "count": 1
+  },
+  "experience": 1.0,
+  "cookingtime": 200,
+  "group": "mule",
+  "category": "misc",
+  "ingredient": {
+    "item": "butchery:raw_mule_steak"
+  },
+  "type": "minecraft:campfire_cooking"
+}

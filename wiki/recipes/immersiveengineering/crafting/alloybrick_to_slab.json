@@ -1,0 +1,16 @@
+{
+  "key": {
+    "s": {
+      "item": "immersiveengineering:alloybrick"
+    }
+  },
+  "pattern": [
+    "sss"
+  ],
+  "result": {
+    "id": "immersiveengineering:slab_alloybrick",
+    "count": 6
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

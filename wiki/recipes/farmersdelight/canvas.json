@@ -1,0 +1,18 @@
+{
+  "key": {
+    "#": {
+      "item": "farmersdelight:straw"
+    }
+  },
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "result": {
+    "id": "farmersdelight:canvas",
+    "count": 1
+  },
+  "group": "fd_canvas",
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

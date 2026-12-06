@@ -1,0 +1,31 @@
+{
+  "power": 0.45,
+  "result": {
+    "id": "touhou_little_maid_spell:wound_rime_blade",
+    "count": 1
+  },
+  "entity": "minecraft:item",
+  "group": "altar_recipe",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:diamond_sword"
+    },
+    {
+      "item": "minecraft:packed_ice"
+    },
+    {
+      "item": "minecraft:wither_rose"
+    },
+    {
+      "tag": "c:gems/diamond"
+    },
+    {
+      "item": "minecraft:ghast_tear"
+    },
+    {
+      "item": "minecraft:fermented_spider_eye"
+    }
+  ],
+  "type": "touhou_little_maid:altar_recipe_serializers"
+}

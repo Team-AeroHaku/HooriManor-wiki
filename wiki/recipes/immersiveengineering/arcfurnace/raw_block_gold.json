@@ -1,0 +1,25 @@
+{
+  "results": [
+    {
+      "basePredicate": {
+        "tag": "c:ingots/gold"
+      },
+      "count": 13
+    }
+  ],
+  "secondaries": [
+    {
+      "output": {
+        "tag": "c:ingots/gold"
+      },
+      "chance": 0.5
+    }
+  ],
+  "time": 900,
+  "energy": 230400,
+  "input": {
+    "tag": "c:storage_blocks/raw_gold"
+  },
+  "additives": [],
+  "type": "immersiveengineering:arc_furnace"
+}

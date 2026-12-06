@@ -1,0 +1,22 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:noodle",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "croptopia:cooking_pot"
+    },
+    {
+      "tag": "c:water_bottles"
+    },
+    {
+      "tag": "c:salts"
+    },
+    {
+      "tag": "c:flour"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,28 @@
+{
+  "results": [
+    {
+      "id": "mio_icif:resource/item_oil_berry"
+    },
+    {
+      "output": {
+        "id": "mio_icif:resource/item_oil_berry"
+      },
+      "chance": 0.5
+    }
+  ],
+  "input": {
+    "plant": "mio_icif:oil_berries",
+    "min_gain": 8,
+    "max_gain": 15,
+    "type": "mio_icif:crop_seed"
+  },
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 1920,
+  "render": {
+    "block": "minecraft:sweet_berry_bush",
+    "type": "immersiveengineering:generic"
+  },
+  "type": "immersiveengineering:cloche"
+}

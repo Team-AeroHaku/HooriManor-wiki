@@ -1,0 +1,37 @@
+{
+  "key": {
+    "N": {
+      "item": "mio_icif:reactor/item_reactor_reflector"
+    },
+    "S": {
+      "tag": "c:plates/iron"
+    },
+    "B": {
+      "item": "mio_icif:normal/item_adv_lithium_battery",
+      "type": "mio_icif:electric"
+    },
+    "L": {
+      "item": "mio_icif:normal/item_lens"
+    },
+    "J": {
+      "tag": "c:dusts/glowstone"
+    },
+    "C": {
+      "tag": "c:circuits/advanced"
+    },
+    "D": {
+      "item": "mio_icif:item_tool_power_unit",
+      "type": "mio_icif:electric"
+    }
+  },
+  "pattern": [
+    "NSB",
+    "LJC",
+    "NSD"
+  ],
+  "result": {
+    "id": "mio_icif:item_electric_lighter",
+    "count": 1
+  },
+  "type": "mio_icif:charge_carrying"
+}

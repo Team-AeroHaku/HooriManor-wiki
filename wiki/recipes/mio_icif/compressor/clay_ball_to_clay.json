@@ -1,0 +1,13 @@
+{
+  "processingtime": 100,
+  "energypertick": 5,
+  "count": 4,
+  "ingredient": {
+    "item": "minecraft:clay_ball"
+  },
+  "result": {
+    "id": "minecraft:clay",
+    "count": 1
+  },
+  "type": "mio_icif:compressor"
+}

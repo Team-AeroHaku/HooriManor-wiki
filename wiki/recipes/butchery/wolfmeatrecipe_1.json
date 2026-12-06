@@ -1,0 +1,14 @@
+{
+  "result": {
+    "id": "butchery:cooked_wolf_meat",
+    "count": 1
+  },
+  "experience": 1.0,
+  "cookingtime": 200,
+  "group": "wolf",
+  "category": "misc",
+  "ingredient": {
+    "item": "butchery:raw_wolf_meat"
+  },
+  "type": "minecraft:smelting"
+}

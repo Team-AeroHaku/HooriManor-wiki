@@ -1,0 +1,22 @@
+{
+  "category": "specialBullet",
+  "result": {
+    "id": "immersiveengineering:bullet_he",
+    "count": 4
+  },
+  "inputs": [
+    {
+      "basePredicate": {
+        "item": "immersiveengineering:empty_casing"
+      },
+      "count": 4
+    },
+    {
+      "tag": "c:gunpowders"
+    },
+    {
+      "item": "minecraft:tnt"
+    }
+  ],
+  "type": "immersiveengineering:blueprint"
+}

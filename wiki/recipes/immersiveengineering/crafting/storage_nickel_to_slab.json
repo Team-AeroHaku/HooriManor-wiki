@@ -1,0 +1,16 @@
+{
+  "key": {
+    "s": {
+      "item": "immersiveengineering:storage_nickel"
+    }
+  },
+  "pattern": [
+    "sss"
+  ],
+  "result": {
+    "id": "immersiveengineering:slab_storage_nickel",
+    "count": 6
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,18 @@
+{
+  "key": {
+    "#": {
+      "item": "farmersdelight:cabbage"
+    }
+  },
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "result": {
+    "id": "farmersdelight:cabbage_crate",
+    "count": 1
+  },
+  "category": "building",
+  "type": "minecraft:crafting_shaped"
+}

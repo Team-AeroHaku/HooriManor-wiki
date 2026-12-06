@@ -1,0 +1,14 @@
+{
+  "group": "planks",
+  "category": "building",
+  "result": {
+    "id": "minecraft:poplar_planks",
+    "count": 4
+  },
+  "ingredients": [
+    {
+      "tag": "minecraft:poplar_logs"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

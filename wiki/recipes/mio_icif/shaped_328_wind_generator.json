@@ -1,0 +1,22 @@
+{
+  "key": {
+    "I": {
+      "tag": "c:ingots/steel"
+    },
+    "G": {
+      "item": "mio_icif:generator/block_thermal_generator",
+      "type": "mio_icif:electric"
+    }
+  },
+  "pattern": [
+    " I ",
+    "IGI",
+    " I "
+  ],
+  "result": {
+    "id": "mio_icif:generator/block_wind_generator",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

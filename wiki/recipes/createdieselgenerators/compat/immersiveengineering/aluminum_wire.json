@@ -1,0 +1,13 @@
+{
+  "ingredients": [
+    {
+      "tag": "c:plates/aluminum"
+    }
+  ],
+  "results": [
+    {
+      "id": "immersiveengineering:wire_aluminum"
+    }
+  ],
+  "type": "createdieselgenerators:wire_cutting"
+}

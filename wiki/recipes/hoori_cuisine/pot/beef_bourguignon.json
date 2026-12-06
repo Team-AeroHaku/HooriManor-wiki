@@ -1,0 +1,27 @@
+{
+  "result": {
+    "id": "hoori_cuisine:beef_bourguignon",
+    "count": 1
+  },
+  "experience": 0.35,
+  "cookingtime": 400,
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    {
+      "item": "minecraft:beef"
+    },
+    {
+      "item": "minecraft:carrot"
+    },
+    {
+      "item": "minecraft:baked_potato"
+    },
+    {
+      "item": "mio_icif:normal/item_rum"
+    },
+    {
+      "item": "farmersdelight:onion"
+    }
+  ],
+  "type": "farmersdelight:cooking"
+}

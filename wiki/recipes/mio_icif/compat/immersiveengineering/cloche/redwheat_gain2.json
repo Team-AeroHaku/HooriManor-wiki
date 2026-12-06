@@ -1,0 +1,23 @@
+{
+  "results": [
+    {
+      "id": "minecraft:redstone",
+      "count": 4
+    }
+  ],
+  "input": {
+    "plant": "mio_icif:redwheat",
+    "min_gain": 16,
+    "max_gain": 23,
+    "type": "mio_icif:crop_seed"
+  },
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 1440,
+  "render": {
+    "block": "minecraft:wheat",
+    "type": "immersiveengineering:crop"
+  },
+  "type": "immersiveengineering:cloche"
+}

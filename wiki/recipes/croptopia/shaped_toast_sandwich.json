@@ -1,0 +1,19 @@
+{
+  "key": {
+    "1": {
+      "item": "minecraft:bread"
+    },
+    "2": {
+      "item": "croptopia:buttered_toast"
+    }
+  },
+  "pattern": [
+    "121"
+  ],
+  "result": {
+    "id": "croptopia:toast_sandwich",
+    "count": 2
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

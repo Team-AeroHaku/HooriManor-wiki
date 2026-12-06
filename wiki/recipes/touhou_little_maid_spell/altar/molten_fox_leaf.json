@@ -1,0 +1,28 @@
+{
+  "power": 0.35,
+  "result": {
+    "id": "touhou_little_maid_spell:molten_fox_leaf",
+    "count": 1
+  },
+  "entity": "minecraft:item",
+  "group": "altar_recipe",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:magma_cream"
+    },
+    {
+      "item": "minecraft:blaze_rod"
+    },
+    {
+      "item": "minecraft:fire_charge"
+    },
+    {
+      "item": "minecraft:lava_bucket"
+    },
+    {
+      "item": "minecraft:string"
+    }
+  ],
+  "type": "touhou_little_maid:altar_recipe_serializers"
+}

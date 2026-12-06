@@ -1,0 +1,12 @@
+{
+  "output": {
+    "id": "minecraft:slime_ball",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "butchery:hoof"
+    }
+  ],
+  "type": "butchery:pestleandmortarrecipetype"
+}

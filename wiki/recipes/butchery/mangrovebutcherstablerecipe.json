@@ -1,0 +1,25 @@
+{
+  "key": {
+    "a": {
+      "item": "minecraft:stripped_mangrove_wood"
+    },
+    "b": {
+      "item": "minecraft:mangrove_planks"
+    },
+    "c": {
+      "item": "minecraft:mangrove_slab"
+    }
+  },
+  "pattern": [
+    "aaa",
+    "bcb",
+    "b b"
+  ],
+  "result": {
+    "id": "butchery:mangrove_butchers_table",
+    "count": 1
+  },
+  "group": "butchers_table",
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

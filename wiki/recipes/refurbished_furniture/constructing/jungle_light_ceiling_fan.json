@@ -1,0 +1,33 @@
+{
+  "materials": [
+    {
+      "ingredient": {
+        "item": "minecraft:iron_ingot"
+      },
+      "count": 3
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:jungle_planks"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:redstone"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:glowstone_dust"
+      },
+      "count": 4
+    }
+  ],
+  "result": {
+    "id": "refurbished_furniture:jungle_light_ceiling_fan",
+    "count": 1
+  },
+  "type": "refurbished_furniture:workbench_constructing"
+}

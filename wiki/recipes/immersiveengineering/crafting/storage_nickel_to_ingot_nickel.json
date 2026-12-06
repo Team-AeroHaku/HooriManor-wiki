@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "immersiveengineering:ingot_nickel",
+    "count": 9
+  },
+  "ingredients": [
+    {
+      "item": "immersiveengineering:storage_nickel"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

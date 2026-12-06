@@ -1,0 +1,24 @@
+{
+  "key": {
+    "F": {
+      "item": "minecraft:blast_furnace"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "R": {
+      "item": "minecraft:redstone_block"
+    }
+  },
+  "pattern": [
+    "III",
+    "IRI",
+    "IFI"
+  ],
+  "result": {
+    "id": "refurbished_furniture:light_electricity_generator",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

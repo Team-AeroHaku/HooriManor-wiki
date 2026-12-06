@@ -1,0 +1,21 @@
+{
+  "key": {
+    "i": {
+      "tag": "c:ingots/iron"
+    },
+    "w": {
+      "tag": "immersiveengineering:treated_wood"
+    }
+  },
+  "pattern": [
+    "iwi",
+    "w w",
+    "iwi"
+  ],
+  "result": {
+    "id": "immersiveengineering:basic_engineering",
+    "count": 4
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,19 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:coconut_sapling",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:coconuts"
+    },
+    {
+      "tag": "c:coconuts"
+    },
+    {
+      "tag": "minecraft:saplings"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

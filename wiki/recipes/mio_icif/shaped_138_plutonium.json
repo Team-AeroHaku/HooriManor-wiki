@@ -1,0 +1,18 @@
+{
+  "key": {
+    "U": {
+      "item": "mio_icif:resource/item_plutonium_small"
+    }
+  },
+  "pattern": [
+    "UUU",
+    "UUU",
+    "UUU"
+  ],
+  "result": {
+    "id": "mio_icif:resource/item_plutonium",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,18 @@
+{
+  "category": "components",
+  "result": {
+    "id": "immersiveengineering:component_steel"
+  },
+  "inputs": [
+    {
+      "basePredicate": {
+        "tag": "c:plates/steel"
+      },
+      "count": 2
+    },
+    {
+      "tag": "c:ingots/copper"
+    }
+  ],
+  "type": "immersiveengineering:blueprint"
+}

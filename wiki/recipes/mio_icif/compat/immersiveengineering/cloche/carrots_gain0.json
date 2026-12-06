@@ -1,0 +1,22 @@
+{
+  "results": [
+    {
+      "id": "minecraft:carrot",
+      "count": 2
+    }
+  ],
+  "input": {
+    "plant": "mio_icif:carrots",
+    "max_gain": 7,
+    "type": "mio_icif:crop_seed"
+  },
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 800,
+  "render": {
+    "block": "minecraft:carrots",
+    "type": "immersiveengineering:crop"
+  },
+  "type": "immersiveengineering:cloche"
+}

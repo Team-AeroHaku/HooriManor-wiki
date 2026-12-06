@@ -1,0 +1,22 @@
+{
+  "results": [
+    {
+      "id": "croptopia:corn"
+    },
+    {
+      "id": "croptopia:corn_seed"
+    }
+  ],
+  "input": {
+    "item": "croptopia:corn_seed"
+  },
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 640,
+  "render": {
+    "block": "croptopia:corn_crop",
+    "type": "immersiveengineering:crop"
+  },
+  "type": "immersiveengineering:cloche"
+}

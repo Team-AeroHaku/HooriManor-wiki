@@ -1,0 +1,14 @@
+{
+  "result": {
+    "id": "butchery:cooked_sausage",
+    "count": 1
+  },
+  "experience": 1.0,
+  "cookingtime": 100,
+  "group": "pork",
+  "category": "misc",
+  "ingredient": {
+    "item": "butchery:raw_sausage"
+  },
+  "type": "minecraft:smoking"
+}

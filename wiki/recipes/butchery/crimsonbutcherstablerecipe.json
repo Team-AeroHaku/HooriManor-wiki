@@ -1,0 +1,25 @@
+{
+  "key": {
+    "a": {
+      "item": "minecraft:stripped_crimson_hyphae"
+    },
+    "b": {
+      "item": "minecraft:crimson_planks"
+    },
+    "c": {
+      "item": "minecraft:crimson_slab"
+    }
+  },
+  "pattern": [
+    "aaa",
+    "bcb",
+    "b b"
+  ],
+  "result": {
+    "id": "butchery:crimson_butchers_table",
+    "count": 1
+  },
+  "group": "butchers_table",
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

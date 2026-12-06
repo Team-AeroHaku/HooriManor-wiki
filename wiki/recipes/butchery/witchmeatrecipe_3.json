@@ -1,0 +1,13 @@
+{
+  "result": {
+    "id": "butchery:cooked_witch_meat",
+    "count": 1
+  },
+  "experience": 1.7,
+  "cookingtime": 220,
+  "category": "misc",
+  "ingredient": {
+    "item": "butchery:raw_witch_meat"
+  },
+  "type": "minecraft:campfire_cooking"
+}

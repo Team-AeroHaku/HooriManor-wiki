@@ -1,0 +1,28 @@
+{
+  "key": {
+    "L": {
+      "item": "minecraft:lapis_block"
+    },
+    "C": {
+      "item": "mio_icif:resource/item_coal_chunk"
+    },
+    "S": {
+      "item": "mio_icif:generator/block_advanced_solar_panel",
+      "type": "mio_icif:electric"
+    },
+    "E": {
+      "item": "mio_icif:resource/item_enriched_sunnarium_alloy"
+    }
+  },
+  "pattern": [
+    " L ",
+    "CSC",
+    "ECE"
+  ],
+  "result": {
+    "id": "mio_icif:generator/block_ultimate_hybrid_solar_panel",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

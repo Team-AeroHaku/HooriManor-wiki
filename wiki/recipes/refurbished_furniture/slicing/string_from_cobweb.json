@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "item": "minecraft:cobweb"
+  },
+  "result": {
+    "id": "minecraft:string",
+    "count": 2
+  },
+  "type": "refurbished_furniture:cutting_board_slicing"
+}

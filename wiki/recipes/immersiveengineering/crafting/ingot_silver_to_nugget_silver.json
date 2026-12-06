@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "immersiveengineering:nugget_silver",
+    "count": 9
+  },
+  "ingredients": [
+    {
+      "item": "immersiveengineering:ingot_silver"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,19 @@
+{
+  "results": [
+    {
+      "id": "minecraft:sugar_cane"
+    }
+  ],
+  "input": {
+    "item": "minecraft:sugar_cane"
+  },
+  "soil": {
+    "tag": "c:sands"
+  },
+  "time": 560,
+  "render": {
+    "block": "minecraft:sugar_cane",
+    "type": "immersiveengineering:stacking"
+  },
+  "type": "immersiveengineering:cloche"
+}

@@ -1,0 +1,15 @@
+{
+  "eu_cost": 70000,
+  "duration": 1,
+  "process": {
+    "kind": "molecular"
+  },
+  "input": {
+    "item": "minecraft:netherrack"
+  },
+  "result": {
+    "id": "minecraft:gunpowder",
+    "count": 1
+  },
+  "type": "mio_icif:molecular_transformer"
+}

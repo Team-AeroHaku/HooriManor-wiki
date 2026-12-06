@@ -1,0 +1,25 @@
+{
+  "category": "bullet",
+  "result": {
+    "id": "immersiveengineering:bullet_silver",
+    "count": 4
+  },
+  "inputs": [
+    {
+      "basePredicate": {
+        "item": "immersiveengineering:empty_casing"
+      },
+      "count": 4
+    },
+    {
+      "tag": "c:gunpowders"
+    },
+    {
+      "tag": "c:nuggets/lead"
+    },
+    {
+      "tag": "c:nuggets/silver"
+    }
+  ],
+  "type": "immersiveengineering:blueprint"
+}

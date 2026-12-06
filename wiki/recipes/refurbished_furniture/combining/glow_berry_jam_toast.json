@@ -1,0 +1,15 @@
+{
+  "ingredients": [
+    {
+      "item": "refurbished_furniture:toast"
+    },
+    {
+      "item": "refurbished_furniture:glow_berry_jam"
+    }
+  ],
+  "result": {
+    "id": "refurbished_furniture:glow_berry_jam_toast",
+    "count": 1
+  },
+  "type": "refurbished_furniture:cutting_board_combining"
+}

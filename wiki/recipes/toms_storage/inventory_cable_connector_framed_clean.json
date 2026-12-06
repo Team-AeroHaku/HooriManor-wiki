@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "toms_storage:inventory_cable_connector_framed",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "toms_storage:inventory_cable_connector_framed"
+    },
+    {
+      "item": "minecraft:water_bucket"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

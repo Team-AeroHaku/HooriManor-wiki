@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "item": "minecraft:purple_concrete"
+  },
+  "result": {
+    "id": "minecraft:purple_concrete_slab",
+    "count": 2
+  },
+  "type": "minecraft:stonecutting"
+}

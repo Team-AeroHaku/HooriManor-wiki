@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "immersiveengineering:raw_aluminum",
+    "count": 9
+  },
+  "ingredients": [
+    {
+      "item": "immersiveengineering:raw_block_aluminum"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

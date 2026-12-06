@@ -1,0 +1,22 @@
+{
+  "key": {
+    "#": {
+      "item": "minecraft:pale_oak_planks"
+    },
+    "X": {
+      "item": "minecraft:stick"
+    }
+  },
+  "pattern": [
+    "###",
+    "###",
+    " X "
+  ],
+  "result": {
+    "id": "minecraft:pale_oak_sign",
+    "count": 3
+  },
+  "group": "wooden_sign",
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

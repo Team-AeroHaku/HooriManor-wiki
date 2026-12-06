@@ -1,0 +1,29 @@
+{
+  "key": {
+    "I": {
+      "tag": "c:ingots/iridium"
+    },
+    "C": {
+      "tag": "c:circuits/advanced"
+    },
+    "S": {
+      "item": "mio_icif:generator/block_quantum_solar_panel",
+      "type": "mio_icif:electric"
+    },
+    "M": {
+      "item": "mio_icif:producer/block_matter_elc",
+      "type": "mio_icif:electric"
+    }
+  },
+  "pattern": [
+    "ICI",
+    "SMS",
+    "ICI"
+  ],
+  "result": {
+    "id": "mio_icif:generator/block_quantum_generator",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

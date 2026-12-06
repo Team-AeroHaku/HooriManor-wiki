@@ -1,0 +1,21 @@
+{
+  "results": [
+    {
+      "id": "minecraft:slime_ball"
+    }
+  ],
+  "input": {
+    "plant": "mio_icif:slime_plant",
+    "max_gain": 7,
+    "type": "mio_icif:crop_seed"
+  },
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 1440,
+  "render": {
+    "block": "minecraft:fern",
+    "type": "immersiveengineering:generic"
+  },
+  "type": "immersiveengineering:cloche"
+}

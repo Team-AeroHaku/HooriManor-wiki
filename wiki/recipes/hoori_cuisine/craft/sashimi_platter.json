@@ -1,0 +1,19 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "hoori_cuisine:sashimi_platter",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:salmon"
+    },
+    {
+      "item": "butchery:raw_cod_fillet"
+    },
+    {
+      "item": "butchery:salt"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

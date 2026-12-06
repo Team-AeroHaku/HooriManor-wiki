@@ -1,0 +1,19 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "minecraft:orange_dye",
+    "count": 2
+  },
+  "ingredients": [
+    {
+      "tag": "c:turmeric"
+    },
+    {
+      "tag": "c:turmeric"
+    },
+    {
+      "tag": "c:turmeric"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

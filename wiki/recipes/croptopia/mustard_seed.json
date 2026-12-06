@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:mustard_seed",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:mustard"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

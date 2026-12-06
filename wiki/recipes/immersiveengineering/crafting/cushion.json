@@ -1,0 +1,18 @@
+{
+  "key": {
+    "f": {
+      "item": "immersiveengineering:hemp_fabric"
+    }
+  },
+  "pattern": [
+    "fff",
+    "f f",
+    "fff"
+  ],
+  "result": {
+    "id": "immersiveengineering:cushion",
+    "count": 3
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

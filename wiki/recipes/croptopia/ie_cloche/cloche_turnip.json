@@ -1,0 +1,22 @@
+{
+  "results": [
+    {
+      "id": "croptopia:turnip"
+    },
+    {
+      "id": "croptopia:turnip_seed"
+    }
+  ],
+  "input": {
+    "item": "croptopia:turnip_seed"
+  },
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 640,
+  "render": {
+    "block": "croptopia:turnip_crop",
+    "type": "immersiveengineering:crop"
+  },
+  "type": "immersiveengineering:cloche"
+}

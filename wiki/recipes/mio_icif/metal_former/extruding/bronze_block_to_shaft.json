@@ -1,0 +1,11 @@
+{
+  "processingtime": 400,
+  "ingredient": {
+    "item": "mio_icif:block_bronze"
+  },
+  "result": {
+    "id": "mio_icif:resource/item_bronze_shaft",
+    "count": 1
+  },
+  "type": "mio_icif:metal_former_extruding"
+}

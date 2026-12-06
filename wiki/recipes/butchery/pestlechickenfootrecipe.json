@@ -1,0 +1,12 @@
+{
+  "output": {
+    "id": "minecraft:bone_meal",
+    "count": 3
+  },
+  "ingredients": [
+    {
+      "item": "butchery:bird_foot"
+    }
+  ],
+  "type": "butchery:pestleandmortarrecipetype"
+}

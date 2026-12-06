@@ -1,0 +1,10 @@
+{
+  "result": {
+    "tag": "c:dusts/coal_coke"
+  },
+  "input": {
+    "tag": "c:coal_coke"
+  },
+  "energy": 2400,
+  "type": "immersiveengineering:crusher"
+}

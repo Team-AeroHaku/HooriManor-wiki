@@ -1,0 +1,13 @@
+{
+  "result": {
+    "id": "minecraft:gold_ingot",
+    "count": 1
+  },
+  "experience": 0.0,
+  "cookingtime": 200,
+  "category": "misc",
+  "ingredient": {
+    "item": "immersiveengineering:dust_gold"
+  },
+  "type": "minecraft:smelting"
+}

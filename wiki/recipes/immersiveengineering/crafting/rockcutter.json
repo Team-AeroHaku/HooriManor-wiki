@@ -1,0 +1,21 @@
+{
+  "key": {
+    "i": {
+      "tag": "c:gems/diamond"
+    },
+    "p": {
+      "tag": "c:plates/steel"
+    }
+  },
+  "pattern": [
+    "ipi",
+    "p p",
+    "ipi"
+  ],
+  "result": {
+    "id": "immersiveengineering:rockcutter",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

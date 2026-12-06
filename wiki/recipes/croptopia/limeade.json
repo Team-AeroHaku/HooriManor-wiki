@@ -1,0 +1,22 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:limeade",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:glass_bottle"
+    },
+    {
+      "tag": "c:limes"
+    },
+    {
+      "tag": "c:lemons"
+    },
+    {
+      "item": "croptopia:food_press"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

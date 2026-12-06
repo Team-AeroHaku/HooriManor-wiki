@@ -1,0 +1,21 @@
+{
+  "key": {
+    "s": {
+      "tag": "c:rods/aluminum"
+    },
+    "w": {
+      "tag": "c:ingots/aluminum"
+    }
+  },
+  "pattern": [
+    "www",
+    "www",
+    " s "
+  ],
+  "result": {
+    "id": "immersiveengineering:aluminum_sign",
+    "count": 3
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

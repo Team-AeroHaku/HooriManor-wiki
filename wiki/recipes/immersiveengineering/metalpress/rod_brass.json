@@ -1,0 +1,14 @@
+{
+  "result": {
+    "basePredicate": {
+      "tag": "c:rods/brass"
+    },
+    "count": 2
+  },
+  "input": {
+    "tag": "c:ingots/brass"
+  },
+  "mold": "immersiveengineering:mold_rod",
+  "energy": 2400,
+  "type": "immersiveengineering:metal_press"
+}

@@ -1,0 +1,18 @@
+{
+  "key": {
+    "s": {
+      "tag": "c:dusts/wood"
+    }
+  },
+  "pattern": [
+    "sss",
+    "sss",
+    "sss"
+  ],
+  "result": {
+    "id": "immersiveengineering:sawdust",
+    "count": 9
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

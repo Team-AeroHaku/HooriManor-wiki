@@ -1,0 +1,31 @@
+{
+  "key": {
+    "a": {
+      "tag": "c:plates/aluminum"
+    },
+    "c": {
+      "tag": "c:plates/hop_graphite"
+    },
+    "e": {
+      "tag": "c:ingots/aluminum"
+    },
+    "r": {
+      "tag": "c:redstone_acid",
+      "amount": 1000,
+      "type": "immersiveengineering:fluid_stack"
+    },
+    "w": {
+      "item": "immersiveengineering:basic_engineering"
+    }
+  },
+  "pattern": [
+    "ere",
+    "awc"
+  ],
+  "result": {
+    "id": "immersiveengineering:capacitor_hv",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

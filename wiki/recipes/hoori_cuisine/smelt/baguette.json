@@ -1,0 +1,13 @@
+{
+  "result": {
+    "id": "hoori_cuisine:baguette",
+    "count": 1
+  },
+  "experience": 0.35,
+  "cookingtime": 200,
+  "category": "food",
+  "ingredient": {
+    "item": "hoori_cuisine:raw_baguette"
+  },
+  "type": "minecraft:smelting"
+}

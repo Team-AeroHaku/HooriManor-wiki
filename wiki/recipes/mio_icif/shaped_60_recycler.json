@@ -1,0 +1,28 @@
+{
+  "key": {
+    "D": {
+      "item": "minecraft:dirt"
+    },
+    "G": {
+      "item": "minecraft:glowstone_dust"
+    },
+    "M": {
+      "item": "mio_icif:producer/block_compressor_elc",
+      "type": "mio_icif:electric"
+    },
+    "I": {
+      "tag": "c:ingots/iron"
+    }
+  },
+  "pattern": [
+    " G ",
+    "DMD",
+    "IDI"
+  ],
+  "result": {
+    "id": "mio_icif:producer/block_recycler_elc",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

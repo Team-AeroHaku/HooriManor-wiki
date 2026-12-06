@@ -1,0 +1,22 @@
+{
+  "key": {
+    "P": {
+      "tag": "c:plates/iridium"
+    },
+    "U": {
+      "fluid": "minecraft:empty",
+      "type": "mio_icif:fluid_cell"
+    }
+  },
+  "pattern": [
+    "PUP",
+    "U U",
+    "PUP"
+  ],
+  "result": {
+    "id": "mio_icif:build/block_iridium_tank",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

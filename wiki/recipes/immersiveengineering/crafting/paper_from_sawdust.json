@@ -1,0 +1,27 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "minecraft:paper",
+    "count": 2
+  },
+  "ingredients": [
+    {
+      "tag": "c:dusts/wood"
+    },
+    {
+      "tag": "c:dusts/wood"
+    },
+    {
+      "tag": "c:dusts/wood"
+    },
+    {
+      "tag": "c:dusts/wood"
+    },
+    {
+      "tag": "minecraft:water",
+      "amount": 1000,
+      "type": "immersiveengineering:fluid_stack"
+    }
+  ],
+  "type": "immersiveengineering:shapeless_fluid"
+}

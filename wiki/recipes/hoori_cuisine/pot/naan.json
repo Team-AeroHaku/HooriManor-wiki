@@ -1,0 +1,17 @@
+{
+  "result": {
+    "id": "hoori_cuisine:naan",
+    "count": 1
+  },
+  "experience": 0.35,
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    {
+      "item": "farmersdelight:wheat_dough"
+    },
+    {
+      "item": "butchery:animal_fat"
+    }
+  ],
+  "type": "farmersdelight:cooking"
+}

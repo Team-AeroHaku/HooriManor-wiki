@@ -1,0 +1,27 @@
+{
+  "key": {
+    "X": {
+      "item": "minecraft:chest"
+    },
+    "M": {
+      "item": "mio_icif:producer/block_machine_hull_basic"
+    },
+    "C": {
+      "tag": "c:circuits/basic"
+    },
+    "P": {
+      "item": "mio_icif:produce/block_mining_pipe"
+    }
+  },
+  "pattern": [
+    " X ",
+    "CMC",
+    " P "
+  ],
+  "result": {
+    "id": "mio_icif:producer/block_miner_elc",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

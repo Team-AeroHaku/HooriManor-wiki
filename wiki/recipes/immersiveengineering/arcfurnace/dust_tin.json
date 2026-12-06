@@ -1,0 +1,14 @@
+{
+  "results": [
+    {
+      "tag": "c:ingots/tin"
+    }
+  ],
+  "time": 100,
+  "energy": 51200,
+  "input": {
+    "tag": "c:dusts/tin"
+  },
+  "additives": [],
+  "type": "immersiveengineering:arc_furnace"
+}

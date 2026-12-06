@@ -1,0 +1,19 @@
+{
+  "results": [
+    {
+      "id": "minecraft:cactus"
+    }
+  ],
+  "input": {
+    "item": "minecraft:cactus"
+  },
+  "soil": {
+    "tag": "c:sands"
+  },
+  "time": 560,
+  "render": {
+    "block": "minecraft:cactus",
+    "type": "immersiveengineering:stacking"
+  },
+  "type": "immersiveengineering:cloche"
+}

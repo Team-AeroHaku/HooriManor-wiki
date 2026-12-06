@@ -1,0 +1,13 @@
+{
+  "result": {
+    "basePredicate": {
+      "tag": "c:dusts/coal_coke"
+    },
+    "count": 9
+  },
+  "input": {
+    "tag": "c:storage_blocks/coal_coke"
+  },
+  "energy": 4800,
+  "type": "immersiveengineering:crusher"
+}

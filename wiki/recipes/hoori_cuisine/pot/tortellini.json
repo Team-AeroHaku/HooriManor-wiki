@@ -1,0 +1,21 @@
+{
+  "result": {
+    "id": "hoori_cuisine:tortellini",
+    "count": 1
+  },
+  "experience": 0.35,
+  "cookingtime": 150,
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    {
+      "item": "farmersdelight:wheat_dough"
+    },
+    {
+      "item": "farmersdelight:minced_beef"
+    },
+    {
+      "item": "minecraft:egg"
+    }
+  ],
+  "type": "farmersdelight:cooking"
+}

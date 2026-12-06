@@ -1,0 +1,19 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:sushi",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:seagrass"
+    },
+    {
+      "tag": "croptopia:fishes"
+    },
+    {
+      "tag": "c:rice"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

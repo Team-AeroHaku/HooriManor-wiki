@@ -1,0 +1,21 @@
+{
+  "key": {
+    "C": {
+      "tag": "c:casings/copper"
+    },
+    "I": {
+      "tag": "c:ingots/iron"
+    }
+  },
+  "pattern": [
+    "CCC",
+    "CIC",
+    "CCC"
+  ],
+  "result": {
+    "id": "mio_icif:resource/item_copper_boiler",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

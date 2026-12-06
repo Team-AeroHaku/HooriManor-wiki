@@ -1,0 +1,19 @@
+{
+  "result": {
+    "id": "minecraft:red_sand",
+    "count": 2
+  },
+  "input": {
+    "tag": "c:sandstone/red_blocks"
+  },
+  "energy": 3200,
+  "secondaries": [
+    {
+      "output": {
+        "tag": "c:dusts/saltpeter"
+      },
+      "chance": 0.5
+    }
+  ],
+  "type": "immersiveengineering:crusher"
+}

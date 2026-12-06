@@ -1,0 +1,21 @@
+{
+  "key": {
+    "A": {
+      "tag": "c:plates/iron"
+    },
+    "I": {
+      "tag": "c:ingots/iron"
+    }
+  },
+  "pattern": [
+    "A A",
+    " A ",
+    "I I"
+  ],
+  "result": {
+    "id": "mio_icif:item_tool_cutter",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

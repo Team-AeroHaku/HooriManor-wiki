@@ -1,0 +1,26 @@
+{
+  "key": {
+    "c": {
+      "item": "immersiveengineering:component_electronic"
+    },
+    "h": {
+      "item": "immersiveengineering:connector_hv"
+    },
+    "i": {
+      "tag": "c:plates/iron"
+    },
+    "r": {
+      "item": "minecraft:repeater"
+    }
+  },
+  "pattern": [
+    "hrh",
+    "ici"
+  ],
+  "result": {
+    "id": "immersiveengineering:redstone_breaker",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

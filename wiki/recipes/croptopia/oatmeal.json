@@ -1,0 +1,19 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:oatmeal",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:bowl"
+    },
+    {
+      "tag": "c:oats"
+    },
+    {
+      "tag": "c:milks"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "item": "minecraft:oxeye_daisy"
+  },
+  "result": {
+    "id": "minecraft:white_dye",
+    "count": 2
+  },
+  "type": "refurbished_furniture:cutting_board_slicing"
+}

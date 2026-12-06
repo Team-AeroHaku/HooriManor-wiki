@@ -1,0 +1,13 @@
+{
+  "result": {
+    "id": "slashblade:proudsoul_crystal",
+    "count": 1
+  },
+  "experience": 0.1,
+  "cookingtime": 300,
+  "category": "misc",
+  "ingredient": {
+    "item": "slashblade:proudsoul_sphere"
+  },
+  "type": "minecraft:blasting"
+}

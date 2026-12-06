@@ -1,0 +1,19 @@
+{
+  "result": {
+    "id": "minecraft:blaze_powder",
+    "count": 4
+  },
+  "input": {
+    "tag": "c:rods/blaze"
+  },
+  "energy": 1600,
+  "secondaries": [
+    {
+      "output": {
+        "tag": "c:dusts/sulfur"
+      },
+      "chance": 0.5
+    }
+  ],
+  "type": "immersiveengineering:crusher"
+}

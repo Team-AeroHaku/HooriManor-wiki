@@ -1,0 +1,22 @@
+{
+  "key": {
+    "S": {
+      "item": "mio_icif:generator/block_ultimate_hybrid_solar_panel",
+      "type": "mio_icif:electric"
+    },
+    "Q": {
+      "item": "mio_icif:resource/item_quantum_core"
+    }
+  },
+  "pattern": [
+    "SSS",
+    "SQS",
+    "SSS"
+  ],
+  "result": {
+    "id": "mio_icif:generator/block_quantum_solar_panel",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

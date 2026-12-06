@@ -1,0 +1,18 @@
+{
+  "key": {
+    "i": {
+      "tag": "c:ingots/aluminum"
+    }
+  },
+  "pattern": [
+    "i",
+    "i"
+  ],
+  "result": {
+    "id": "immersiveengineering:stick_aluminum",
+    "count": 4
+  },
+  "group": "sticks",
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

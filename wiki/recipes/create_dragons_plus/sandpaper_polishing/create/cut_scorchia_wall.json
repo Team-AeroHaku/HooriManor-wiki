@@ -1,0 +1,13 @@
+{
+  "ingredients": [
+    {
+      "item": "create:cut_scorchia_wall"
+    }
+  ],
+  "results": [
+    {
+      "id": "create:polished_cut_scorchia_wall"
+    }
+  ],
+  "type": "create:sandpaper_polishing"
+}

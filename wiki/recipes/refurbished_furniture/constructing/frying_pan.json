@@ -1,0 +1,27 @@
+{
+  "materials": [
+    {
+      "ingredient": {
+        "item": "minecraft:iron_ingot"
+      },
+      "count": 3
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:leather"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:black_dye"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "id": "refurbished_furniture:frying_pan",
+    "count": 1
+  },
+  "type": "refurbished_furniture:workbench_constructing"
+}

@@ -1,0 +1,10 @@
+{
+  "result": {
+    "tag": "c:dusts/electrum"
+  },
+  "input": {
+    "tag": "c:ingots/electrum"
+  },
+  "energy": 3000,
+  "type": "immersiveengineering:crusher"
+}

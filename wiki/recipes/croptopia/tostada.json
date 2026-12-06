@@ -1,0 +1,25 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:tostada",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:blackbeans"
+    },
+    {
+      "tag": "c:blackbeans"
+    },
+    {
+      "tag": "c:tomatoes"
+    },
+    {
+      "tag": "c:lettuce"
+    },
+    {
+      "tag": "c:tortillas"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

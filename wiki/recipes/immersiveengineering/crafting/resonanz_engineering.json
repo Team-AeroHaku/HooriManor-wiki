@@ -1,0 +1,24 @@
+{
+  "key": {
+    "e": {
+      "item": "minecraft:echo_shard"
+    },
+    "g": {
+      "item": "immersiveengineering:component_electronic_adv"
+    },
+    "i": {
+      "tag": "c:sheetmetals/lead"
+    }
+  },
+  "pattern": [
+    "igi",
+    "geg",
+    "igi"
+  ],
+  "result": {
+    "id": "immersiveengineering:resonanz_engineering",
+    "count": 4
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

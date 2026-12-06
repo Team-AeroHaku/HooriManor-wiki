@@ -1,0 +1,23 @@
+{
+  "result": {
+    "id": "hoori_cuisine:sweet_sour_fish",
+    "count": 1
+  },
+  "experience": 0.35,
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    {
+      "item": "butchery:cooked_cod_fillet"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "farmersdelight:apple_cider"
+    },
+    {
+      "item": "farmersdelight:tomato_sauce"
+    }
+  ],
+  "type": "farmersdelight:cooking"
+}

@@ -1,0 +1,21 @@
+{
+  "key": {
+    "T": {
+      "tag": "c:dense_plates/tin"
+    },
+    "L": {
+      "item": "minecraft:lever"
+    }
+  },
+  "pattern": [
+    "T T",
+    " L ",
+    "T T"
+  ],
+  "result": {
+    "id": "mio_icif:upgrade/redstone_inv_upgrade",
+    "count": 8
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

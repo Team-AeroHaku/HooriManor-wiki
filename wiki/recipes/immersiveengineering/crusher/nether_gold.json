@@ -1,0 +1,13 @@
+{
+  "result": {
+    "basePredicate": {
+      "tag": "c:dusts/gold"
+    },
+    "count": 2
+  },
+  "input": {
+    "item": "minecraft:nether_gold_ore"
+  },
+  "energy": 4200,
+  "type": "immersiveengineering:crusher"
+}

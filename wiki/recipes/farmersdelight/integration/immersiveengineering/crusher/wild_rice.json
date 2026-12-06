@@ -1,0 +1,15 @@
+{
+  "result": {
+    "item": "farmersdelight:rice"
+  },
+  "input": {
+    "item": "farmersdelight:wild_rice"
+  },
+  "energy": 3200,
+  "secondaries": [
+    {
+      "item": "minecraft:green_dye"
+    }
+  ],
+  "type": "immersiveengineering:crusher"
+}

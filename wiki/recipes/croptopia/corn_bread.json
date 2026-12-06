@@ -1,0 +1,16 @@
+{
+  "key": {
+    "1": {
+      "tag": "c:corn"
+    }
+  },
+  "pattern": [
+    "111"
+  ],
+  "result": {
+    "id": "croptopia:corn_bread",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

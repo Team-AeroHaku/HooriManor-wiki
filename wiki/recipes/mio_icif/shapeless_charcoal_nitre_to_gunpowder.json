@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "minecraft:gunpowder",
+    "count": 2
+  },
+  "ingredients": [
+    {
+      "tag": "c:dusts/charcoal"
+    },
+    {
+      "tag": "c:dusts/nitre"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

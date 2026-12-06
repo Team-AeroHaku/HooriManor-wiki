@@ -1,0 +1,15 @@
+{
+  "category": "bannerpatterns",
+  "result": {
+    "id": "immersiveengineering:bannerpattern_hammer"
+  },
+  "inputs": [
+    {
+      "tag": "c:paper"
+    },
+    {
+      "item": "immersiveengineering:hammer"
+    }
+  ],
+  "type": "immersiveengineering:blueprint"
+}

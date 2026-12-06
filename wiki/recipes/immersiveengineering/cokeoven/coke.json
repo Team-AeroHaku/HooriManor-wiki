@@ -1,0 +1,14 @@
+{
+  "result": {
+    "tag": "c:coal_coke"
+  },
+  "input": {
+    "basePredicate": {
+      "item": "minecraft:coal"
+    },
+    "count": 16
+  },
+  "time": 6000,
+  "creosote": 500,
+  "type": "immersiveengineering:coke_oven"
+}

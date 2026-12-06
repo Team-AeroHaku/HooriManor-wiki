@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "immersiveengineering:raw_nickel",
+    "count": 9
+  },
+  "ingredients": [
+    {
+      "item": "immersiveengineering:raw_block_nickel"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,26 @@
+{
+  "result": {
+    "id": "hoori_cuisine:roast_brain",
+    "count": 1
+  },
+  "experience": 0.35,
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    {
+      "item": "butchery:brain"
+    },
+    {
+      "item": "farmersdelight:onion"
+    },
+    {
+      "item": "farmersdelight:tomato"
+    },
+    {
+      "item": "butchery:salt"
+    },
+    {
+      "item": "butchery:animal_fat"
+    }
+  ],
+  "type": "farmersdelight:cooking"
+}

@@ -1,0 +1,22 @@
+{
+  "key": {
+    "C": {
+      "tag": "c:casings/iron"
+    },
+    "F": {
+      "fluid": "minecraft:empty",
+      "type": "mio_icif:fluid_cell"
+    }
+  },
+  "pattern": [
+    "C  ",
+    " C ",
+    " FC"
+  ],
+  "result": {
+    "id": "mio_icif:build/item_cf_sprayer",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

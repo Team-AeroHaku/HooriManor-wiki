@@ -1,0 +1,31 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:kale_smoothie",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:glass_bottle"
+    },
+    {
+      "tag": "c:kale"
+    },
+    {
+      "item": "minecraft:ice"
+    },
+    {
+      "tag": "c:milks"
+    },
+    {
+      "tag": "c:mangos"
+    },
+    {
+      "tag": "c:yoghurts"
+    },
+    {
+      "tag": "c:tomatoes"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

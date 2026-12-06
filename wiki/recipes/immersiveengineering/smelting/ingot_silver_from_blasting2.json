@@ -1,0 +1,13 @@
+{
+  "result": {
+    "id": "immersiveengineering:ingot_silver",
+    "count": 1
+  },
+  "experience": 1.0,
+  "cookingtime": 100,
+  "category": "misc",
+  "ingredient": {
+    "item": "immersiveengineering:deepslate_ore_silver"
+  },
+  "type": "minecraft:blasting"
+}

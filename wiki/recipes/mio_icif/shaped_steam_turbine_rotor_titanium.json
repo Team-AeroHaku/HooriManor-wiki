@@ -1,0 +1,21 @@
+{
+  "key": {
+    "B": {
+      "item": "mio_icif:resource/item_titanium_iron_alloy_rotor_blade"
+    },
+    "S": {
+      "item": "mio_icif:resource/item_titanium_shaft"
+    }
+  },
+  "pattern": [
+    "B B",
+    " S ",
+    "B B"
+  ],
+  "result": {
+    "id": "mio_icif:generator/block_steam_turbine_rotor_titanium",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

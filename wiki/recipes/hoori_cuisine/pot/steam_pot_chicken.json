@@ -1,0 +1,25 @@
+{
+  "result": {
+    "id": "hoori_cuisine:steam_pot_chicken",
+    "count": 1
+  },
+  "container": {
+    "id": "minecraft:bowl",
+    "count": 1
+  },
+  "experience": 0.35,
+  "cookingtime": 300,
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    {
+      "item": "minecraft:chicken"
+    },
+    {
+      "item": "minecraft:brown_mushroom"
+    },
+    {
+      "item": "butchery:salt"
+    }
+  ],
+  "type": "farmersdelight:cooking"
+}

@@ -1,0 +1,18 @@
+{
+  "ingredients": [
+    {
+      "item": "create_connected:empty_fan_catalyst"
+    },
+    [
+      {
+        "item": "create_dragons_plus:purple_dye_bucket"
+      }
+    ]
+  ],
+  "results": [
+    {
+      "id": "create_connected:purple_fan_dyeing_catalyst"
+    }
+  ],
+  "type": "create:item_application"
+}

@@ -1,0 +1,20 @@
+{
+  "key": {
+    "b": {
+      "tag": "c:bricks"
+    },
+    "s": {
+      "tag": "c:sandstone/blocks"
+    }
+  },
+  "pattern": [
+    "sb",
+    "bs"
+  ],
+  "result": {
+    "id": "immersiveengineering:alloybrick",
+    "count": 2
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

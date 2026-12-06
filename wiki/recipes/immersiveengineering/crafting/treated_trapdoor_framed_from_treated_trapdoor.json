@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "immersiveengineering:treated_trapdoor_framed",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "immersiveengineering:treated_trapdoor"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

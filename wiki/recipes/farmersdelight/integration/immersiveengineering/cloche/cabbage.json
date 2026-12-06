@@ -1,0 +1,23 @@
+{
+  "results": [
+    {
+      "id": "farmersdelight:cabbage",
+      "count": 2
+    },
+    {
+      "id": "farmersdelight:cabbage_seeds"
+    }
+  ],
+  "input": {
+    "item": "farmersdelight:cabbage_seeds"
+  },
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 800,
+  "render": {
+    "block": "farmersdelight:cabbages",
+    "type": "immersiveengineering:crop"
+  },
+  "type": "immersiveengineering:cloche"
+}

@@ -1,0 +1,65 @@
+{
+  "ores": [
+    {
+      "output": {
+        "tag": "c:ores/aluminum"
+      },
+      "chance": 0.54545456
+    },
+    {
+      "output": {
+        "tag": "c:ores/iron"
+      },
+      "chance": 0.27272728
+    },
+    {
+      "output": {
+        "tag": "c:ores/nickel"
+      },
+      "chance": 0.090909086
+    },
+    {
+      "output": {
+        "tag": "c:ores/titanium"
+      },
+      "chance": 0.090909086,
+      "conditions": [
+        {
+          "value": {
+            "tag": "c:ores/titanium",
+            "type": "neoforge:tag_empty"
+          },
+          "type": "neoforge:not"
+        }
+      ]
+    }
+  ],
+  "spoils": [
+    {
+      "output": {
+        "id": "minecraft:gravel"
+      },
+      "chance": 0.2
+    },
+    {
+      "output": {
+        "id": "minecraft:cobblestone"
+      },
+      "chance": 0.5
+    },
+    {
+      "output": {
+        "id": "minecraft:cobbled_deepslate"
+      },
+      "chance": 0.3
+    }
+  ],
+  "weight": 20,
+  "fail_chance": 0.05,
+  "biome_predicates": [
+    [
+      "minecraft:is_overworld"
+    ]
+  ],
+  "type": "immersiveengineering:mineral_mix"
+}

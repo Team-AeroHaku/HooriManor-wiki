@@ -1,0 +1,39 @@
+{
+  "materials": [
+    {
+      "ingredient": {
+        "tag": "minecraft:planks"
+      },
+      "count": 2
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:redstone"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:glowstone_dust"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:white_wool"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:purple_dye"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "id": "refurbished_furniture:purple_lamp",
+    "count": 1
+  },
+  "type": "refurbished_furniture:workbench_constructing"
+}

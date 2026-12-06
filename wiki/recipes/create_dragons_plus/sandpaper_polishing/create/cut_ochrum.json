@@ -1,0 +1,13 @@
+{
+  "ingredients": [
+    {
+      "item": "create:cut_ochrum"
+    }
+  ],
+  "results": [
+    {
+      "id": "create:polished_cut_ochrum"
+    }
+  ],
+  "type": "create:sandpaper_polishing"
+}

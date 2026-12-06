@@ -1,0 +1,17 @@
+{
+  "minheat": 3000,
+  "secondaryCount": 5,
+  "primaryResult": {
+    "id": "mio_icif:resource/item_uran_235_small",
+    "count": 1
+  },
+  "primaryCount": 2,
+  "secondaryResult": {
+    "id": "mio_icif:resource/item_uran_238",
+    "count": 1
+  },
+  "ingredient": {
+    "tag": "c:purified_ores/uranium"
+  },
+  "type": "mio_icif:centrifuge"
+}

@@ -1,0 +1,14 @@
+{
+  "result": {
+    "id": "butchery:cooked_endermite_chunks",
+    "count": 1
+  },
+  "experience": 1.0,
+  "cookingtime": 100,
+  "group": "endermite",
+  "category": "misc",
+  "ingredient": {
+    "item": "butchery:raw_endermite_chunks"
+  },
+  "type": "minecraft:smoking"
+}

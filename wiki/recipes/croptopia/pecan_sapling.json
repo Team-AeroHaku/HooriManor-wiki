@@ -1,0 +1,19 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:pecan_sapling",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:pecans"
+    },
+    {
+      "tag": "c:pecans"
+    },
+    {
+      "tag": "minecraft:saplings"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

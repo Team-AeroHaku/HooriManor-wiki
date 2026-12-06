@@ -1,0 +1,35 @@
+{
+  "key": {
+    "c": {
+      "tag": "c:wires/copper"
+    },
+    "g": {
+      "tag": "c:dusts/glowstone"
+    },
+    "i": {
+      "tag": "c:nuggets/iron"
+    },
+    "r": {
+      "children": [
+        {
+          "tag": "c:glass_blocks"
+        },
+        {
+          "tag": "c:dyed/red"
+        }
+      ],
+      "type": "neoforge:intersection"
+    }
+  },
+  "pattern": [
+    " c ",
+    "crc",
+    "igi"
+  ],
+  "result": {
+    "id": "immersiveengineering:cagelamp",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

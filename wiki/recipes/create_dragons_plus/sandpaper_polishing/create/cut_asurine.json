@@ -1,0 +1,13 @@
+{
+  "ingredients": [
+    {
+      "item": "create:cut_asurine"
+    }
+  ],
+  "results": [
+    {
+      "id": "create:polished_cut_asurine"
+    }
+  ],
+  "type": "create:sandpaper_polishing"
+}

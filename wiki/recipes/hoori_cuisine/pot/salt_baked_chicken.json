@@ -1,0 +1,23 @@
+{
+  "result": {
+    "id": "hoori_cuisine:salt_baked_chicken",
+    "count": 1
+  },
+  "experience": 0.35,
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    {
+      "item": "butchery:raw_chicken_leg"
+    },
+    {
+      "item": "butchery:salt"
+    },
+    {
+      "item": "butchery:salt"
+    },
+    {
+      "item": "farmersdelight:cabbage_leaf"
+    }
+  ],
+  "type": "farmersdelight:cooking"
+}

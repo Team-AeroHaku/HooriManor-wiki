@@ -1,0 +1,24 @@
+{
+  "key": {
+    "L": {
+      "tag": "c:dusts/lapis"
+    },
+    "A": {
+      "tag": "c:circuits/advanced"
+    },
+    "C": {
+      "item": "mio_icif:normal/item_crystal_lev0",
+      "type": "mio_icif:electric"
+    }
+  },
+  "pattern": [
+    "LAL",
+    "LCL",
+    "LAL"
+  ],
+  "result": {
+    "id": "mio_icif:normal/item_lapotron_crystal_lev0",
+    "count": 1
+  },
+  "type": "mio_icif:charge_carrying"
+}

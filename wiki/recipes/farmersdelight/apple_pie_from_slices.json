@@ -1,0 +1,18 @@
+{
+  "key": {
+    "#": {
+      "item": "farmersdelight:apple_pie_slice"
+    }
+  },
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "result": {
+    "id": "farmersdelight:apple_pie",
+    "count": 1
+  },
+  "group": "fd_apple_pie",
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,10 @@
+{
+  "result": {
+    "id": "immersiveengineering:slag_gravel"
+  },
+  "input": {
+    "tag": "c:slag"
+  },
+  "energy": 1600,
+  "type": "immersiveengineering:crusher"
+}

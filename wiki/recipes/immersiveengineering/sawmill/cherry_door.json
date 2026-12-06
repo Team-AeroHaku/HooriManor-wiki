@@ -1,0 +1,16 @@
+{
+  "result": {
+    "id": "minecraft:cherry_planks"
+  },
+  "input": {
+    "item": "minecraft:cherry_door"
+  },
+  "energy": 800,
+  "strippingSecondaries": [],
+  "secondaryOutputs": [
+    {
+      "tag": "c:dusts/wood"
+    }
+  ],
+  "type": "immersiveengineering:sawmill"
+}

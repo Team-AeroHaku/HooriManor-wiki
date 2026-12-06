@@ -1,0 +1,27 @@
+{
+  "results": [
+    {
+      "id": "minecraft:brown_mushroom",
+      "count": 6
+    }
+  ],
+  "input": {
+    "plant": "mio_icif:brownMushroom",
+    "min_gain": 24,
+    "type": "mio_icif:crop_seed"
+  },
+  "soil": [
+    {
+      "item": "minecraft:mycelium"
+    },
+    {
+      "item": "minecraft:podzol"
+    }
+  ],
+  "time": 640,
+  "render": {
+    "block": "minecraft:brown_mushroom",
+    "type": "immersiveengineering:generic"
+  },
+  "type": "immersiveengineering:cloche"
+}

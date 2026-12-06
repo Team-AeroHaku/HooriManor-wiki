@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:olive_seed",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:olives"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

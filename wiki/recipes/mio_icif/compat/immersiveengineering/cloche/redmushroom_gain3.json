@@ -1,0 +1,27 @@
+{
+  "results": [
+    {
+      "id": "minecraft:red_mushroom",
+      "count": 6
+    }
+  ],
+  "input": {
+    "plant": "mio_icif:redMushroom",
+    "min_gain": 24,
+    "type": "mio_icif:crop_seed"
+  },
+  "soil": [
+    {
+      "item": "minecraft:mycelium"
+    },
+    {
+      "item": "minecraft:podzol"
+    }
+  ],
+  "time": 640,
+  "render": {
+    "block": "minecraft:red_mushroom",
+    "type": "immersiveengineering:generic"
+  },
+  "type": "immersiveengineering:cloche"
+}

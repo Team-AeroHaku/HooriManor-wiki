@@ -1,0 +1,21 @@
+{
+  "key": {
+    "B": {
+      "item": "sophisticatedbackpacks:upgrade_base"
+    },
+    "G": {
+      "tag": "c:glass_blocks"
+    }
+  },
+  "pattern": [
+    "GGG",
+    "GBG",
+    "GGG"
+  ],
+  "result": {
+    "id": "sophisticatedbackpacks:tank_upgrade",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "sophisticatedcore:upgrade_next_tier"
+}

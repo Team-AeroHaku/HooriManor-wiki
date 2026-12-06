@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:tomato_seed",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:tomatoes"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

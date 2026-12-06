@@ -1,0 +1,21 @@
+{
+  "key": {
+    "B": {
+      "item": "slashblade:slashblade_wood"
+    },
+    "L": {
+      "tag": "c:bamboo"
+    }
+  },
+  "pattern": [
+    "  L",
+    " L ",
+    "B  "
+  ],
+  "result": {
+    "id": "slashblade:slashblade_bamboo",
+    "count": 1
+  },
+  "category": "equipment",
+  "type": "slashblade:shaped_blade"
+}

@@ -1,0 +1,28 @@
+{
+  "key": {
+    "M": {
+      "item": "mio_icif:producer/block_machine_hull_basic"
+    },
+    "G": {
+      "item": "mio_icif:resource/item_heatconductor"
+    },
+    "F": {
+      "fluid": "minecraft:empty",
+      "type": "mio_icif:fluid_cell"
+    },
+    "C": {
+      "tag": "c:circuits/basic"
+    }
+  },
+  "pattern": [
+    "CFC",
+    "GMG",
+    "CFC"
+  ],
+  "result": {
+    "id": "mio_icif:producer/block_oil_refinery_elc",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

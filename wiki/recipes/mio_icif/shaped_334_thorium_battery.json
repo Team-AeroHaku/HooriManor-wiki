@@ -1,0 +1,23 @@
+{
+  "key": {
+    "T": {
+      "tag": "c:dusts/thorium"
+    },
+    "P": {
+      "tag": "c:plates/iridium"
+    },
+    "R": {
+      "item": "mio_icif:resource/item_rtg_pellet"
+    }
+  },
+  "pattern": [
+    "TPT",
+    "PRP",
+    "TPT"
+  ],
+  "result": {
+    "id": "mio_icif:normal/item_thorium_battery",
+    "count": 1
+  },
+  "type": "mio_icif:charge_carrying"
+}

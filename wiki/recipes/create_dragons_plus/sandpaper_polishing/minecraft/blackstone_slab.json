@@ -1,0 +1,13 @@
+{
+  "ingredients": [
+    {
+      "item": "minecraft:blackstone_slab"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:polished_blackstone_slab"
+    }
+  ],
+  "type": "create:sandpaper_polishing"
+}

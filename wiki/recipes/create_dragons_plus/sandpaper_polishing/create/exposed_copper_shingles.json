@@ -1,0 +1,13 @@
+{
+  "ingredients": [
+    {
+      "item": "create:exposed_copper_shingles"
+    }
+  ],
+  "results": [
+    {
+      "id": "create:copper_shingles"
+    }
+  ],
+  "type": "create:sandpaper_polishing"
+}

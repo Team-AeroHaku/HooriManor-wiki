@@ -1,0 +1,21 @@
+{
+  "key": {
+    "c": {
+      "item": "minecraft:honeycomb"
+    },
+    "f": {
+      "tag": "c:fabric_hemp"
+    }
+  },
+  "pattern": [
+    "fff",
+    "fcf",
+    "fff"
+  ],
+  "result": {
+    "id": "immersiveengineering:ersatz_leather",
+    "count": 8
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

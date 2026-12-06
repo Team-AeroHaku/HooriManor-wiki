@@ -1,0 +1,36 @@
+{
+  "key": {
+    "T": {
+      "tag": "c:casings/titanium"
+    },
+    "S": {
+      "tag": "c:shafts/titanium"
+    },
+    "G": {
+      "item": "mio_icif:generator/block_semifluid_generator",
+      "type": "mio_icif:electric"
+    },
+    "C": {
+      "tag": "c:circuits/elite"
+    },
+    "K": {
+      "item": "mio_icif:generator/block_kinetic_generator",
+      "type": "mio_icif:electric"
+    },
+    "B": {
+      "item": "mio_icif:normal/item_crystal_lev0",
+      "type": "mio_icif:electric"
+    }
+  },
+  "pattern": [
+    "TCT",
+    "GSK",
+    "TBT"
+  ],
+  "result": {
+    "id": "mio_icif:generator/block_diesel_generator",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,15 @@
+{
+  "eu_cost": 50000,
+  "duration": 1,
+  "process": {
+    "kind": "lattice"
+  },
+  "input": {
+    "item": "minecraft:sand"
+  },
+  "result": {
+    "id": "minecraft:gravel",
+    "count": 1
+  },
+  "type": "mio_icif:molecular_transformer"
+}

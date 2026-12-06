@@ -1,0 +1,13 @@
+{
+  "result": {
+    "id": "immersiveengineering:ingot_nickel",
+    "count": 1
+  },
+  "experience": 0.0,
+  "cookingtime": 100,
+  "category": "misc",
+  "ingredient": {
+    "item": "immersiveengineering:dust_nickel"
+  },
+  "type": "minecraft:blasting"
+}

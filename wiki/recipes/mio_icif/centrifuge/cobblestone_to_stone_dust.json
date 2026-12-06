@@ -1,0 +1,11 @@
+{
+  "minheat": 100,
+  "primaryResult": {
+    "id": "mio_icif:resource/item_stone_dust",
+    "count": 1
+  },
+  "ingredient": {
+    "item": "minecraft:cobblestone"
+  },
+  "type": "mio_icif:centrifuge"
+}

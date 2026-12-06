@@ -1,0 +1,21 @@
+{
+  "results": [
+    {
+      "id": "mio_icif:resource/item_bobs_yer_uncle_ranks_berry"
+    }
+  ],
+  "input": {
+    "plant": "mio_icif:bobs_yer_uncle_ranks_berries",
+    "max_gain": 7,
+    "type": "mio_icif:crop_seed"
+  },
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 2240,
+  "render": {
+    "block": "minecraft:sweet_berry_bush",
+    "type": "immersiveengineering:generic"
+  },
+  "type": "immersiveengineering:cloche"
+}

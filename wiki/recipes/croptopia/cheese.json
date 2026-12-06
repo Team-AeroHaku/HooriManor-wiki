@@ -1,0 +1,19 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:cheese",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "croptopia:cooking_pot"
+    },
+    {
+      "tag": "c:milks"
+    },
+    {
+      "tag": "c:salts"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

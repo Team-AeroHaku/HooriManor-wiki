@@ -1,0 +1,13 @@
+{
+  "result": {
+    "id": "immersiveengineering:ingot_uranium",
+    "count": 1
+  },
+  "experience": 1.0,
+  "cookingtime": 200,
+  "category": "misc",
+  "ingredient": {
+    "item": "immersiveengineering:deepslate_ore_uranium"
+  },
+  "type": "minecraft:smelting"
+}

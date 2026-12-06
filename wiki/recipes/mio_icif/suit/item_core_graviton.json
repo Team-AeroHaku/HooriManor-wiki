@@ -1,0 +1,31 @@
+{
+  "key": {
+    "S": {
+      "tag": "c:ingots/alloy"
+    },
+    "L": {
+      "item": "minecraft:lodestone"
+    },
+    "I": {
+      "item": "mio_icif:resource/item_iridium"
+    },
+    "B": {
+      "item": "mio_icif:normal/item_lapotron_crystal_lev0",
+      "type": "mio_icif:electric"
+    },
+    "C": {
+      "tag": "c:circuits/elite"
+    }
+  },
+  "pattern": [
+    "SLS",
+    "IBI",
+    "ICI"
+  ],
+  "result": {
+    "id": "mio_icif:module/item_core_graviton",
+    "count": 1
+  },
+  "category": "equipment",
+  "type": "minecraft:crafting_shaped"
+}

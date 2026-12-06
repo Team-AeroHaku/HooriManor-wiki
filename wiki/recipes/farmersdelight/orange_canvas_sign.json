@@ -1,0 +1,17 @@
+{
+  "group": "fd_canvas_sign",
+  "category": "misc",
+  "result": {
+    "id": "farmersdelight:orange_canvas_sign",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "farmersdelight:canvas_signs"
+    },
+    {
+      "tag": "c:dyes/orange"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

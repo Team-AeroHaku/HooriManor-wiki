@@ -1,0 +1,5 @@
+{
+  "fluidTag": "c:biodiesel",
+  "burnTime": 250,
+  "type": "immersiveengineering:generator_fuel"
+}

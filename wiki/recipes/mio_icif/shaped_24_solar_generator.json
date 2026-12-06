@@ -1,0 +1,28 @@
+{
+  "key": {
+    "G": {
+      "item": "mio_icif:generator/block_thermal_generator",
+      "type": "mio_icif:electric"
+    },
+    "C": {
+      "tag": "c:dusts/coal"
+    },
+    "g": {
+      "item": "minecraft:glass"
+    },
+    "c": {
+      "tag": "c:circuits/basic"
+    }
+  },
+  "pattern": [
+    "CgC",
+    "gCg",
+    "cGc"
+  ],
+  "result": {
+    "id": "mio_icif:generator/block_solar_generator",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

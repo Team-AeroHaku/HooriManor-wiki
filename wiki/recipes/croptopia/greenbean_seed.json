@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:greenbean_seed",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:greenbeans"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

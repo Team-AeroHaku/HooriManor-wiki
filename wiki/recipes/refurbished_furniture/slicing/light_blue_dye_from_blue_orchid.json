@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "item": "minecraft:blue_orchid"
+  },
+  "result": {
+    "id": "minecraft:light_blue_dye",
+    "count": 2
+  },
+  "type": "refurbished_furniture:cutting_board_slicing"
+}

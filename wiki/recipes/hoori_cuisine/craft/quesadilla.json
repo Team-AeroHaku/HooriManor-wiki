@@ -1,0 +1,19 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "hoori_cuisine:quesadilla",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "croptopia:tortilla"
+    },
+    {
+      "item": "croptopia:cheese"
+    },
+    {
+      "item": "minecraft:chicken"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,25 @@
+{
+  "key": {
+    "A": {
+      "tag": "c:plates/iron"
+    },
+    "B": {
+      "item": "mio_icif:normal/item_adv_lithium_battery",
+      "type": "mio_icif:electric"
+    },
+    "L": {
+      "item": "mio_icif:wiring/cable/block_gold_cable_1"
+    }
+  },
+  "pattern": [
+    "ALA",
+    "BBB",
+    "AAA"
+  ],
+  "result": {
+    "id": "mio_icif:wiring/block_lesu",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

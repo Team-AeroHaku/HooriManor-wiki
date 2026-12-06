@@ -1,0 +1,13 @@
+{
+  "result": {
+    "id": "croptopia:cooked_shrimp",
+    "count": 1
+  },
+  "experience": 0.2,
+  "cookingtime": 100,
+  "category": "food",
+  "ingredient": {
+    "item": "croptopia:shrimp"
+  },
+  "type": "minecraft:smoking"
+}

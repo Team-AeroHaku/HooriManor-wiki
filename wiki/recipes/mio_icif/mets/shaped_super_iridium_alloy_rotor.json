@@ -1,0 +1,21 @@
+{
+  "key": {
+    "A": {
+      "tag": "c:rotor_blades/super_iridium_alloy"
+    },
+    "B": {
+      "tag": "c:shafts/titanium"
+    }
+  },
+  "pattern": [
+    " A ",
+    "ABA",
+    " A "
+  ],
+  "result": {
+    "id": "mio_icif:rotors/item_super_iridium_alloy_rotor",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

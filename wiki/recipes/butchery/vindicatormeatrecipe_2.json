@@ -1,0 +1,14 @@
+{
+  "result": {
+    "id": "butchery:cooked_vindicator_meat",
+    "count": 1
+  },
+  "experience": 1.0,
+  "cookingtime": 100,
+  "group": "vindicator",
+  "category": "misc",
+  "ingredient": {
+    "item": "butchery:raw_vindicator_meat"
+  },
+  "type": "minecraft:smoking"
+}

@@ -1,0 +1,25 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "hoori_cuisine:mapo_tofu_platter",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "hoori_cuisine:mapo_tofu"
+    },
+    {
+      "item": "hoori_cuisine:mapo_tofu"
+    },
+    {
+      "item": "hoori_cuisine:mapo_tofu"
+    },
+    {
+      "item": "hoori_cuisine:mapo_tofu"
+    },
+    {
+      "item": "hoori_cuisine:ceramic_plate"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

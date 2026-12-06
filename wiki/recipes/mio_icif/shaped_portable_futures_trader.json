@@ -1,0 +1,29 @@
+{
+  "key": {
+    "G": {
+      "item": "minecraft:glass_pane"
+    },
+    "A": {
+      "tag": "c:circuits/advanced"
+    },
+    "F": {
+      "item": "mio_icif:producer/block_future_elc",
+      "type": "mio_icif:electric"
+    },
+    "B": {
+      "item": "mio_icif:normal/item_bat_lev0",
+      "type": "mio_icif:electric"
+    }
+  },
+  "pattern": [
+    " G ",
+    "AFA",
+    " B "
+  ],
+  "result": {
+    "id": "mio_icif:normal/item_portable_futures_trader",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

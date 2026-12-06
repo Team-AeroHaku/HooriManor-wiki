@@ -1,0 +1,19 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:plum_sapling",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:plums"
+    },
+    {
+      "tag": "c:plums"
+    },
+    {
+      "tag": "minecraft:saplings"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

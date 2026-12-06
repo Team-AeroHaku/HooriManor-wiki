@@ -1,0 +1,24 @@
+{
+  "key": {
+    "#": {
+      "item": "farmersdelight:canvas"
+    },
+    "/": {
+      "item": "minecraft:stick"
+    },
+    "w": {
+      "tag": "minecraft:planks"
+    }
+  },
+  "pattern": [
+    "w#w",
+    "w#w",
+    " / "
+  ],
+  "result": {
+    "id": "farmersdelight:canvas_sign",
+    "count": 3
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

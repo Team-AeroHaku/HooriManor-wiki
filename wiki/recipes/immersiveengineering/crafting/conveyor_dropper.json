@@ -1,0 +1,25 @@
+{
+  "key": {
+    "c": {
+      "item": "immersiveengineering:conveyor_basic"
+    },
+    "t": [
+      {
+        "tag": "c:plates/iron"
+      },
+      {
+        "tag": "c:plates/steel"
+      }
+    ]
+  },
+  "pattern": [
+    "c",
+    "t"
+  ],
+  "result": {
+    "id": "immersiveengineering:conveyor_dropper",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

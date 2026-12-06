@@ -1,0 +1,21 @@
+{
+  "key": {
+    "s": {
+      "item": "immersiveengineering:slab_sheetmetal_iron"
+    },
+    "w": {
+      "tag": "c:sheetmetals/iron"
+    }
+  },
+  "pattern": [
+    "sss",
+    "w w",
+    "www"
+  ],
+  "result": {
+    "id": "immersiveengineering:metal_barrel",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

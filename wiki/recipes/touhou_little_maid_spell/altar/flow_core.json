@@ -1,0 +1,28 @@
+{
+  "power": 0.3,
+  "result": {
+    "id": "touhou_little_maid_spell:flow_core",
+    "count": 1
+  },
+  "entity": "minecraft:item",
+  "group": "altar_recipe",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:ingots/gold"
+    },
+    {
+      "tag": "c:ingots/gold"
+    },
+    {
+      "tag": "c:gems/emerald"
+    },
+    {
+      "tag": "c:gems/emerald"
+    },
+    {
+      "item": "minecraft:heart_of_the_sea"
+    }
+  ],
+  "type": "touhou_little_maid:altar_recipe_serializers"
+}

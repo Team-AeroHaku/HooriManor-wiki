@@ -1,0 +1,15 @@
+{
+  "ingredients": [
+    {
+      "tag": "c:plates/copper"
+    }
+  ],
+  "results": [
+    {
+      "id": "immersiveengineering:wire_copper",
+      "count": 2
+    }
+  ],
+  "processing_time": 50,
+  "type": "create:cutting"
+}

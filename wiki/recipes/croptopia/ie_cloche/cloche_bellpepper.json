@@ -1,0 +1,22 @@
+{
+  "results": [
+    {
+      "id": "croptopia:bellpepper"
+    },
+    {
+      "id": "croptopia:bellpepper_seed"
+    }
+  ],
+  "input": {
+    "item": "croptopia:bellpepper_seed"
+  },
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 640,
+  "render": {
+    "block": "croptopia:bellpepper_crop",
+    "type": "immersiveengineering:crop"
+  },
+  "type": "immersiveengineering:cloche"
+}

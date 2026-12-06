@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "immersiveengineering:dust_electrum",
+    "count": 2
+  },
+  "ingredients": [
+    {
+      "tag": "c:dusts/gold"
+    },
+    {
+      "tag": "c:dusts/silver"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

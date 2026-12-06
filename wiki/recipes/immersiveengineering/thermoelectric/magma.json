@@ -1,0 +1,5 @@
+{
+  "tempKelvin": 1300,
+  "singleBlock": "minecraft:magma_block",
+  "type": "immersiveengineering:thermoelectric_source"
+}

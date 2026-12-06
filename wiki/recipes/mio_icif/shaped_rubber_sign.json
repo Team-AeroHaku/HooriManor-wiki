@@ -1,0 +1,21 @@
+{
+  "key": {
+    "P": {
+      "item": "mio_icif:build/rubber_planks"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "pattern": [
+    "PPP",
+    "PPP",
+    " S "
+  ],
+  "result": {
+    "id": "mio_icif:build/rubber_sign",
+    "count": 3
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

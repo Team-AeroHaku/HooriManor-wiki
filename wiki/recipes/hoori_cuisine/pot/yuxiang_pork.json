@@ -1,0 +1,27 @@
+{
+  "result": {
+    "id": "hoori_cuisine:yuxiang_pork",
+    "count": 1
+  },
+  "experience": 0.35,
+  "cookingtime": 150,
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    {
+      "item": "butchery:raw_pork_loin"
+    },
+    {
+      "item": "croptopia:garlic"
+    },
+    {
+      "item": "croptopia:ginger"
+    },
+    {
+      "item": "croptopia:chile_pepper"
+    },
+    {
+      "item": "croptopia:soy_sauce"
+    }
+  ],
+  "type": "farmersdelight:cooking"
+}

@@ -1,0 +1,24 @@
+{
+  "key": {
+    "c": {
+      "item": "immersiveengineering:connector_lv"
+    },
+    "r": {
+      "tag": "c:rods/aluminum"
+    },
+    "w": {
+      "tag": "c:wires/aluminum"
+    }
+  },
+  "pattern": [
+    "www",
+    "rww",
+    "c  "
+  ],
+  "result": {
+    "id": "immersiveengineering:toolupgrade_powerpack_antenna",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

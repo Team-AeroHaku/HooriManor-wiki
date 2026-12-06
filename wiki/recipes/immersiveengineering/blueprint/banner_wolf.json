@@ -1,0 +1,15 @@
+{
+  "category": "bannerpatterns",
+  "result": {
+    "id": "immersiveengineering:bannerpattern_wolf"
+  },
+  "inputs": [
+    {
+      "tag": "c:paper"
+    },
+    {
+      "item": "immersiveengineering:bullet_wolfpack"
+    }
+  ],
+  "type": "immersiveengineering:blueprint"
+}

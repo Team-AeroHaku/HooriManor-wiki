@@ -1,0 +1,14 @@
+{
+  "result": {
+    "id": "butchery:cooked_hoglin_chunk",
+    "count": 1
+  },
+  "experience": 1.0,
+  "cookingtime": 150,
+  "group": "hoglin",
+  "category": "misc",
+  "ingredient": {
+    "item": "butchery:raw_hoglin_chunk"
+  },
+  "type": "minecraft:smoking"
+}

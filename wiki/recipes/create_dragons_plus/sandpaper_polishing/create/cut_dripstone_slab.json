@@ -1,0 +1,13 @@
+{
+  "ingredients": [
+    {
+      "item": "create:cut_dripstone_slab"
+    }
+  ],
+  "results": [
+    {
+      "id": "create:polished_cut_dripstone_slab"
+    }
+  ],
+  "type": "create:sandpaper_polishing"
+}

@@ -1,0 +1,21 @@
+{
+  "key": {
+    "a": {
+      "tag": "minecraft:planks"
+    },
+    "b": {
+      "item": "minecraft:stick"
+    }
+  },
+  "pattern": [
+    "aba",
+    "a a"
+  ],
+  "result": {
+    "id": "butchery:wooden_spit_rotisserie",
+    "count": 1
+  },
+  "group": "spitroast",
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

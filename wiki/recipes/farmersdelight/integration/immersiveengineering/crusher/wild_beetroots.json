@@ -1,0 +1,15 @@
+{
+  "result": {
+    "item": "minecraft:beetroot_seeds"
+  },
+  "input": {
+    "item": "farmersdelight:wild_beetroots"
+  },
+  "energy": 1600,
+  "secondaries": [
+    {
+      "item": "minecraft:red_dye"
+    }
+  ],
+  "type": "immersiveengineering:crusher"
+}

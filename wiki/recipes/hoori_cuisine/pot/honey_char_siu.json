@@ -1,0 +1,23 @@
+{
+  "result": {
+    "id": "hoori_cuisine:honey_char_siu",
+    "count": 1
+  },
+  "experience": 0.35,
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    {
+      "item": "butchery:raw_pork_shoulder"
+    },
+    {
+      "item": "minecraft:honey_bottle"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "butchery:salt"
+    }
+  ],
+  "type": "farmersdelight:cooking"
+}

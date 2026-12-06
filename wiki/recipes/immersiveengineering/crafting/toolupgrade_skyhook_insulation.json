@@ -1,0 +1,23 @@
+{
+  "key": {
+    "d": {
+      "tag": "c:plates/plastic"
+    },
+    "g": {
+      "item": "immersiveengineering:wooden_grip"
+    },
+    "r": {
+      "tag": "c:rods/aluminum"
+    }
+  },
+  "pattern": [
+    "rrd",
+    "dgg"
+  ],
+  "result": {
+    "id": "immersiveengineering:toolupgrade_skyhook_insulation",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

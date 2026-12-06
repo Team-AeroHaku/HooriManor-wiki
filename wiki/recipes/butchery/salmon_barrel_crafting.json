@@ -1,0 +1,21 @@
+{
+  "key": {
+    "a": {
+      "item": "butchery:salmon_carcass"
+    },
+    "b": {
+      "item": "minecraft:barrel"
+    }
+  },
+  "pattern": [
+    "aaa",
+    "aba",
+    "aaa"
+  ],
+  "result": {
+    "id": "butchery:salmon_barrel",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

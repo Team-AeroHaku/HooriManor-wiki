@@ -1,0 +1,29 @@
+{
+  "key": {
+    "C": {
+      "item": "mio_icif:normal/item_lapotron_crystal_lev0",
+      "type": "mio_icif:electric"
+    },
+    "A": {
+      "tag": "c:circuits/advanced"
+    },
+    "E": {
+      "item": "mio_icif:armor/item_armor_energypack",
+      "type": "mio_icif:electric"
+    },
+    "L": {
+      "item": "mio_icif:normal/item_lapotron_crystal_lev0",
+      "type": "mio_icif:electric"
+    }
+  },
+  "pattern": [
+    "CLC",
+    "LAL",
+    "LEL"
+  ],
+  "result": {
+    "id": "mio_icif:armor/item_armor_lappack",
+    "count": 1
+  },
+  "type": "mio_icif:charge_carrying"
+}

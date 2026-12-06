@@ -1,0 +1,22 @@
+{
+  "results": [
+    {
+      "id": "croptopia:rutabaga"
+    },
+    {
+      "id": "croptopia:rutabaga_seed"
+    }
+  ],
+  "input": {
+    "item": "croptopia:rutabaga_seed"
+  },
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 640,
+  "render": {
+    "block": "croptopia:rutabaga_crop",
+    "type": "immersiveengineering:crop"
+  },
+  "type": "immersiveengineering:cloche"
+}

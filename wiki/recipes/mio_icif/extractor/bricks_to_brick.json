@@ -1,0 +1,12 @@
+{
+  "result": {
+    "id": "minecraft:brick",
+    "count": 4
+  },
+  "processingtime": 100,
+  "energypertick": 10,
+  "ingredient": {
+    "item": "minecraft:bricks"
+  },
+  "type": "mio_icif:extractor"
+}

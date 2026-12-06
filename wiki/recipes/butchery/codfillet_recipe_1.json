@@ -1,0 +1,14 @@
+{
+  "result": {
+    "id": "butchery:cooked_cod_fillet",
+    "count": 1
+  },
+  "experience": 1.0,
+  "cookingtime": 200,
+  "group": "fish",
+  "category": "misc",
+  "ingredient": {
+    "item": "butchery:raw_cod_fillet"
+  },
+  "type": "minecraft:smelting"
+}

@@ -1,0 +1,13 @@
+{
+  "ingredients": [
+    {
+      "item": "create:cut_deepslate_wall"
+    }
+  ],
+  "results": [
+    {
+      "id": "create:polished_cut_deepslate_wall"
+    }
+  ],
+  "type": "create:sandpaper_polishing"
+}

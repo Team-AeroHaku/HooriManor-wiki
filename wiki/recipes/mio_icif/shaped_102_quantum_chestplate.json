@@ -1,0 +1,32 @@
+{
+  "key": {
+    "n": {
+      "item": "mio_icif:armor/item_armor_nano_chestplate",
+      "type": "mio_icif:electric"
+    },
+    "I": {
+      "tag": "c:plates/iridium"
+    },
+    "L": {
+      "item": "mio_icif:normal/item_lapotron_crystal_lev0",
+      "type": "mio_icif:electric"
+    },
+    "A": {
+      "tag": "c:plates/alloy"
+    },
+    "J": {
+      "item": "mio_icif:armor/item_armor_jetpack_electric",
+      "type": "mio_icif:electric"
+    }
+  },
+  "pattern": [
+    "AnA",
+    "ILI",
+    "IJI"
+  ],
+  "result": {
+    "id": "mio_icif:armor/item_armor_quantum_chestplate",
+    "count": 1
+  },
+  "type": "mio_icif:charge_carrying"
+}

@@ -1,0 +1,22 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "patchouli:guide_book",
+    "count": 1,
+    "components": {
+      "patchouli:book": "touhou_little_maid:memorizable_gensokyo"
+    }
+  },
+  "ingredients": [
+    {
+      "tag": "c:dyes/white"
+    },
+    {
+      "tag": "c:dyes/red"
+    },
+    {
+      "item": "minecraft:book"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

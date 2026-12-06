@@ -1,0 +1,27 @@
+{
+  "results": [
+    {
+      "id": "mio_icif:resource/item_harz",
+      "count": 2
+    },
+    {
+      "id": "minecraft:sugar_cane",
+      "count": 2
+    }
+  ],
+  "input": {
+    "plant": "mio_icif:stickreed",
+    "min_gain": 16,
+    "max_gain": 23,
+    "type": "mio_icif:crop_seed"
+  },
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 1120,
+  "render": {
+    "block": "minecraft:sugar_cane",
+    "type": "immersiveengineering:generic"
+  },
+  "type": "immersiveengineering:cloche"
+}

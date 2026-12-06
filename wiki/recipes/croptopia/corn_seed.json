@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:corn_seed",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:corn"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

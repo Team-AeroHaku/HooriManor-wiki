@@ -1,0 +1,21 @@
+{
+  "key": {
+    "g": {
+      "tag": "c:glass_panes"
+    },
+    "w": {
+      "tag": "immersiveengineering:treated_wood_slab"
+    }
+  },
+  "pattern": [
+    "wgw",
+    "ggg",
+    "wgw"
+  ],
+  "result": {
+    "id": "immersiveengineering:treated_window",
+    "count": 8
+  },
+  "category": "misc",
+  "type": "immersiveengineering:shaped_fluid"
+}

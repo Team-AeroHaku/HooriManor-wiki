@@ -1,0 +1,16 @@
+{
+  "result": {
+    "tag": "c:storage_blocks/steel"
+  },
+  "input": {
+    "tag": "c:storage_blocks/iron"
+  },
+  "time": 10800,
+  "slag": {
+    "basePredicate": {
+      "tag": "c:slag"
+    },
+    "count": 9
+  },
+  "type": "immersiveengineering:blast_furnace"
+}

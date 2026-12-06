@@ -1,0 +1,22 @@
+{
+  "results": [
+    {
+      "id": "croptopia:olive"
+    },
+    {
+      "id": "croptopia:olive_seed"
+    }
+  ],
+  "input": {
+    "item": "croptopia:olive_seed"
+  },
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 640,
+  "render": {
+    "block": "croptopia:olive_crop",
+    "type": "immersiveengineering:crop"
+  },
+  "type": "immersiveengineering:cloche"
+}

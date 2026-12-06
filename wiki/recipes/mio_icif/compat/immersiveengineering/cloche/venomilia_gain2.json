@@ -1,0 +1,23 @@
+{
+  "results": [
+    {
+      "id": "minecraft:purple_dye",
+      "count": 4
+    }
+  ],
+  "input": {
+    "plant": "mio_icif:venomilia",
+    "min_gain": 16,
+    "max_gain": 23,
+    "type": "mio_icif:crop_seed"
+  },
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 960,
+  "render": {
+    "block": "minecraft:allium",
+    "type": "immersiveengineering:generic"
+  },
+  "type": "immersiveengineering:cloche"
+}

@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "mio_icif:resource/item_lead_nugget",
+    "count": 9
+  },
+  "ingredients": [
+    {
+      "tag": "c:ingots/lead"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

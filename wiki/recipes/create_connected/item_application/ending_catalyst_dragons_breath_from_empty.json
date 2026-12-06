@@ -1,0 +1,18 @@
+{
+  "ingredients": [
+    {
+      "item": "create_connected:empty_fan_catalyst"
+    },
+    [
+      {
+        "item": "create_dragons_plus:dragon_breath_bucket"
+      }
+    ]
+  ],
+  "results": [
+    {
+      "id": "create_connected:fan_ending_catalyst_dragons_breath"
+    }
+  ],
+  "type": "create:item_application"
+}

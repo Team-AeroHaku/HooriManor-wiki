@@ -1,0 +1,25 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:caesar_salad",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:bowl"
+    },
+    {
+      "tag": "c:lettuce"
+    },
+    {
+      "tag": "c:olives"
+    },
+    {
+      "tag": "c:garlic"
+    },
+    {
+      "tag": "c:toasts"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

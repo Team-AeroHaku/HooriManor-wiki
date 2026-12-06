@@ -1,0 +1,23 @@
+{
+  "result": {
+    "id": "hoori_cuisine:black_forest_cake",
+    "count": 1
+  },
+  "experience": 0.35,
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    {
+      "item": "create:bar_of_chocolate"
+    },
+    {
+      "item": "minecraft:sweet_berries"
+    },
+    {
+      "item": "farmersdelight:milk_bottle"
+    },
+    {
+      "item": "minecraft:egg"
+    }
+  ],
+  "type": "farmersdelight:cooking"
+}

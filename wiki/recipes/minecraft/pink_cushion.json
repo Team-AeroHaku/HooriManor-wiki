@@ -1,0 +1,17 @@
+{
+  "key": {
+    "#": {
+      "item": "minecraft:pink_wool_slab"
+    }
+  },
+  "pattern": [
+    "###"
+  ],
+  "result": {
+    "id": "minecraft:pink_cushion",
+    "count": 1
+  },
+  "group": "cushion",
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

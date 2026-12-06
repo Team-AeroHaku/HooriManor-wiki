@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:ginger_seed",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:gingers"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

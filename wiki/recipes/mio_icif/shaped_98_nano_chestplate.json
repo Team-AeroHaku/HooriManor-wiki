@@ -1,0 +1,22 @@
+{
+  "key": {
+    "C": {
+      "tag": "c:plates/carbon"
+    },
+    "c": {
+      "item": "mio_icif:normal/item_crystal_lev0",
+      "type": "mio_icif:electric"
+    }
+  },
+  "pattern": [
+    "C C",
+    "CcC",
+    "CCC"
+  ],
+  "result": {
+    "id": "mio_icif:armor/item_armor_nano_chestplate",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

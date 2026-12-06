@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "hoori_cuisine:seasoned_hoglin_meat",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "butchery:raw_hoglin_chunk"
+    },
+    {
+      "item": "butchery:salt"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

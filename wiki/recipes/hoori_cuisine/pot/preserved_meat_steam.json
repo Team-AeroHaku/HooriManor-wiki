@@ -1,0 +1,24 @@
+{
+  "result": {
+    "id": "hoori_cuisine:preserved_meat_steam",
+    "count": 1
+  },
+  "experience": 0.35,
+  "cookingtime": 300,
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    {
+      "item": "butchery:cooked_sausage"
+    },
+    {
+      "item": "farmersdelight:cooked_bacon"
+    },
+    {
+      "item": "butchery:raw_pork_belly"
+    },
+    {
+      "item": "farmersdelight:cabbage"
+    }
+  ],
+  "type": "farmersdelight:cooking"
+}

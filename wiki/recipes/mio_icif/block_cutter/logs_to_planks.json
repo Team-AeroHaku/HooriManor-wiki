@@ -1,0 +1,22 @@
+{
+  "energypertick": 2,
+  "hardness": 1,
+  "wood": true,
+  "ingredient": [
+    {
+      "tag": "minecraft:logs"
+    },
+    {
+      "tag": "minecraft:bamboo_blocks"
+    },
+    {
+      "tag": "c:stripped_logs"
+    }
+  ],
+  "result": {
+    "id": "minecraft:oak_planks",
+    "count": 6
+  },
+  "processingtime": 100,
+  "type": "mio_icif:block_cutter"
+}

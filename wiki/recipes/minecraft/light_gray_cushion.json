@@ -1,0 +1,17 @@
+{
+  "key": {
+    "#": {
+      "item": "minecraft:light_gray_wool_slab"
+    }
+  },
+  "pattern": [
+    "###"
+  ],
+  "result": {
+    "id": "minecraft:light_gray_cushion",
+    "count": 1
+  },
+  "group": "cushion",
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

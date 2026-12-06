@@ -1,0 +1,22 @@
+{
+  "results": [
+    {
+      "id": "croptopia:blackberry"
+    },
+    {
+      "id": "croptopia:blackberry_seed"
+    }
+  ],
+  "input": {
+    "item": "croptopia:blackberry_seed"
+  },
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 640,
+  "render": {
+    "block": "croptopia:blackberry_crop",
+    "type": "immersiveengineering:crop"
+  },
+  "type": "immersiveengineering:cloche"
+}

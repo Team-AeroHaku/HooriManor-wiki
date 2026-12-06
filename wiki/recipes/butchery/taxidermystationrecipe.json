@@ -1,0 +1,22 @@
+{
+  "key": {
+    "a": {
+      "tag": "butchery:skins"
+    },
+    "b": {
+      "tag": "minecraft:planks"
+    }
+  },
+  "pattern": [
+    "aa",
+    "bb",
+    "bb"
+  ],
+  "result": {
+    "id": "butchery:taxidermy_table",
+    "count": 1
+  },
+  "group": "butchery",
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

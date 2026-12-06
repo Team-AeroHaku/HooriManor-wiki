@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "mio_icif:wiring/cable/block_tin_cable",
+    "count": 3
+  },
+  "ingredients": [
+    {
+      "tag": "c:plates/tin"
+    },
+    {
+      "item": "mio_icif:item_tool_cutter"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

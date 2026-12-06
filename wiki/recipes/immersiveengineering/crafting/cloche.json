@@ -1,0 +1,27 @@
+{
+  "key": {
+    "c": {
+      "item": "immersiveengineering:component_iron"
+    },
+    "e": {
+      "item": "immersiveengineering:light_bulb"
+    },
+    "g": {
+      "tag": "c:glass_blocks"
+    },
+    "w": {
+      "item": "immersiveengineering:basic_engineering"
+    }
+  },
+  "pattern": [
+    "geg",
+    "gcg",
+    " w "
+  ],
+  "result": {
+    "id": "immersiveengineering:cloche",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

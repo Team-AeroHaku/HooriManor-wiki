@@ -1,0 +1,13 @@
+{
+  "category": "building",
+  "result": {
+    "id": "simplymirrorsplus:mirror_heart_panel",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "simplymirrorsplus:mirror_heart"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

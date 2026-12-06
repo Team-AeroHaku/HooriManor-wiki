@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "item": "immersiveengineering:hempcrete"
+  },
+  "result": {
+    "id": "immersiveengineering:slab_hempcrete_brick",
+    "count": 2
+  },
+  "type": "minecraft:stonecutting"
+}

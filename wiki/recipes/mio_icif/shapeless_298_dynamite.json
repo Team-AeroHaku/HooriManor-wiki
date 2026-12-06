@@ -1,0 +1,19 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "mio_icif:normal/item_dynamite",
+    "count": 3
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:paper"
+    },
+    {
+      "item": "minecraft:gunpowder"
+    },
+    {
+      "item": "minecraft:string"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

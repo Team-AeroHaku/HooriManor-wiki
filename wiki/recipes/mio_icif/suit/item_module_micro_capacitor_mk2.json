@@ -1,0 +1,28 @@
+{
+  "key": {
+    "N": {
+      "tag": "c:plates/neutron"
+    },
+    "A": {
+      "item": "mio_icif:normal/item_crystal_lev0",
+      "type": "mio_icif:electric"
+    },
+    "U": {
+      "item": "mio_icif:module/item_module_micro_capacitor"
+    },
+    "L": {
+      "item": "mio_icif:normal/item_living_circuit"
+    }
+  },
+  "pattern": [
+    "NAN",
+    "AUA",
+    "NLN"
+  ],
+  "result": {
+    "id": "mio_icif:module/item_module_micro_capacitor_mk2",
+    "count": 1
+  },
+  "category": "equipment",
+  "type": "minecraft:crafting_shaped"
+}

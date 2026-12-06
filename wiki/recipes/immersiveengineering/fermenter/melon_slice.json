@@ -1,0 +1,11 @@
+{
+  "fluid": {
+    "id": "immersiveengineering:ethanol",
+    "amount": 20
+  },
+  "input": {
+    "item": "minecraft:melon_slice"
+  },
+  "energy": 6400,
+  "type": "immersiveengineering:fermenter"
+}

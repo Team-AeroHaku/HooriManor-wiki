@@ -1,0 +1,13 @@
+{
+  "result": {
+    "id": "mio_icif:cell/item_cell_empty",
+    "count": 1
+  },
+  "processingtime": 100,
+  "energypertick": 10,
+  "ingredient": {
+    "fluid": "mio_icif:air",
+    "type": "mio_icif:fluid_cell"
+  },
+  "type": "mio_icif:extractor"
+}

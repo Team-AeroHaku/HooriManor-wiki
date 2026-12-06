@@ -1,0 +1,27 @@
+{
+  "key": {
+    "M": {
+      "item": "mio_icif:producer/block_machine_hull_basic"
+    },
+    "A": {
+      "tag": "c:plates/alloy"
+    },
+    "S": {
+      "tag": "c:plates/steel"
+    },
+    "C": {
+      "tag": "c:plates/carbon"
+    }
+  },
+  "pattern": [
+    "SCS",
+    "AMA",
+    "SCS"
+  ],
+  "result": {
+    "id": "mio_icif:producer/block_machine_hull_advanced",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,24 @@
+{
+  "result": {
+    "id": "hoori_cuisine:korean_fried_chicken",
+    "count": 1
+  },
+  "experience": 0.35,
+  "cookingtime": 150,
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    {
+      "item": "butchery:raw_chicken_wing"
+    },
+    {
+      "item": "farmersdelight:wheat_dough"
+    },
+    {
+      "item": "butchery:animal_fat"
+    },
+    {
+      "item": "minecraft:honey_bottle"
+    }
+  ],
+  "type": "farmersdelight:cooking"
+}

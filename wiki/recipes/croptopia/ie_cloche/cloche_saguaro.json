@@ -1,0 +1,22 @@
+{
+  "results": [
+    {
+      "id": "croptopia:saguaro"
+    },
+    {
+      "id": "croptopia:saguaro_seed"
+    }
+  ],
+  "input": {
+    "item": "croptopia:saguaro_seed"
+  },
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 640,
+  "render": {
+    "block": "croptopia:saguaro_crop",
+    "type": "immersiveengineering:crop"
+  },
+  "type": "immersiveengineering:cloche"
+}

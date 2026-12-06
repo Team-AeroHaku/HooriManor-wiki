@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "item": "minecraft:red_tulip"
+  },
+  "result": {
+    "id": "minecraft:red_dye",
+    "count": 2
+  },
+  "type": "refurbished_furniture:cutting_board_slicing"
+}

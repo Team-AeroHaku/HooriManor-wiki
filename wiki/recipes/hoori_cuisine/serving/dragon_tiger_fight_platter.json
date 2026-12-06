@@ -1,0 +1,25 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "hoori_cuisine:dragon_tiger_fight_platter",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "hoori_cuisine:dragon_tiger_fight"
+    },
+    {
+      "item": "hoori_cuisine:dragon_tiger_fight"
+    },
+    {
+      "item": "hoori_cuisine:dragon_tiger_fight"
+    },
+    {
+      "item": "hoori_cuisine:dragon_tiger_fight"
+    },
+    {
+      "item": "hoori_cuisine:ceramic_plate"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

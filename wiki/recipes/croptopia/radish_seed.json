@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:radish_seed",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:radishes"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,21 @@
+{
+  "key": {
+    "a": {
+      "item": "butchery:guardian_spike"
+    },
+    "b": {
+      "item": "minecraft:smooth_stone_slab"
+    }
+  },
+  "pattern": [
+    "aaa",
+    "aaa",
+    "bbb"
+  ],
+  "result": {
+    "id": "butchery:spike_trap",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

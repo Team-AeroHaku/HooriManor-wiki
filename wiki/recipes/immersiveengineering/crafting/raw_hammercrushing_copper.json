@@ -1,0 +1,9 @@
+{
+  "result": {
+    "tag": "c:dusts/copper"
+  },
+  "input": {
+    "tag": "c:raw_materials/copper"
+  },
+  "type": "immersiveengineering:hammer_crushing"
+}

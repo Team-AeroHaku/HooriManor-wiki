@@ -1,0 +1,37 @@
+{
+  "key": {
+    "B": {
+      "items": [
+        "slashblade:slashblade_silverbamboo"
+      ],
+      "request": {
+        "sword_type": [
+          "broken"
+        ],
+        "kill": 100
+      },
+      "type": "slashblade:blade"
+    },
+    "P": {
+      "item": "slashblade:proudsoul_crystal"
+    },
+    "S": {
+      "tag": "c:strings"
+    },
+    "W": {
+      "item": "minecraft:wooden_sword"
+    }
+  },
+  "pattern": [
+    "  P",
+    " B ",
+    "WS "
+  ],
+  "result": {
+    "id": "slashblade:slashblade",
+    "count": 1
+  },
+  "blade": "slashblade:rodai_wooden",
+  "category": "equipment",
+  "type": "slashblade:shaped_blade"
+}

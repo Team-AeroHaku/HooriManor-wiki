@@ -1,0 +1,25 @@
+{
+  "key": {
+    "X": {
+      "tag": "c:plates/alloy"
+    },
+    "Y": {
+      "item": "mio_icif:build/block_alloy_glass"
+    },
+    "C": {
+      "item": "mio_icif:reactor/block_reactor_chamber",
+      "type": "mio_icif:electric"
+    }
+  },
+  "pattern": [
+    "XYX",
+    "YCY",
+    "XYX"
+  ],
+  "result": {
+    "id": "mio_icif:reactor/block_steam_reactor_chamber",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

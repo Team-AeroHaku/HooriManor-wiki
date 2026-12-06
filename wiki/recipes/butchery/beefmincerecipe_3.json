@@ -1,0 +1,14 @@
+{
+  "result": {
+    "id": "butchery:cooked_beef_mince",
+    "count": 1
+  },
+  "experience": 1.0,
+  "cookingtime": 200,
+  "group": "beef",
+  "category": "misc",
+  "ingredient": {
+    "item": "butchery:raw_beef_mince"
+  },
+  "type": "minecraft:campfire_cooking"
+}

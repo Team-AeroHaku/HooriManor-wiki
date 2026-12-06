@@ -1,0 +1,18 @@
+{
+  "key": {
+    "s": {
+      "item": "immersiveengineering:alu_scaffolding_standard"
+    }
+  },
+  "pattern": [
+    "sss",
+    "ss ",
+    "s  "
+  ],
+  "result": {
+    "id": "immersiveengineering:alu_slope",
+    "count": 4
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

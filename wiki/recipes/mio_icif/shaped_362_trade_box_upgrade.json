@@ -1,0 +1,24 @@
+{
+  "key": {
+    "A": {
+      "tag": "c:circuits/advanced"
+    },
+    "U": {
+      "fluid": "mio_icif:uumatter",
+      "type": "mio_icif:fluid_cell"
+    },
+    "I": {
+      "tag": "c:ingots/iron"
+    }
+  },
+  "pattern": [
+    "AUA",
+    " I "
+  ],
+  "result": {
+    "id": "mio_icif:normal/item_trade_box_upgrade",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

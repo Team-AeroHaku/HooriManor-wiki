@@ -1,0 +1,23 @@
+{
+  "results": [
+    {
+      "id": "mio_icif:resource/item_terra_wart",
+      "count": 2
+    }
+  ],
+  "input": {
+    "plant": "mio_icif:terrawart",
+    "min_gain": 16,
+    "max_gain": 23,
+    "type": "mio_icif:crop_seed"
+  },
+  "soil": {
+    "item": "minecraft:snow_block"
+  },
+  "time": 1280,
+  "render": {
+    "block": "minecraft:nether_wart",
+    "type": "immersiveengineering:crop"
+  },
+  "type": "immersiveengineering:cloche"
+}

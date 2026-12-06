@@ -1,0 +1,23 @@
+{
+  "results": [
+    {
+      "id": "minecraft:pink_dye",
+      "count": 4
+    }
+  ],
+  "input": {
+    "plant": "mio_icif:meat_rose",
+    "min_gain": 16,
+    "max_gain": 23,
+    "type": "mio_icif:crop_seed"
+  },
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 1600,
+  "render": {
+    "block": "minecraft:rose_bush",
+    "type": "immersiveengineering:generic"
+  },
+  "type": "immersiveengineering:cloche"
+}

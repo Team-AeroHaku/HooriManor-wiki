@@ -1,0 +1,22 @@
+{
+  "results": [
+    {
+      "id": "croptopia:spinach"
+    },
+    {
+      "id": "croptopia:spinach_seed"
+    }
+  ],
+  "input": {
+    "item": "croptopia:spinach_seed"
+  },
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 640,
+  "render": {
+    "block": "croptopia:spinach_crop",
+    "type": "immersiveengineering:crop"
+  },
+  "type": "immersiveengineering:cloche"
+}

@@ -1,0 +1,27 @@
+{
+  "result": {
+    "id": "hoori_cuisine:cheesecake",
+    "count": 1
+  },
+  "experience": 0.35,
+  "cookingtime": 250,
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    {
+      "item": "croptopia:cheese"
+    },
+    {
+      "item": "minecraft:egg"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "croptopia:flour"
+    },
+    {
+      "item": "farmersdelight:milk_bottle"
+    }
+  ],
+  "type": "farmersdelight:cooking"
+}

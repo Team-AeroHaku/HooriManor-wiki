@@ -1,0 +1,29 @@
+{
+  "key": {
+    "N": {
+      "tag": "c:plates/niobium_titanium"
+    },
+    "R": {
+      "item": "mio_icif:producer/block_miner_elc",
+      "type": "mio_icif:electric"
+    },
+    "C": {
+      "tag": "c:circuits/advanced"
+    },
+    "M": {
+      "item": "mio_icif:oilrig/block_oil_rig_base",
+      "type": "mio_icif:electric"
+    }
+  },
+  "pattern": [
+    "NRN",
+    "CMC",
+    "NRN"
+  ],
+  "result": {
+    "id": "mio_icif:oilrig/block_oil_rig_core",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

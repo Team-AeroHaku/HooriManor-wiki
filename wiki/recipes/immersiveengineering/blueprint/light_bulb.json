@@ -1,0 +1,27 @@
+{
+  "category": "components",
+  "result": {
+    "id": "immersiveengineering:light_bulb",
+    "count": 3
+  },
+  "inputs": [
+    {
+      "tag": "c:glass_blocks"
+    },
+    {
+      "basePredicate": [
+        {
+          "tag": "c:paper"
+        },
+        {
+          "item": "minecraft:bamboo"
+        }
+      ],
+      "count": 3
+    },
+    {
+      "tag": "c:ingots/copper"
+    }
+  ],
+  "type": "immersiveengineering:blueprint"
+}

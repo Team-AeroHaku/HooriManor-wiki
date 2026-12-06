@@ -1,0 +1,13 @@
+{
+  "result": {
+    "id": "mio_icif:reactor/item_reactor_lithium_cell",
+    "count": 1
+  },
+  "can": {
+    "item": "mio_icif:normal/item_fuel_rod"
+  },
+  "food": {
+    "tag": "c:dusts/lithium"
+  },
+  "type": "mio_icif:canning"
+}

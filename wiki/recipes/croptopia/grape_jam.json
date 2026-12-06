@@ -1,0 +1,19 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:grape_jam",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:grapes"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "croptopia:cooking_pot"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,26 @@
+{
+  "result": {
+    "id": "hoori_cuisine:boiled_beef_sichuan",
+    "count": 1
+  },
+  "experience": 0.35,
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    {
+      "item": "minecraft:beef"
+    },
+    {
+      "item": "farmersdelight:cabbage"
+    },
+    {
+      "item": "farmersdelight:onion"
+    },
+    {
+      "item": "butchery:animal_fat"
+    },
+    {
+      "item": "farmersdelight:tomato"
+    }
+  ],
+  "type": "farmersdelight:cooking"
+}

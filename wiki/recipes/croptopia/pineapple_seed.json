@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:pineapple_seed",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:pineapples"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

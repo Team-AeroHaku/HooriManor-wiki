@@ -1,0 +1,28 @@
+{
+  "key": {
+    "S": {
+      "tag": "c:plates/titanium"
+    },
+    "B": {
+      "item": "mio_icif:normal/item_crystal_lev0",
+      "type": "mio_icif:electric"
+    },
+    "J": {
+      "item": "mio_icif:armor/item_armor_jetpack_electric",
+      "type": "mio_icif:electric"
+    },
+    "P": {
+      "item": "mio_icif:upgrade/fluid_ejector_upgrade"
+    }
+  },
+  "pattern": [
+    "SBS",
+    "SJS",
+    "P P"
+  ],
+  "result": {
+    "id": "mio_icif:armor/item_armor_advanced_jetpack",
+    "count": 1
+  },
+  "type": "mio_icif:charge_carrying"
+}

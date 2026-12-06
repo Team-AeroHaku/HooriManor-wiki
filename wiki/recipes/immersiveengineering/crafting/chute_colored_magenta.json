@@ -1,0 +1,18 @@
+{
+  "key": {
+    "s": {
+      "item": "immersiveengineering:sheetmetal_colored_magenta"
+    }
+  },
+  "pattern": [
+    "s s",
+    "s s",
+    "s s"
+  ],
+  "result": {
+    "id": "immersiveengineering:chute_colored_magenta",
+    "count": 12
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

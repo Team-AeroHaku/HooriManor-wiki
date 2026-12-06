@@ -1,0 +1,21 @@
+{
+  "materials": [
+    {
+      "ingredient": {
+        "item": "refurbished_furniture:light_toaster"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:black_dye"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "id": "refurbished_furniture:dark_toaster",
+    "count": 1
+  },
+  "type": "refurbished_furniture:workbench_constructing"
+}

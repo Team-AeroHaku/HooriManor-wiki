@@ -1,0 +1,21 @@
+{
+  "key": {
+    "c": {
+      "tag": "c:ingots/copper"
+    },
+    "i": {
+      "tag": "c:plates/steel"
+    }
+  },
+  "pattern": [
+    "i i",
+    " c ",
+    "i i"
+  ],
+  "result": {
+    "id": "immersiveengineering:component_steel",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

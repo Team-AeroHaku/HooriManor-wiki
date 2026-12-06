@@ -1,0 +1,15 @@
+{
+  "result": {
+    "id": "immersiveengineering:acetaldehyde",
+    "amount": 8
+  },
+  "input0": {
+    "tag": "c:ethanol",
+    "amount": 8
+  },
+  "catalyst": {
+    "tag": "c:plates/silver"
+  },
+  "energy": 120,
+  "type": "immersiveengineering:refinery"
+}

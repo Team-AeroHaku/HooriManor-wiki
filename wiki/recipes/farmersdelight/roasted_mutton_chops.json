@@ -1,0 +1,25 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "farmersdelight:roasted_mutton_chops",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "farmersdelight:cooked_mutton_chops"
+    },
+    {
+      "tag": "c:crops/beetroot"
+    },
+    {
+      "item": "minecraft:bowl"
+    },
+    {
+      "item": "farmersdelight:cooked_rice"
+    },
+    {
+      "tag": "c:crops/tomato"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

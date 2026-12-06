@@ -1,0 +1,12 @@
+{
+  "result": {
+    "id": "minecraft:stick",
+    "count": 1
+  },
+  "processingtime": 100,
+  "energypertick": 10,
+  "ingredient": {
+    "item": "minecraft:bamboo"
+  },
+  "type": "mio_icif:extractor"
+}

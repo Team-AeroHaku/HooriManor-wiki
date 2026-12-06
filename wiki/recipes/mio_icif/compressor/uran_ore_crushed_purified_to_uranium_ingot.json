@@ -1,0 +1,12 @@
+{
+  "processingtime": 400,
+  "energypertick": 20,
+  "ingredient": {
+    "tag": "c:purified_ores/uranium"
+  },
+  "result": {
+    "id": "mio_icif:resource/item_uranium_ingot",
+    "count": 1
+  },
+  "type": "mio_icif:compressor"
+}

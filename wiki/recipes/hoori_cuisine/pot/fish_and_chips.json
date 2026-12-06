@@ -1,0 +1,23 @@
+{
+  "result": {
+    "id": "hoori_cuisine:fish_and_chips",
+    "count": 1
+  },
+  "experience": 0.35,
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    {
+      "item": "butchery:cooked_cod_fillet"
+    },
+    {
+      "item": "farmersdelight:wheat_dough"
+    },
+    {
+      "item": "butchery:animal_fat"
+    },
+    {
+      "item": "minecraft:baked_potato"
+    }
+  ],
+  "type": "farmersdelight:cooking"
+}

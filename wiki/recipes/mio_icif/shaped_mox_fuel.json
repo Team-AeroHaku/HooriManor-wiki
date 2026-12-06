@@ -1,0 +1,21 @@
+{
+  "key": {
+    "U": {
+      "item": "mio_icif:resource/item_uran_238"
+    },
+    "P": {
+      "item": "mio_icif:resource/item_plutonium"
+    }
+  },
+  "pattern": [
+    "UUU",
+    "PPP",
+    "UUU"
+  ],
+  "result": {
+    "id": "mio_icif:resource/item_mox",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

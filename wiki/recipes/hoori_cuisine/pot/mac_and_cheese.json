@@ -1,0 +1,23 @@
+{
+  "result": {
+    "id": "hoori_cuisine:mac_and_cheese",
+    "count": 1
+  },
+  "experience": 0.35,
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    {
+      "item": "farmersdelight:raw_pasta"
+    },
+    {
+      "item": "croptopia:cheese"
+    },
+    {
+      "item": "farmersdelight:milk_bottle"
+    },
+    {
+      "item": "croptopia:butter"
+    }
+  ],
+  "type": "farmersdelight:cooking"
+}

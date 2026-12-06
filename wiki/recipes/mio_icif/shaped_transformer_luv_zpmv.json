@@ -1,0 +1,29 @@
+{
+  "key": {
+    "C": {
+      "item": "mio_icif:wiring/cable/block_superconducting_cable"
+    },
+    "S": {
+      "tag": "c:circuits/elite"
+    },
+    "T": {
+      "item": "mio_icif:wiring/transformer_iv_luv",
+      "type": "mio_icif:electric"
+    },
+    "B": {
+      "item": "mio_icif:wiring/block_eesu",
+      "type": "mio_icif:electric"
+    }
+  },
+  "pattern": [
+    " C ",
+    "STB",
+    " C "
+  ],
+  "result": {
+    "id": "mio_icif:wiring/transformer_luv_zpmv",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

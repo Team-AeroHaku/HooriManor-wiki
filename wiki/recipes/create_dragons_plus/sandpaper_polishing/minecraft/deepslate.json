@@ -1,0 +1,13 @@
+{
+  "ingredients": [
+    {
+      "item": "minecraft:deepslate"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:polished_deepslate"
+    }
+  ],
+  "type": "create:sandpaper_polishing"
+}

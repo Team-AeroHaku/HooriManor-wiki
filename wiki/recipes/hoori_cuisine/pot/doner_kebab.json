@@ -1,0 +1,23 @@
+{
+  "result": {
+    "id": "hoori_cuisine:doner_kebab",
+    "count": 1
+  },
+  "experience": 0.35,
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    {
+      "item": "butchery:raw_lamb_shoulder"
+    },
+    {
+      "item": "farmersdelight:onion"
+    },
+    {
+      "item": "butchery:salt"
+    },
+    {
+      "item": "minecraft:bread"
+    }
+  ],
+  "type": "farmersdelight:cooking"
+}

@@ -1,0 +1,16 @@
+{
+  "key": {
+    "B": {
+      "item": "mio_icif:block_bronze"
+    }
+  },
+  "pattern": [
+    "B"
+  ],
+  "result": {
+    "id": "mio_icif:resource/item_ingot_bronze",
+    "count": 9
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

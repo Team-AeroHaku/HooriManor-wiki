@@ -1,0 +1,10 @@
+{
+  "result": {
+    "tag": "c:dusts/coal"
+  },
+  "input": {
+    "item": "minecraft:coal"
+  },
+  "energy": 2400,
+  "type": "immersiveengineering:crusher"
+}

@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:turmeric_seed",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:turmeric"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,26 @@
+{
+  "baseRecipe": {
+    "key": {
+      "c": {
+        "item": "immersiveengineering:wirecutter"
+      },
+      "f": {
+        "tag": "c:fabric_hemp"
+      },
+      "s": {
+        "item": "immersiveengineering:screwdriver"
+      }
+    },
+    "pattern": [
+      "sc ",
+      "fff"
+    ],
+    "result": {
+      "id": "immersiveengineering:maintenance_kit",
+      "count": 1
+    },
+    "category": "misc",
+    "type": "minecraft:crafting_shaped"
+  },
+  "type": "immersiveengineering:no_container_item"
+}

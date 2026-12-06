@@ -1,0 +1,21 @@
+{
+  "key": {
+    "B": {
+      "tag": "c:rotor_blades/iron"
+    },
+    "A": {
+      "tag": "c:shafts/iron"
+    }
+  },
+  "pattern": [
+    " B ",
+    "BAB",
+    " B "
+  ],
+  "result": {
+    "id": "mio_icif:rotors/item_iron_rotor",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

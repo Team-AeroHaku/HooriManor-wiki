@@ -1,0 +1,10 @@
+{
+  "result": {
+    "tag": "c:dusts/nickel"
+  },
+  "input": {
+    "tag": "c:ingots/nickel"
+  },
+  "energy": 3000,
+  "type": "immersiveengineering:crusher"
+}

@@ -1,0 +1,32 @@
+{
+  "power": 0.2,
+  "result": {
+    "id": "touhou_little_maid:chisel",
+    "count": 1
+  },
+  "entity": "minecraft:item",
+  "lang": "jei.touhou_little_maid.altar_craft.item_craft.result",
+  "group": "altar_recipe",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:rods/wooden"
+    },
+    {
+      "tag": "c:rods/wooden"
+    },
+    {
+      "tag": "c:ingots/iron"
+    },
+    {
+      "tag": "c:ingots/iron"
+    },
+    {
+      "tag": "c:dyes/yellow"
+    },
+    {
+      "tag": "c:dyes/red"
+    }
+  ],
+  "type": "touhou_little_maid:altar_recipe_serializers"
+}

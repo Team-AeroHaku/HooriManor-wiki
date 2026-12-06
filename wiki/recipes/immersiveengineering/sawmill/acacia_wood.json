@@ -1,0 +1,24 @@
+{
+  "result": {
+    "id": "minecraft:acacia_planks",
+    "count": 6
+  },
+  "stripped": {
+    "id": "minecraft:stripped_acacia_wood"
+  },
+  "input": {
+    "item": "minecraft:acacia_wood"
+  },
+  "energy": 1600,
+  "strippingSecondaries": [
+    {
+      "tag": "c:dusts/wood"
+    }
+  ],
+  "secondaryOutputs": [
+    {
+      "tag": "c:dusts/wood"
+    }
+  ],
+  "type": "immersiveengineering:sawmill"
+}

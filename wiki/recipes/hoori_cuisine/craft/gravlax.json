@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "hoori_cuisine:gravlax",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:salmon"
+    },
+    {
+      "item": "butchery:salt"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

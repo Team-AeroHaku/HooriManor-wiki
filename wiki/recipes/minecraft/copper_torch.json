@@ -1,0 +1,29 @@
+{
+  "key": {
+    "#": {
+      "item": "minecraft:stick"
+    },
+    "C": {
+      "tag": "c:nuggets/copper"
+    },
+    "X": [
+      {
+        "item": "minecraft:coal"
+      },
+      {
+        "item": "minecraft:charcoal"
+      }
+    ]
+  },
+  "pattern": [
+    "C",
+    "X",
+    "#"
+  ],
+  "result": {
+    "id": "minecraft:copper_torch",
+    "count": 4
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

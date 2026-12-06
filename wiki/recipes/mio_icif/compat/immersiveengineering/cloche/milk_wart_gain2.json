@@ -1,0 +1,23 @@
+{
+  "results": [
+    {
+      "id": "mio_icif:resource/item_milk_wart",
+      "count": 2
+    }
+  ],
+  "input": {
+    "plant": "mio_icif:milk_wart",
+    "min_gain": 16,
+    "max_gain": 23,
+    "type": "mio_icif:crop_seed"
+  },
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 1440,
+  "render": {
+    "block": "minecraft:brown_mushroom",
+    "type": "immersiveengineering:generic"
+  },
+  "type": "immersiveengineering:cloche"
+}

@@ -1,0 +1,28 @@
+{
+  "key": {
+    "a": {
+      "item": "butchery:spiked_dragon_bone"
+    },
+    "b": {
+      "item": "butchery:dragon_smithing_template"
+    },
+    "c": {
+      "item": "butchery:dragon_scale"
+    },
+    "d": {
+      "item": "butchery:dragon_scale_block"
+    }
+  },
+  "pattern": [
+    "aba",
+    "cdc",
+    "cac"
+  ],
+  "result": {
+    "id": "butchery:dragon_smithing_template",
+    "count": 2
+  },
+  "group": "dragon",
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

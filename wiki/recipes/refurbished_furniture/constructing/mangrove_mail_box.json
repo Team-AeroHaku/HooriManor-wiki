@@ -1,0 +1,15 @@
+{
+  "materials": [
+    {
+      "ingredient": {
+        "item": "minecraft:mangrove_planks"
+      },
+      "count": 8
+    }
+  ],
+  "result": {
+    "id": "refurbished_furniture:mangrove_mail_box",
+    "count": 1
+  },
+  "type": "refurbished_furniture:workbench_constructing"
+}

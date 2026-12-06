@@ -1,0 +1,22 @@
+{
+  "results": [
+    {
+      "id": "minecraft:nether_wart",
+      "count": 2
+    }
+  ],
+  "input": {
+    "plant": "mio_icif:netherwart",
+    "max_gain": 7,
+    "type": "mio_icif:crop_seed"
+  },
+  "soil": {
+    "item": "minecraft:soul_sand"
+  },
+  "time": 1280,
+  "render": {
+    "block": "minecraft:nether_wart",
+    "type": "immersiveengineering:crop"
+  },
+  "type": "immersiveengineering:cloche"
+}

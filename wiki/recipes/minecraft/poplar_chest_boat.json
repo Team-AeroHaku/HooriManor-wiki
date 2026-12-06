@@ -1,0 +1,17 @@
+{
+  "group": "chest_boat",
+  "category": "misc",
+  "result": {
+    "id": "minecraft:poplar_chest_boat",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:chest"
+    },
+    {
+      "item": "minecraft:poplar_boat"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

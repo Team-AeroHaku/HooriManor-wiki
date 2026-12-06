@@ -1,0 +1,19 @@
+{
+  "ingredients": [
+    {
+      "tag": "c:crops/tomato"
+    },
+    {
+      "tag": "c:crops/tomato"
+    },
+    {
+      "item": "minecraft:bowl"
+    }
+  ],
+  "results": [
+    {
+      "id": "farmersdelight:tomato_sauce"
+    }
+  ],
+  "type": "create:mixing"
+}

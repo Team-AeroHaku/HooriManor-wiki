@@ -1,0 +1,24 @@
+{
+  "key": {
+    "G": {
+      "item": "mio_icif:build/block_alloy_glass"
+    },
+    "U": {
+      "tag": "mio_icif:irradiant_uranium"
+    },
+    "D": {
+      "item": "minecraft:glowstone_dust"
+    }
+  },
+  "pattern": [
+    "GGG",
+    "UDU",
+    "GGG"
+  ],
+  "result": {
+    "id": "mio_icif:build/block_irradiant_glass_pane",
+    "count": 8
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,22 @@
+{
+  "results": [
+    {
+      "id": "croptopia:tomatillo"
+    },
+    {
+      "id": "croptopia:tomatillo_seed"
+    }
+  ],
+  "input": {
+    "item": "croptopia:tomatillo_seed"
+  },
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 640,
+  "render": {
+    "block": "croptopia:tomatillo_crop",
+    "type": "immersiveengineering:crop"
+  },
+  "type": "immersiveengineering:cloche"
+}

@@ -1,0 +1,14 @@
+{
+  "ingredients": [
+    {
+      "item": "croptopia:cinnamon_wood"
+    }
+  ],
+  "results": [
+    {
+      "id": "croptopia:stripped_cinnamon_wood"
+    }
+  ],
+  "processing_time": 50,
+  "type": "create:cutting"
+}

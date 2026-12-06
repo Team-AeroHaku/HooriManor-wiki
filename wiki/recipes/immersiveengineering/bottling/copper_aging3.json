@@ -1,0 +1,15 @@
+{
+  "results": [
+    {
+      "id": "minecraft:oxidized_copper"
+    }
+  ],
+  "input": {
+    "item": "minecraft:weathered_copper"
+  },
+  "fluid": {
+    "tag": "c:redstone_acid",
+    "amount": 125
+  },
+  "type": "immersiveengineering:bottling_machine"
+}

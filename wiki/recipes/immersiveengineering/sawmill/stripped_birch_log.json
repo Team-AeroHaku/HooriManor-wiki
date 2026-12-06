@@ -1,0 +1,22 @@
+{
+  "result": {
+    "id": "minecraft:birch_planks",
+    "count": 6
+  },
+  "input": [
+    {
+      "item": "minecraft:stripped_birch_log"
+    },
+    {
+      "item": "minecraft:stripped_birch_wood"
+    }
+  ],
+  "energy": 800,
+  "strippingSecondaries": [],
+  "secondaryOutputs": [
+    {
+      "tag": "c:dusts/wood"
+    }
+  ],
+  "type": "immersiveengineering:sawmill"
+}

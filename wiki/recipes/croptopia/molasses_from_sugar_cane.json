@@ -1,0 +1,13 @@
+{
+  "result": {
+    "id": "croptopia:molasses",
+    "count": 1
+  },
+  "experience": 0.2,
+  "cookingtime": 200,
+  "category": "misc",
+  "ingredient": {
+    "item": "minecraft:sugar_cane"
+  },
+  "type": "minecraft:smelting"
+}

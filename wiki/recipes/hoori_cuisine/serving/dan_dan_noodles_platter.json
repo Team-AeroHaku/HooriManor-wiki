@@ -1,0 +1,25 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "hoori_cuisine:dan_dan_noodles_platter",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "hoori_cuisine:dan_dan_noodles"
+    },
+    {
+      "item": "hoori_cuisine:dan_dan_noodles"
+    },
+    {
+      "item": "hoori_cuisine:dan_dan_noodles"
+    },
+    {
+      "item": "hoori_cuisine:dan_dan_noodles"
+    },
+    {
+      "item": "hoori_cuisine:ceramic_plate"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

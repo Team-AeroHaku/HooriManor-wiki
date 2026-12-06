@@ -1,0 +1,11 @@
+{
+  "result": {
+    "tag": "c:plates/tin"
+  },
+  "input": {
+    "tag": "c:ingots/tin"
+  },
+  "mold": "immersiveengineering:mold_plate",
+  "energy": 2400,
+  "type": "immersiveengineering:metal_press"
+}

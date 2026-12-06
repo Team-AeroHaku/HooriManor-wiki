@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "item": "minecraft:quartz_slab"
+  },
+  "result": {
+    "id": "minecraft:quartz",
+    "count": 2
+  },
+  "type": "mio_icif:powder"
+}

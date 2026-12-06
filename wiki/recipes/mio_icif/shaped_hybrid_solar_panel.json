@@ -1,0 +1,34 @@
+{
+  "key": {
+    "P": {
+      "tag": "c:plates/carbon"
+    },
+    "L": {
+      "item": "minecraft:lapis_block"
+    },
+    "I": {
+      "item": "mio_icif:resource/item_iridium"
+    },
+    "A": {
+      "item": "mio_icif:generator/block_advanced_solar_panel",
+      "type": "mio_icif:electric"
+    },
+    "C": {
+      "tag": "c:circuits/advanced"
+    },
+    "S": {
+      "item": "mio_icif:resource/item_enriched_sunnarium"
+    }
+  },
+  "pattern": [
+    "PLP",
+    "IAI",
+    "CSC"
+  ],
+  "result": {
+    "id": "mio_icif:generator/block_hybrid_solar_panel",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

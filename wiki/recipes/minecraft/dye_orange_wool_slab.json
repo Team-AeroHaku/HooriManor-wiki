@@ -1,0 +1,17 @@
+{
+  "group": "wool_slabs",
+  "category": "building",
+  "result": {
+    "id": "minecraft:orange_wool_slab",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:orange_dye"
+    },
+    {
+      "tag": "minecraft:wool_slabs"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

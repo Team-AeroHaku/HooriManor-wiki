@@ -1,0 +1,27 @@
+{
+  "result": {
+    "id": "hoori_cuisine:goulash",
+    "count": 1
+  },
+  "experience": 0.35,
+  "cookingtime": 300,
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    {
+      "item": "minecraft:beef"
+    },
+    {
+      "item": "farmersdelight:tomato"
+    },
+    {
+      "item": "croptopia:bellpepper"
+    },
+    {
+      "item": "croptopia:chile_pepper"
+    },
+    {
+      "item": "farmersdelight:onion"
+    }
+  ],
+  "type": "farmersdelight:cooking"
+}

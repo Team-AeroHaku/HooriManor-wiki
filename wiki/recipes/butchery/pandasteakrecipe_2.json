@@ -1,0 +1,14 @@
+{
+  "result": {
+    "id": "butchery:cooked_panda_steak",
+    "count": 1
+  },
+  "experience": 1.0,
+  "cookingtime": 100,
+  "group": "panda",
+  "category": "misc",
+  "ingredient": {
+    "item": "butchery:raw_panda_steak"
+  },
+  "type": "minecraft:smoking"
+}

@@ -1,0 +1,23 @@
+{
+  "key": {
+    "P": {
+      "tag": "c:plates/iron"
+    },
+    "D": {
+      "item": "minecraft:dispenser"
+    },
+    "B": {
+      "item": "minecraft:bucket"
+    }
+  },
+  "pattern": [
+    "PDP",
+    "PBP"
+  ],
+  "result": {
+    "id": "mio_icif:pipe/block_pipe_ejector",
+    "count": 2
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

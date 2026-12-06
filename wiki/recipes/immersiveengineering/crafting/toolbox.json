@@ -1,0 +1,23 @@
+{
+  "key": {
+    "c": {
+      "item": "immersiveengineering:crate"
+    },
+    "p": {
+      "tag": "c:plates/aluminum"
+    },
+    "r": {
+      "tag": "c:dyes/red"
+    }
+  },
+  "pattern": [
+    "ppp",
+    "rcr"
+  ],
+  "result": {
+    "id": "immersiveengineering:toolbox",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

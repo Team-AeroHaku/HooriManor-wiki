@@ -1,0 +1,22 @@
+{
+  "results": [
+    {
+      "id": "croptopia:cabbage"
+    },
+    {
+      "id": "croptopia:cabbage_seed"
+    }
+  ],
+  "input": {
+    "item": "croptopia:cabbage_seed"
+  },
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 640,
+  "render": {
+    "block": "croptopia:cabbage_crop",
+    "type": "immersiveengineering:crop"
+  },
+  "type": "immersiveengineering:cloche"
+}

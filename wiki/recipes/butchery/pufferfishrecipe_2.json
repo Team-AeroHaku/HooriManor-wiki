@@ -1,0 +1,14 @@
+{
+  "result": {
+    "id": "butchery:cooked_pufferfish",
+    "count": 1
+  },
+  "experience": 1.0,
+  "cookingtime": 100,
+  "group": "pufferfish",
+  "category": "misc",
+  "ingredient": {
+    "item": "butchery:raw_pufferfish"
+  },
+  "type": "minecraft:smoking"
+}

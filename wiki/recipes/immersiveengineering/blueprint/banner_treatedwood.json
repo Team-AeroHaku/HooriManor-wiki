@@ -1,0 +1,15 @@
+{
+  "category": "bannerpatterns",
+  "result": {
+    "id": "immersiveengineering:bannerpattern_treated_wood"
+  },
+  "inputs": [
+    {
+      "tag": "c:paper"
+    },
+    {
+      "tag": "immersiveengineering:treated_wood"
+    }
+  ],
+  "type": "immersiveengineering:blueprint"
+}

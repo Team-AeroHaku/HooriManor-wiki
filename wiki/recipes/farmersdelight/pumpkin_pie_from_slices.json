@@ -1,0 +1,18 @@
+{
+  "key": {
+    "#": {
+      "item": "farmersdelight:pumpkin_pie_slice"
+    }
+  },
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "result": {
+    "id": "minecraft:pumpkin_pie",
+    "count": 1
+  },
+  "group": "fd_pumpkin_pie",
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

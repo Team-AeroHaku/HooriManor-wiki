@@ -1,0 +1,22 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:spaghetti_squash",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:squashes"
+    },
+    {
+      "tag": "c:chile_peppers"
+    },
+    {
+      "tag": "c:olive_oils"
+    },
+    {
+      "item": "croptopia:frying_pan"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

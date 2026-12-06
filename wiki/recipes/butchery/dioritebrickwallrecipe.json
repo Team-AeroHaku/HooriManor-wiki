@@ -1,0 +1,17 @@
+{
+  "key": {
+    "a": {
+      "item": "butchery:diorite_bricks"
+    }
+  },
+  "pattern": [
+    "aaa",
+    "aaa"
+  ],
+  "result": {
+    "id": "butchery:diorite_brick_wall",
+    "count": 6
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

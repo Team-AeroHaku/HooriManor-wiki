@@ -1,0 +1,11 @@
+{
+  "count": 8,
+  "ingredient": {
+    "item": "minecraft:melon"
+  },
+  "result": {
+    "id": "mio_icif:normal/item_biochaff",
+    "count": 1
+  },
+  "type": "mio_icif:powder"
+}

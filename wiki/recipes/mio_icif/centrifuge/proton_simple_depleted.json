@@ -1,0 +1,17 @@
+{
+  "minheat": 4000,
+  "secondaryCount": 1,
+  "primaryResult": {
+    "id": "mio_icif:resource/item_uran_238",
+    "count": 1
+  },
+  "primaryCount": 4,
+  "secondaryResult": {
+    "id": "mio_icif:resource/item_iron_dust",
+    "count": 1
+  },
+  "ingredient": {
+    "item": "mio_icif:reactor/item_reactor_proton_simple_depleted"
+  },
+  "type": "mio_icif:centrifuge"
+}

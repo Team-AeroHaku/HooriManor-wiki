@@ -1,0 +1,12 @@
+{
+  "category": "food",
+  "ingredient": {
+    "item": "refurbished_furniture:raw_vegetable_pizza"
+  },
+  "result": {
+    "id": "refurbished_furniture:cooked_vegetable_pizza",
+    "count": 1
+  },
+  "time": 1200,
+  "type": "refurbished_furniture:oven_baking"
+}

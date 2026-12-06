@@ -1,0 +1,19 @@
+{
+  "ingredients": [
+    {
+      "tag": "create_dragons_plus:dyes/minecraft/blue"
+    },
+    {
+      "type": "neoforge:single",
+      "fluid": "minecraft:water",
+      "amount": 250
+    }
+  ],
+  "results": [
+    {
+      "id": "create_dragons_plus:blue_dye",
+      "amount": 250
+    }
+  ],
+  "type": "create:mixing"
+}

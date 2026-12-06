@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "mio_icif:resource/item_raw_lead_ore",
+    "count": 9
+  },
+  "ingredients": [
+    {
+      "tag": "c:storage_blocks/raw_lead"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

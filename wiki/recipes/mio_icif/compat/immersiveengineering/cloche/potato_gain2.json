@@ -1,0 +1,23 @@
+{
+  "results": [
+    {
+      "id": "minecraft:potato",
+      "count": 4
+    }
+  ],
+  "input": {
+    "plant": "mio_icif:potato",
+    "min_gain": 16,
+    "max_gain": 23,
+    "type": "mio_icif:crop_seed"
+  },
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 800,
+  "render": {
+    "block": "minecraft:potatoes",
+    "type": "immersiveengineering:crop"
+  },
+  "type": "immersiveengineering:cloche"
+}

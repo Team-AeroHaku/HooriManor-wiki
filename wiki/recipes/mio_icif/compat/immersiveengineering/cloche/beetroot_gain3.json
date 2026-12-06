@@ -1,0 +1,22 @@
+{
+  "results": [
+    {
+      "id": "minecraft:beetroot",
+      "count": 6
+    }
+  ],
+  "input": {
+    "plant": "mio_icif:beetroot",
+    "min_gain": 24,
+    "type": "mio_icif:crop_seed"
+  },
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 640,
+  "render": {
+    "block": "minecraft:beetroots",
+    "type": "immersiveengineering:crop"
+  },
+  "type": "immersiveengineering:cloche"
+}

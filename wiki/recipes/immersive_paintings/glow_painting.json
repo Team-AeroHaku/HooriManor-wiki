@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "immersive_paintings:glow_painting",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "immersive_paintings:painting"
+    },
+    {
+      "item": "minecraft:glow_ink_sac"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

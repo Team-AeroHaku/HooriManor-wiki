@@ -1,0 +1,28 @@
+{
+  "key": {
+    "S": {
+      "tag": "c:plates/titanium"
+    },
+    "G": {
+      "item": "mio_icif:generator/block_kinetic_generator",
+      "type": "mio_icif:electric"
+    },
+    "M": {
+      "item": "mio_icif:rotors/item_titanium_iron_alloy_rotor"
+    },
+    "X": {
+      "tag": "c:circuits/elite"
+    }
+  },
+  "pattern": [
+    "SSS",
+    "GMX",
+    "SSS"
+  ],
+  "result": {
+    "id": "mio_icif:generator/block_turbo_kinetic_generator",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

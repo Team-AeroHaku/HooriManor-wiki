@@ -1,0 +1,11 @@
+{
+  "processingtime": 200,
+  "ingredient": {
+    "item": "mio_icif:resource/item_iridium"
+  },
+  "result": {
+    "id": "mio_icif:resource/item_iridium_ingot",
+    "count": 1
+  },
+  "type": "mio_icif:metal_former_extruding"
+}

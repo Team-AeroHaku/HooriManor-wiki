@@ -1,0 +1,15 @@
+{
+  "materials": [
+    {
+      "ingredient": {
+        "item": "minecraft:oak_planks"
+      },
+      "count": 6
+    }
+  ],
+  "result": {
+    "id": "refurbished_furniture:oak_desk",
+    "count": 1
+  },
+  "type": "refurbished_furniture:workbench_constructing"
+}

@@ -1,0 +1,21 @@
+{
+  "materials": [
+    {
+      "ingredient": {
+        "item": "minecraft:iron_ingot"
+      },
+      "count": 2
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:redstone"
+      },
+      "count": 3
+    }
+  ],
+  "result": {
+    "id": "refurbished_furniture:light_lightswitch",
+    "count": 1
+  },
+  "type": "refurbished_furniture:workbench_constructing"
+}

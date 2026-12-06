@@ -1,0 +1,26 @@
+{
+  "key": {
+    "c": {
+      "item": "immersiveengineering:conveyor_basic"
+    },
+    "i": [
+      {
+        "tag": "c:rods/iron"
+      },
+      {
+        "tag": "c:rods/steel"
+      }
+    ]
+  },
+  "pattern": [
+    "ci",
+    "c ",
+    "ci"
+  ],
+  "result": {
+    "id": "immersiveengineering:conveyor_vertical",
+    "count": 3
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

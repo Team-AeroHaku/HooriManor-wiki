@@ -1,0 +1,25 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "immersiveengineering:grit_sand",
+    "count": 5
+  },
+  "ingredients": [
+    {
+      "tag": "c:gravels"
+    },
+    {
+      "tag": "c:sands/colorless"
+    },
+    {
+      "tag": "c:sands/colorless"
+    },
+    {
+      "tag": "c:sands/colorless"
+    },
+    {
+      "tag": "c:sands/colorless"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

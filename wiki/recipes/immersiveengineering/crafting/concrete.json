@@ -1,0 +1,31 @@
+{
+  "quarter_turn": true,
+  "key": {
+    "b": {
+      "tag": "minecraft:water",
+      "amount": 1000,
+      "type": "immersiveengineering:fluid_stack"
+    },
+    "c": {
+      "tag": "c:clay"
+    },
+    "g": {
+      "tag": "c:gravels"
+    },
+    "s": {
+      "tag": "c:sands"
+    }
+  },
+  "pattern": [
+    "scs",
+    "gbg",
+    "scs"
+  ],
+  "result": {
+    "id": "immersiveengineering:concrete",
+    "count": 8
+  },
+  "group": "ie_concrete",
+  "category": "misc",
+  "type": "immersiveengineering:turn_and_copy"
+}

@@ -1,0 +1,21 @@
+{
+  "result": {
+    "basePredicate": {
+      "item": "minecraft:light_gray_dye"
+    },
+    "count": 2
+  },
+  "input": {
+    "item": "farmersdelight:wild_carrots"
+  },
+  "energy": 3200,
+  "secondaries": [
+    {
+      "output": {
+        "item": "minecraft:lime_dye"
+      },
+      "chance": 0.1
+    }
+  ],
+  "type": "immersiveengineering:crusher"
+}

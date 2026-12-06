@@ -1,0 +1,17 @@
+{
+  "group": "cushion_dye",
+  "category": "building",
+  "result": {
+    "id": "minecraft:black_cushion",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:black_dye"
+    },
+    {
+      "tag": "minecraft:cushions"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,22 @@
+{
+  "results": [
+    {
+      "id": "croptopia:sweetpotato"
+    },
+    {
+      "id": "croptopia:sweetpotato_seed"
+    }
+  ],
+  "input": {
+    "item": "croptopia:sweetpotato_seed"
+  },
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 640,
+  "render": {
+    "block": "croptopia:sweetpotato_crop",
+    "type": "immersiveengineering:crop"
+  },
+  "type": "immersiveengineering:cloche"
+}

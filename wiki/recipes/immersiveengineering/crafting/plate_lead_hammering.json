@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "immersiveengineering:plate_lead",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:ingots/lead"
+    },
+    {
+      "item": "immersiveengineering:hammer"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

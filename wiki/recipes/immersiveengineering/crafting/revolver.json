@@ -1,0 +1,35 @@
+{
+  "key": {
+    "b": {
+      "item": "immersiveengineering:gunpart_barrel"
+    },
+    "c": {
+      "item": "immersiveengineering:component_steel"
+    },
+    "d": {
+      "item": "immersiveengineering:gunpart_drum"
+    },
+    "g": {
+      "item": "immersiveengineering:wooden_grip"
+    },
+    "h": {
+      "item": "immersiveengineering:gunpart_hammer"
+    }
+  },
+  "pattern": [
+    " hg",
+    " dc",
+    "b  "
+  ],
+  "result": {
+    "id": "immersiveengineering:revolver",
+    "count": 1
+  },
+  "category": "misc",
+  "copyNBT": [
+    1,
+    4,
+    6
+  ],
+  "type": "immersiveengineering:revolver_assembly"
+}

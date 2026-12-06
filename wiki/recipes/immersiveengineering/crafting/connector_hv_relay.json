@@ -1,0 +1,26 @@
+{
+  "key": {
+    "c": [
+      {
+        "item": "immersiveengineering:insulating_glass"
+      },
+      {
+        "item": "immersiveengineering:slag_glass"
+      }
+    ],
+    "i": {
+      "tag": "c:ingots/aluminum"
+    }
+  },
+  "pattern": [
+    " i ",
+    "cic",
+    "cic"
+  ],
+  "result": {
+    "id": "immersiveengineering:connector_hv_relay",
+    "count": 8
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

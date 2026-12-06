@@ -1,0 +1,22 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "farmersdelight:bacon_sandwich",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:foods/bread"
+    },
+    {
+      "tag": "c:foods/cooked_bacon"
+    },
+    {
+      "tag": "c:foods/leafy_green"
+    },
+    {
+      "tag": "c:crops/tomato"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

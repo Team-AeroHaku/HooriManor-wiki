@@ -1,0 +1,18 @@
+{
+  "result": {
+    "tag": "c:dusts/aluminum"
+  },
+  "input": {
+    "tag": "c:raw_materials/aluminum"
+  },
+  "energy": 6000,
+  "secondaries": [
+    {
+      "output": {
+        "tag": "c:dusts/aluminum"
+      },
+      "chance": 0.33333334
+    }
+  ],
+  "type": "immersiveengineering:crusher"
+}

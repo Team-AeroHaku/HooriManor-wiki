@@ -1,0 +1,21 @@
+{
+  "result": {
+    "id": "minecraft:oak_planks",
+    "count": 4
+  },
+  "input": {
+    "item": "minecraft:bookshelf"
+  },
+  "energy": 1600,
+  "strippingSecondaries": [
+    {
+      "tag": "c:dusts/wood"
+    },
+    {
+      "id": "minecraft:book",
+      "count": 3
+    }
+  ],
+  "secondaryOutputs": [],
+  "type": "immersiveengineering:sawmill"
+}

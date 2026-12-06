@@ -1,0 +1,27 @@
+{
+  "key": {
+    "P": {
+      "tag": "c:plates/iron"
+    },
+    "C": {
+      "tag": "c:circuits/basic"
+    },
+    "H": {
+      "item": "minecraft:hopper"
+    },
+    "B": {
+      "item": "minecraft:chest"
+    }
+  },
+  "pattern": [
+    "PHP",
+    "CBC",
+    "PHP"
+  ],
+  "result": {
+    "id": "mio_icif:producer/block_material_interface",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

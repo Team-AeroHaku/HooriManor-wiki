@@ -1,0 +1,11 @@
+{
+  "result": {
+    "tag": "c:plates/bronze"
+  },
+  "input": {
+    "tag": "c:ingots/bronze"
+  },
+  "mold": "immersiveengineering:mold_plate",
+  "energy": 2400,
+  "type": "immersiveengineering:metal_press"
+}

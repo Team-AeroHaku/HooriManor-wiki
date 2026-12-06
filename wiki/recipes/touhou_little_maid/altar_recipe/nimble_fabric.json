@@ -1,0 +1,20 @@
+{
+  "power": 0.2,
+  "result": {
+    "id": "touhou_little_maid:nimble_fabric",
+    "count": 1
+  },
+  "entity": "minecraft:item",
+  "lang": "jei.touhou_little_maid.altar_craft.item_craft.result",
+  "group": "altar_recipe",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:ender_pearls"
+    },
+    {
+      "tag": "minecraft:wool"
+    }
+  ],
+  "type": "touhou_little_maid:altar_recipe_serializers"
+}

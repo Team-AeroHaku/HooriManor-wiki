@@ -1,0 +1,18 @@
+{
+  "key": {
+    "i": {
+      "tag": "c:ingots/iron"
+    }
+  },
+  "pattern": [
+    "i",
+    "i"
+  ],
+  "result": {
+    "id": "immersiveengineering:stick_iron",
+    "count": 4
+  },
+  "group": "sticks",
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,13 @@
+{
+  "ingredients": [
+    {
+      "item": "minecraft:weathered_chiseled_copper"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:exposed_chiseled_copper"
+    }
+  ],
+  "type": "create:sandpaper_polishing"
+}

@@ -1,0 +1,34 @@
+{
+  "key": {
+    "S": {
+      "tag": "c:plates/iron"
+    },
+    "B": {
+      "item": "mio_icif:normal/item_lithium_battery",
+      "type": "mio_icif:electric"
+    },
+    "L": {
+      "item": "mio_icif:normal/item_lens"
+    },
+    "J": {
+      "item": "mio_icif:reactor/item_reactor_reflector"
+    },
+    "C": {
+      "tag": "c:circuits/advanced"
+    },
+    "D": {
+      "item": "mio_icif:item_tool_power_unit",
+      "type": "mio_icif:electric"
+    }
+  },
+  "pattern": [
+    "SSB",
+    "LJC",
+    "SSD"
+  ],
+  "result": {
+    "id": "mio_icif:item_tool_electric_rifle",
+    "count": 1
+  },
+  "type": "mio_icif:charge_carrying"
+}

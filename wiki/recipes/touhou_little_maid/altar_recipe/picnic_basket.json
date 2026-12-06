@@ -1,0 +1,32 @@
+{
+  "power": 0.2,
+  "result": {
+    "id": "touhou_little_maid:picnic_basket",
+    "count": 1
+  },
+  "entity": "minecraft:item",
+  "lang": "jei.touhou_little_maid.altar_craft.item_craft.result",
+  "group": "altar_recipe",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:chests/wooden"
+    },
+    {
+      "item": "minecraft:bamboo"
+    },
+    {
+      "item": "minecraft:bamboo"
+    },
+    {
+      "item": "minecraft:bamboo"
+    },
+    {
+      "item": "minecraft:bamboo"
+    },
+    {
+      "tag": "minecraft:wool_carpets"
+    }
+  ],
+  "type": "touhou_little_maid:altar_recipe_serializers"
+}

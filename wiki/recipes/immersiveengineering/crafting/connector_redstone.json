@@ -1,0 +1,23 @@
+{
+  "key": {
+    "b": {
+      "tag": "immersiveengineering:connector_insulator"
+    },
+    "i": {
+      "tag": "c:nuggets/electrum"
+    },
+    "r": {
+      "tag": "c:dusts/redstone"
+    }
+  },
+  "pattern": [
+    "iii",
+    "brb"
+  ],
+  "result": {
+    "id": "immersiveengineering:connector_redstone",
+    "count": 4
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

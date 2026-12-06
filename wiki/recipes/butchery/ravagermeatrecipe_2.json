@@ -1,0 +1,14 @@
+{
+  "result": {
+    "id": "butchery:cooked_ravager_meat",
+    "count": 1
+  },
+  "experience": 1.0,
+  "cookingtime": 137,
+  "group": "ravager",
+  "category": "misc",
+  "ingredient": {
+    "item": "butchery:raw_ravager_meat"
+  },
+  "type": "minecraft:smoking"
+}

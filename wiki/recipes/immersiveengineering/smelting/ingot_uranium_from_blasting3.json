@@ -1,0 +1,13 @@
+{
+  "result": {
+    "id": "immersiveengineering:ingot_uranium",
+    "count": 1
+  },
+  "experience": 1.0,
+  "cookingtime": 100,
+  "category": "misc",
+  "ingredient": {
+    "item": "immersiveengineering:raw_uranium"
+  },
+  "type": "minecraft:blasting"
+}

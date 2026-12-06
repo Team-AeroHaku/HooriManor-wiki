@@ -1,0 +1,13 @@
+{
+  "ingredients": [
+    {
+      "item": "minecraft:exposed_copper_grate"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:copper_grate"
+    }
+  ],
+  "type": "create:sandpaper_polishing"
+}

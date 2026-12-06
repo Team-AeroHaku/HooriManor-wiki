@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "hoori_cuisine:seasoned_dragon_meat",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "butchery:raw_dragon_meat"
+    },
+    {
+      "item": "butchery:salt"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

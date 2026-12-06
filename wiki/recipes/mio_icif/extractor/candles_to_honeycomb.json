@@ -1,0 +1,12 @@
+{
+  "result": {
+    "id": "minecraft:honeycomb",
+    "count": 1
+  },
+  "processingtime": 100,
+  "energypertick": 10,
+  "ingredient": {
+    "tag": "minecraft:candles"
+  },
+  "type": "mio_icif:extractor"
+}

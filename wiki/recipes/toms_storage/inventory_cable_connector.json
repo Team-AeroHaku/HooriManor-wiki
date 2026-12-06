@@ -1,0 +1,33 @@
+{
+  "key": {
+    "P": {
+      "tag": "minecraft:planks"
+    },
+    "c": {
+      "tag": "c:chests"
+    },
+    "D": {
+      "tag": "c:gems/diamond"
+    },
+    "C": {
+      "item": "toms_storage:inventory_cable"
+    },
+    "E": {
+      "tag": "c:ender_pearls"
+    },
+    "q": {
+      "tag": "c:gems/quartz"
+    }
+  },
+  "pattern": [
+    " qP",
+    "CcE",
+    " DP"
+  ],
+  "result": {
+    "id": "toms_storage:inventory_cable_connector",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

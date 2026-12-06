@@ -1,0 +1,21 @@
+{
+  "key": {
+    "r": {
+      "tag": "c:rods/aluminum"
+    },
+    "s": {
+      "tag": "immersiveengineering:scaffolding_slabs/aluminum"
+    }
+  },
+  "pattern": [
+    "s  ",
+    "rs ",
+    " rs"
+  ],
+  "result": {
+    "id": "immersiveengineering:alu_catwalk_stairs",
+    "count": 4
+  },
+  "category": "misc",
+  "type": "immersiveengineering:shaped_fluid"
+}

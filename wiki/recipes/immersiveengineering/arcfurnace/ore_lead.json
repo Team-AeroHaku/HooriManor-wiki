@@ -1,0 +1,20 @@
+{
+  "results": [
+    {
+      "basePredicate": {
+        "tag": "c:ingots/lead"
+      },
+      "count": 2
+    }
+  ],
+  "slag": {
+    "tag": "c:slag"
+  },
+  "time": 200,
+  "energy": 102400,
+  "input": {
+    "tag": "c:ores/lead"
+  },
+  "additives": [],
+  "type": "immersiveengineering:arc_furnace"
+}

@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "item": "minecraft:black_concrete"
+  },
+  "result": {
+    "id": "minecraft:black_concrete_slab",
+    "count": 2
+  },
+  "type": "minecraft:stonecutting"
+}

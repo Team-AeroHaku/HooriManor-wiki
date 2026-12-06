@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "touhou_little_maid_spell:starglint_dagger",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "touhou_little_maid_spell:star_meteorite"
+    },
+    {
+      "item": "touhou_little_maid_spell:ritual_hilt"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

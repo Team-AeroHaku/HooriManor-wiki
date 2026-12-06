@@ -1,0 +1,14 @@
+{
+  "secondary_result": {
+    "id": "mio_icif:normal/item_slag",
+    "count": 1
+  },
+  "ingredient": {
+    "tag": "c:crushed_ores/iron"
+  },
+  "result": {
+    "id": "mio_icif:resource/item_adviron_ingot",
+    "count": 1
+  },
+  "type": "mio_icif:blast_furnace"
+}

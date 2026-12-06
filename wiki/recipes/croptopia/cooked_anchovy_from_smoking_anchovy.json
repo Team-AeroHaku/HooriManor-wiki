@@ -1,0 +1,13 @@
+{
+  "result": {
+    "id": "croptopia:cooked_anchovy",
+    "count": 1
+  },
+  "experience": 0.2,
+  "cookingtime": 100,
+  "category": "food",
+  "ingredient": {
+    "item": "croptopia:anchovy"
+  },
+  "type": "minecraft:smoking"
+}

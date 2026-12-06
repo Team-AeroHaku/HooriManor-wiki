@@ -1,0 +1,11 @@
+{
+  "fluid": {
+    "id": "immersiveengineering:ethanol",
+    "amount": 100
+  },
+  "input": {
+    "item": "minecraft:glow_berries"
+  },
+  "energy": 6400,
+  "type": "immersiveengineering:fermenter"
+}

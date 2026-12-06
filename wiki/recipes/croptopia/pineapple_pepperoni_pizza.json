@@ -1,0 +1,31 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:pineapple_pepperoni_pizza",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:doughs"
+    },
+    {
+      "tag": "c:cheeses"
+    },
+    {
+      "tag": "c:tomatoes"
+    },
+    {
+      "tag": "c:pineapples"
+    },
+    {
+      "tag": "c:pepperoni"
+    },
+    {
+      "tag": "c:pineapples"
+    },
+    {
+      "item": "croptopia:frying_pan"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

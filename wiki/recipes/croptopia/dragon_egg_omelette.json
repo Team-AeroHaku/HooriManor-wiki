@@ -1,0 +1,27 @@
+{
+  "key": {
+    "1": {
+      "item": "minecraft:dragon_egg"
+    },
+    "2": {
+      "tag": "c:cheeses"
+    },
+    "3": {
+      "tag": "c:salts"
+    },
+    "4": {
+      "item": "croptopia:pepper"
+    }
+  },
+  "pattern": [
+    " 1 ",
+    " 2 ",
+    "3 4"
+  ],
+  "result": {
+    "id": "croptopia:dragon_egg_omelette",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

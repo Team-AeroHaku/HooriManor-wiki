@@ -1,0 +1,15 @@
+{
+  "results": [
+    {
+      "id": "minecraft:mud"
+    }
+  ],
+  "input": {
+    "item": "minecraft:dirt"
+  },
+  "fluid": {
+    "tag": "minecraft:water",
+    "amount": 250
+  },
+  "type": "immersiveengineering:bottling_machine"
+}

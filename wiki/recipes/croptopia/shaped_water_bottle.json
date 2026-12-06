@@ -1,0 +1,21 @@
+{
+  "key": {
+    "1": {
+      "item": "minecraft:water_bucket"
+    },
+    "2": {
+      "item": "minecraft:glass"
+    }
+  },
+  "pattern": [
+    "   ",
+    "212",
+    " 2 "
+  ],
+  "result": {
+    "id": "croptopia:water_bottle",
+    "count": 16
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

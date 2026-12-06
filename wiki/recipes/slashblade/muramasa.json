@@ -1,0 +1,29 @@
+{
+  "key": {
+    "B": {
+      "items": [
+        "slashblade:slashblade"
+      ],
+      "request": {
+        "refine": 20,
+        "proud_soul": 10000
+      },
+      "type": "slashblade:blade"
+    },
+    "S": {
+      "item": "slashblade:proudsoul_sphere"
+    }
+  },
+  "pattern": [
+    "SSS",
+    "SBS",
+    "SSS"
+  ],
+  "result": {
+    "id": "slashblade:slashblade",
+    "count": 1
+  },
+  "blade": "slashblade:muramasa",
+  "category": "equipment",
+  "type": "slashblade:shaped_blade"
+}

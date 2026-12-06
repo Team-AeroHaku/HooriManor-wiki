@@ -1,0 +1,9 @@
+{
+  "result": {
+    "tag": "c:dusts/aluminum"
+  },
+  "input": {
+    "tag": "c:raw_materials/aluminum"
+  },
+  "type": "immersiveengineering:hammer_crushing"
+}

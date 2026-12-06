@@ -1,0 +1,19 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:saucy_chips",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:bowl"
+    },
+    {
+      "tag": "croptopia:sauces"
+    },
+    {
+      "item": "croptopia:potato_chips"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

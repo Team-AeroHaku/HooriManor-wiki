@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "tag": "simplymirrorsplus:mirrors"
+  },
+  "result": {
+    "id": "simplymirrorsplus:mirror_octagon_panel",
+    "count": 1
+  },
+  "type": "minecraft:stonecutting"
+}

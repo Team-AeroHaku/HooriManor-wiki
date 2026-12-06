@@ -1,0 +1,19 @@
+{
+  "results": [
+    {
+      "id": "minecraft:sunflower"
+    }
+  ],
+  "input": {
+    "item": "minecraft:sunflower"
+  },
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 480,
+  "render": {
+    "block": "minecraft:sunflower",
+    "type": "immersiveengineering:doubleflower"
+  },
+  "type": "immersiveengineering:cloche"
+}

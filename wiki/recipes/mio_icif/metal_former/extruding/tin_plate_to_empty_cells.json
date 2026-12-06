@@ -1,0 +1,11 @@
+{
+  "processingtime": 300,
+  "ingredient": {
+    "tag": "c:plates/tin"
+  },
+  "result": {
+    "id": "mio_icif:cell/item_cell_empty",
+    "count": 3
+  },
+  "type": "mio_icif:metal_former_extruding"
+}

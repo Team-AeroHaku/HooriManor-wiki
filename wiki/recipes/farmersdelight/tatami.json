@@ -1,0 +1,21 @@
+{
+  "key": {
+    "c": {
+      "item": "farmersdelight:canvas"
+    },
+    "s": {
+      "item": "farmersdelight:straw"
+    }
+  },
+  "pattern": [
+    "cs",
+    "sc"
+  ],
+  "result": {
+    "id": "farmersdelight:tatami",
+    "count": 2
+  },
+  "group": "fd_tatami",
+  "category": "building",
+  "type": "minecraft:crafting_shaped"
+}

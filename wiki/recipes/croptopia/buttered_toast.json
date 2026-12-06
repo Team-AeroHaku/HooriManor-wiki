@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:buttered_toast",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:toasts"
+    },
+    {
+      "tag": "c:butters"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

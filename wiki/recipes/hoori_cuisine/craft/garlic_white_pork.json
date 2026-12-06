@@ -1,0 +1,22 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "hoori_cuisine:garlic_white_pork",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "butchery:cooked_pork_belly"
+    },
+    {
+      "item": "farmersdelight:onion"
+    },
+    {
+      "item": "butchery:animal_fat"
+    },
+    {
+      "item": "butchery:salt"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

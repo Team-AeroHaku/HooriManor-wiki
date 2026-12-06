@@ -1,0 +1,30 @@
+{
+  "quarter_turn": true,
+  "key": {
+    "b": {
+      "tag": "minecraft:water",
+      "amount": 1000,
+      "type": "immersiveengineering:fluid_stack"
+    },
+    "c": {
+      "tag": "c:clay"
+    },
+    "s": {
+      "tag": "c:sands"
+    },
+    "t": {
+      "item": "immersiveengineering:hemp_fabric"
+    }
+  },
+  "pattern": [
+    "scs",
+    "tbt",
+    "scs"
+  ],
+  "result": {
+    "id": "immersiveengineering:hempcrete",
+    "count": 8
+  },
+  "category": "misc",
+  "type": "immersiveengineering:turn_and_copy"
+}

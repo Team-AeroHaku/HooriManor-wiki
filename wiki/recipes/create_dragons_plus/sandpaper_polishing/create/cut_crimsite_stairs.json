@@ -1,0 +1,13 @@
+{
+  "ingredients": [
+    {
+      "item": "create:cut_crimsite_stairs"
+    }
+  ],
+  "results": [
+    {
+      "id": "create:polished_cut_crimsite_stairs"
+    }
+  ],
+  "type": "create:sandpaper_polishing"
+}

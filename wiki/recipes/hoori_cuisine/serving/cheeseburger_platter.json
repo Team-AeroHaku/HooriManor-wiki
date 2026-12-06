@@ -1,0 +1,25 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "hoori_cuisine:cheeseburger_platter",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "hoori_cuisine:cheeseburger"
+    },
+    {
+      "item": "hoori_cuisine:cheeseburger"
+    },
+    {
+      "item": "hoori_cuisine:cheeseburger"
+    },
+    {
+      "item": "hoori_cuisine:cheeseburger"
+    },
+    {
+      "item": "hoori_cuisine:wooden_plate"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

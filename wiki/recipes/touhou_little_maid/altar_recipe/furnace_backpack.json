@@ -1,0 +1,20 @@
+{
+  "power": 0.2,
+  "result": {
+    "id": "touhou_little_maid:furnace_backpack",
+    "count": 1
+  },
+  "entity": "minecraft:item",
+  "lang": "jei.touhou_little_maid.altar_craft.item_craft.result",
+  "group": "altar_recipe",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "touhou_little_maid:maid_backpack_middle"
+    },
+    {
+      "tag": "c:player_workstations/furnaces"
+    }
+  ],
+  "type": "touhou_little_maid:altar_recipe_serializers"
+}

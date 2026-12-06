@@ -1,0 +1,19 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:candy_corn",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "tag": "c:corn"
+    },
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

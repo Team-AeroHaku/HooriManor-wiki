@@ -1,0 +1,108 @@
+{
+  "publicationStatus": "pending-user-acceptance",
+  "userApprovalRecorded": false,
+  "originalInstanceModified": false,
+  "packVersion": "Hoori Manor Ver.CN 2.50",
+  "minecraftVersion": "1.21.1",
+  "neoForgeVersion": "21.1.267",
+  "modVersion": "0.1.0-alpha.14",
+  "generatedAt": "2026-12-06T20:18:50.506716+00:00",
+  "fingerprint": "5d77358d38957767f5c366dd6f51386b2b20755ca7e3efc499d7b508d4fad765",
+  "mods": 122,
+  "pages": 14904,
+  "sharedRecipes": 12818,
+  "registeredItems": 8446,
+  "counts": {
+    "itemAuthored": 8446,
+    "blockAuthored": 5787,
+    "fluidAuthored": 178
+  },
+  "files": 27725,
+  "bytes": 56716467,
+  "manifestBytes": 28476443,
+  "licensedFullQuotes": 2,
+  "sourceFiles": [
+    {
+      "path": "hoori-rewrite/addon-items.json",
+      "sha256": "a0e49d5698e2cbbfb07c62af09982fb8c4833d38d50b78caa804f646271352b6",
+      "items": 1693
+    },
+    {
+      "path": "hoori-rewrite/aero/aero-items.json",
+      "sha256": "d8517aa7034053aa452318e4336c6d56631fefa9d19fc980afe1085cf3bfb982",
+      "items": 139
+    },
+    {
+      "path": "hoori-rewrite/magic-aircraft-items.json",
+      "sha256": "b369fec0153960dc2e7e5fd248b8f82347c3ce477e26503b47daf52afcbd64ca",
+      "items": 258
+    },
+    {
+      "path": "hoori-rewrite/extra-items.json",
+      "sha256": "b47d4e330be02421fe3cfb8f4ef228a043c68e1c6ff4702e51a3a74613d32e21",
+      "items": 3
+    },
+    {
+      "path": "hoori-rewrite/create-items.json",
+      "sha256": "f4385d2cb3c3480549a0ee8e165b85de4cc9478c87245ba08fc5e4119d3563ed",
+      "items": 699
+    },
+    {
+      "path": "hoori-rewrite/vanilla-items.json",
+      "sha256": "9c4f76f3ace1fae631c31777e2e933453e8f588e029a9d39b3c185b9b7d9b42d",
+      "items": 1333
+    },
+    {
+      "path": "hoori-rewrite/aero-extra-blocks.json",
+      "sha256": "8aa87ed90c301ab36ae7e2dc3a2742511ee19df1d890289c1697816800267b28",
+      "items": 0
+    },
+    {
+      "path": "hoori-rewrite/extra-blocks.json",
+      "sha256": "612c3c352f0c922ec77d62b493cb35155f30e0bd6b32cc45c28c1255919d5852",
+      "items": 0
+    },
+    {
+      "path": "hoori-250-rewrite/small-utility-250.json",
+      "sha256": "4fbcb5dc31c7322e1e73e38c237adcebbca0b4d2782950633a7f049a94133212",
+      "items": 354,
+      "blocks": 10,
+      "fluids": 2
+    },
+    {
+      "path": "hoori-250-rewrite/furniture-250.json",
+      "sha256": "1ec5b329101e42d1ad14149e3824c8e74cc65567b36b4ff1a380a31e0e78b7f0",
+      "items": 470,
+      "blocks": 0,
+      "fluids": 0
+    },
+    {
+      "path": "hoori-250-rewrite/food-butchery-250.json",
+      "sha256": "afb4f92d6f43954b2dd9558e5a96624b15de50ffb3ba0ba50b7ea839844f2bdd",
+      "items": 1561,
+      "blocks": 3,
+      "fluids": 4
+    },
+    {
+      "path": "hoori-250-rewrite/mio-icif-250.json",
+      "sha256": "8cc8ffd5a7c1fa96b6331a107afa6358d15f24b16b2da18a99bd455382e14dda",
+      "items": 834,
+      "blocks": 19,
+      "fluids": 30
+    },
+    {
+      "path": "hoori-250-rewrite/dec7-mods-250.json",
+      "sha256": "a3e0b42a1c6a04dab25e5a2b32ffd08a61c1c7332925e40b85f2d23f40185f31",
+      "items": 461,
+      "blocks": 32,
+      "fluids": 34
+    },
+    {
+      "path": "hoori-250-rewrite/ie-250.json",
+      "sha256": "f2540b71dba9c0b01e3687ff6784e14fc61758afc9647af4b469eaa6fbae3c23",
+      "items": 642,
+      "blocks": 14,
+      "fluids": 21
+    }
+  ]
+}

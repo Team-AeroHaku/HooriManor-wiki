@@ -1,0 +1,27 @@
+{
+  "result": {
+    "id": "hoori_cuisine:braised_intestines_bread",
+    "count": 1
+  },
+  "experience": 0.35,
+  "cookingtime": 300,
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    {
+      "item": "butchery:cooked_intestines"
+    },
+    {
+      "item": "butchery:cooked_liver"
+    },
+    {
+      "item": "butchery:cooked_lungs"
+    },
+    {
+      "item": "minecraft:bread"
+    },
+    {
+      "item": "butchery:salt"
+    }
+  ],
+  "type": "farmersdelight:cooking"
+}

@@ -1,0 +1,16 @@
+{
+  "ingredients": [
+    {
+      "item": "immersiveengineering:blastbrick"
+    },
+    {
+      "tag": "c:plates/steel"
+    }
+  ],
+  "results": [
+    {
+      "id": "immersiveengineering:blastbrick_reinforced"
+    }
+  ],
+  "type": "create:item_application"
+}

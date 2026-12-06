@@ -1,0 +1,14 @@
+{
+  "result": {
+    "id": "butchery:cooked_brown_axolotl_fillet",
+    "count": 1
+  },
+  "experience": 1.0,
+  "cookingtime": 100,
+  "group": "axolotl",
+  "category": "misc",
+  "ingredient": {
+    "item": "butchery:raw_brown_axolotl_fillet"
+  },
+  "type": "minecraft:smoking"
+}

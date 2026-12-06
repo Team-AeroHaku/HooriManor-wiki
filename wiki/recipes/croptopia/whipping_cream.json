@@ -1,0 +1,19 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:whipping_cream",
+    "count": 4
+  },
+  "ingredients": [
+    {
+      "tag": "c:milks"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "tag": "c:vanilla"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

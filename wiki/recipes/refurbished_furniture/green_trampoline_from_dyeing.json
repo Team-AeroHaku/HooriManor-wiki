@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "refurbished_furniture:green_trampoline",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:green_dye"
+    },
+    {
+      "tag": "refurbished_furniture:trampolines"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

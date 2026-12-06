@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "hoori_cuisine:raw_pita",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "farmersdelight:wheat_dough"
+    },
+    {
+      "item": "butchery:salt"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

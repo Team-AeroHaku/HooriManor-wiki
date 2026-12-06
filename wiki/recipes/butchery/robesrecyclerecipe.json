@@ -1,0 +1,19 @@
+{
+  "key": {
+    "a": {
+      "tag": "butchery:robes"
+    },
+    "b": {
+      "tag": "butchery:knives"
+    }
+  },
+  "pattern": [
+    "ab"
+  ],
+  "result": {
+    "id": "minecraft:string",
+    "count": 2
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

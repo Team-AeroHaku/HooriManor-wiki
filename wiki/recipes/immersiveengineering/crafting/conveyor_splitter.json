@@ -1,0 +1,20 @@
+{
+  "key": {
+    "c": {
+      "item": "immersiveengineering:conveyor_basic"
+    },
+    "i": {
+      "tag": "c:ingots/iron"
+    }
+  },
+  "pattern": [
+    "cic",
+    " c "
+  ],
+  "result": {
+    "id": "immersiveengineering:conveyor_splitter",
+    "count": 3
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

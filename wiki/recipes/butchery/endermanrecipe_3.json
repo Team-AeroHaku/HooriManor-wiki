@@ -1,0 +1,14 @@
+{
+  "result": {
+    "id": "butchery:cooked_enderman_steak",
+    "count": 1
+  },
+  "experience": 1.0,
+  "cookingtime": 250,
+  "group": "enderman",
+  "category": "misc",
+  "ingredient": {
+    "item": "butchery:raw_enderman_steak"
+  },
+  "type": "minecraft:campfire_cooking"
+}

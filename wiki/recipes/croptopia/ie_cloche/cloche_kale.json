@@ -1,0 +1,22 @@
+{
+  "results": [
+    {
+      "id": "croptopia:kale"
+    },
+    {
+      "id": "croptopia:kale_seed"
+    }
+  ],
+  "input": {
+    "item": "croptopia:kale_seed"
+  },
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 640,
+  "render": {
+    "block": "croptopia:kale_crop",
+    "type": "immersiveengineering:crop"
+  },
+  "type": "immersiveengineering:cloche"
+}

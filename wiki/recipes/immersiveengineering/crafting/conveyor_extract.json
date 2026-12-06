@@ -1,0 +1,23 @@
+{
+  "key": {
+    "c": {
+      "item": "immersiveengineering:conveyor_basic"
+    },
+    "s": {
+      "item": "immersiveengineering:strip_curtain"
+    },
+    "w": {
+      "item": "immersiveengineering:basic_engineering"
+    }
+  },
+  "pattern": [
+    " s",
+    "wc"
+  ],
+  "result": {
+    "id": "immersiveengineering:conveyor_extract",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

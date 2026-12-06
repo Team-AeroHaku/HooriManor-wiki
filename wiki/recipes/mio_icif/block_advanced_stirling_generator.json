@@ -1,0 +1,25 @@
+{
+  "key": {
+    "S": {
+      "tag": "c:casings/titanium"
+    },
+    "P": {
+      "tag": "c:circuits/elite"
+    },
+    "M": {
+      "item": "mio_icif:generator/block_stirling_generator",
+      "type": "mio_icif:electric"
+    }
+  },
+  "pattern": [
+    "SPS",
+    "SMS",
+    "SSS"
+  ],
+  "result": {
+    "id": "mio_icif:generator/block_advanced_stirling_generator",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,13 @@
+{
+  "ingredients": [
+    {
+      "item": "create:cut_deepslate_slab"
+    }
+  ],
+  "results": [
+    {
+      "id": "create:polished_cut_deepslate_slab"
+    }
+  ],
+  "type": "create:sandpaper_polishing"
+}

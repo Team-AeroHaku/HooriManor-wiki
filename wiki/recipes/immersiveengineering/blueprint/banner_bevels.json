@@ -1,0 +1,15 @@
+{
+  "category": "bannerpatterns",
+  "result": {
+    "id": "immersiveengineering:bannerpattern_bevels"
+  },
+  "inputs": [
+    {
+      "tag": "c:paper"
+    },
+    {
+      "tag": "c:plates"
+    }
+  ],
+  "type": "immersiveengineering:blueprint"
+}

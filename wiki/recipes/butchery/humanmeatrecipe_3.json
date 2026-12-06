@@ -1,0 +1,14 @@
+{
+  "result": {
+    "id": "butchery:cooked_human_meat",
+    "count": 1
+  },
+  "experience": 1.0,
+  "cookingtime": 200,
+  "group": "human",
+  "category": "misc",
+  "ingredient": {
+    "item": "butchery:raw_human_meat"
+  },
+  "type": "minecraft:campfire_cooking"
+}

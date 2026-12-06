@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "refurbished_furniture:lime_lamp",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:lime_dye"
+    },
+    {
+      "tag": "refurbished_furniture:lamps"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

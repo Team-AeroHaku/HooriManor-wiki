@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "item": "minecraft:redstone_ore"
+  },
+  "result": {
+    "id": "minecraft:redstone",
+    "count": 8
+  },
+  "type": "mio_icif:powder"
+}

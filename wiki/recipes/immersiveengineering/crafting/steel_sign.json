@@ -1,0 +1,21 @@
+{
+  "key": {
+    "s": {
+      "tag": "c:rods/steel"
+    },
+    "w": {
+      "tag": "c:ingots/steel"
+    }
+  },
+  "pattern": [
+    "www",
+    "www",
+    " s "
+  ],
+  "result": {
+    "id": "immersiveengineering:steel_sign",
+    "count": 3
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

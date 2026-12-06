@@ -1,0 +1,9 @@
+{
+  "result": {
+    "tag": "c:dusts/gold"
+  },
+  "input": {
+    "tag": "c:ores/gold"
+  },
+  "type": "immersiveengineering:hammer_crushing"
+}

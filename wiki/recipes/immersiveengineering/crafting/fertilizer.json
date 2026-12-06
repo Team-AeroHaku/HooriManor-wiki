@@ -1,0 +1,24 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "immersiveengineering:fertilizer",
+    "count": 3
+  },
+  "ingredients": [
+    {
+      "tag": "c:dusts/saltpeter"
+    },
+    {
+      "tag": "c:slag"
+    },
+    {
+      "tag": "c:dusts/sulfur"
+    },
+    {
+      "tag": "minecraft:water",
+      "amount": 1000,
+      "type": "immersiveengineering:fluid_stack"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "mio_icif:wiring/cable/block_iron_cable_1",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:rubber"
+    },
+    {
+      "item": "mio_icif:wiring/cable/block_iron_cable"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

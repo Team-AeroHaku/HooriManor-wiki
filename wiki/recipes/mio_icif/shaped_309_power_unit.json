@@ -1,0 +1,30 @@
+{
+  "key": {
+    "B": {
+      "item": "mio_icif:normal/item_bat_lev0",
+      "type": "mio_icif:electric"
+    },
+    "A": {
+      "item": "mio_icif:wiring/cable/block_cable_o"
+    },
+    "C": {
+      "tag": "c:casings/iron"
+    },
+    "I": {
+      "tag": "c:circuits/basic"
+    },
+    "M": {
+      "item": "mio_icif:resource/item_motor"
+    }
+  },
+  "pattern": [
+    "BAC",
+    "BIM",
+    "BAC"
+  ],
+  "result": {
+    "id": "mio_icif:item_tool_power_unit",
+    "count": 1
+  },
+  "type": "mio_icif:charge_carrying"
+}

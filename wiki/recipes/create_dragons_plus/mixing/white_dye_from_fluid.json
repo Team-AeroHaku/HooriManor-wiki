@@ -1,0 +1,16 @@
+{
+  "ingredients": [
+    {
+      "type": "neoforge:single",
+      "fluid": "create_dragons_plus:white_dye",
+      "amount": 250
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:white_dye"
+    }
+  ],
+  "heat_requirement": "heated",
+  "type": "create:mixing"
+}

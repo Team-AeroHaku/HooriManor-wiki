@@ -1,0 +1,20 @@
+{
+  "result": {
+    "id": "farmersdelight:beef_stew",
+    "count": 1
+  },
+  "experience": 1.0,
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    {
+      "tag": "c:foods/raw_beef"
+    },
+    {
+      "tag": "c:crops/carrot"
+    },
+    {
+      "tag": "c:crops/potato"
+    }
+  ],
+  "type": "farmersdelight:cooking"
+}

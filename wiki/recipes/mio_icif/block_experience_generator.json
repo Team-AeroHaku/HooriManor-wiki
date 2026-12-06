@@ -1,0 +1,29 @@
+{
+  "key": {
+    "S": {
+      "tag": "c:casings/titanium"
+    },
+    "M": {
+      "item": "mio_icif:generator/block_drop_generator",
+      "type": "mio_icif:electric"
+    },
+    "C": {
+      "tag": "c:circuits/elite"
+    },
+    "B": {
+      "item": "mio_icif:normal/item_crystal_lev0",
+      "type": "mio_icif:electric"
+    }
+  },
+  "pattern": [
+    "SMS",
+    "BCB",
+    "SMS"
+  ],
+  "result": {
+    "id": "mio_icif:generator/block_experience_generator",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

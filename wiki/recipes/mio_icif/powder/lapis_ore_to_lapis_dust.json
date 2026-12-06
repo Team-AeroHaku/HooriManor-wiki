@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "tag": "c:ores/lapis"
+  },
+  "result": {
+    "id": "mio_icif:resource/item_lapi_dust",
+    "count": 2
+  },
+  "type": "mio_icif:powder"
+}

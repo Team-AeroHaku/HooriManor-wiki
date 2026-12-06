@@ -1,0 +1,15 @@
+{
+  "result": {
+    "basePredicate": {
+      "tag": "c:ingots/constantan"
+    },
+    "count": 2
+  },
+  "input0": {
+    "tag": "c:ingots/copper"
+  },
+  "input1": {
+    "tag": "c:ingots/nickel"
+  },
+  "type": "immersiveengineering:alloy"
+}

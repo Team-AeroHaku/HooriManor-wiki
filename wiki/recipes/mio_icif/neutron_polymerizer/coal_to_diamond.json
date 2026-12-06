@@ -1,0 +1,17 @@
+{
+  "processingtime": 1500,
+  "energyPerTick": 1536,
+  "process": {
+    "density_to": 3.51,
+    "kind": "phase",
+    "density_from": 1.35
+  },
+  "ingredient": {
+    "item": "minecraft:coal"
+  },
+  "result": {
+    "id": "minecraft:diamond",
+    "count": 1
+  },
+  "type": "mio_icif:neutron_polymerizer"
+}

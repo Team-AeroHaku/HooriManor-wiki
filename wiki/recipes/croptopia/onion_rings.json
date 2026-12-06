@@ -1,0 +1,25 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:onion_rings",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:onions"
+    },
+    {
+      "item": "croptopia:cooking_pot"
+    },
+    {
+      "tag": "c:salts"
+    },
+    {
+      "tag": "c:olive_oils"
+    },
+    {
+      "tag": "c:flour"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

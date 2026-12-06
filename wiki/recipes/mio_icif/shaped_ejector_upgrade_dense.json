@@ -1,0 +1,21 @@
+{
+  "key": {
+    "T": {
+      "tag": "c:dense_plates/tin"
+    },
+    "P": {
+      "item": "minecraft:piston"
+    }
+  },
+  "pattern": [
+    "T T",
+    " P ",
+    "T T"
+  ],
+  "result": {
+    "id": "mio_icif:upgrade/ejector_upgrade",
+    "count": 8
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,23 @@
+{
+  "key": {
+    "G": {
+      "tag": "c:ingots/gold"
+    },
+    "P": {
+      "item": "sophisticatedbackpacks:filter_upgrade"
+    },
+    "R": {
+      "tag": "c:dusts/redstone"
+    }
+  },
+  "pattern": [
+    "GPG",
+    "RRR"
+  ],
+  "result": {
+    "id": "sophisticatedbackpacks:advanced_filter_upgrade",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "sophisticatedcore:upgrade_next_tier"
+}

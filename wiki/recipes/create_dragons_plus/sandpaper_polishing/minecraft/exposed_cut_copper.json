@@ -1,0 +1,13 @@
+{
+  "ingredients": [
+    {
+      "item": "minecraft:exposed_cut_copper"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:cut_copper"
+    }
+  ],
+  "type": "create:sandpaper_polishing"
+}

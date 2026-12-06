@@ -1,0 +1,13 @@
+{
+  "processingtime": 400,
+  "energypertick": 20,
+  "count": 9,
+  "ingredient": {
+    "tag": "c:plates/tin"
+  },
+  "result": {
+    "id": "mio_icif:resource/item_tin_denseplate",
+    "count": 1
+  },
+  "type": "mio_icif:compressor"
+}

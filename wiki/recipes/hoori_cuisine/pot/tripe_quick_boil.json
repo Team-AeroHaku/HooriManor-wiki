@@ -1,0 +1,21 @@
+{
+  "result": {
+    "id": "hoori_cuisine:tripe_quick_boil",
+    "count": 1
+  },
+  "experience": 0.35,
+  "cookingtime": 60,
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    {
+      "item": "butchery:stomach"
+    },
+    {
+      "item": "butchery:salt"
+    },
+    {
+      "item": "farmersdelight:onion"
+    }
+  ],
+  "type": "farmersdelight:cooking"
+}

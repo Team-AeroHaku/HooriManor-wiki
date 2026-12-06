@@ -1,0 +1,25 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "hoori_cuisine:shrimp_tempura_platter",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "hoori_cuisine:shrimp_tempura"
+    },
+    {
+      "item": "hoori_cuisine:shrimp_tempura"
+    },
+    {
+      "item": "hoori_cuisine:shrimp_tempura"
+    },
+    {
+      "item": "hoori_cuisine:shrimp_tempura"
+    },
+    {
+      "item": "hoori_cuisine:wooden_plate"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

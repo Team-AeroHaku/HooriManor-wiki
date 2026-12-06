@@ -1,0 +1,30 @@
+{
+  "result": {
+    "id": "hoori_cuisine:buddha_jumps_wall",
+    "count": 1
+  },
+  "experience": 0.35,
+  "cookingtime": 400,
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    {
+      "item": "butchery:raw_pork_leg"
+    },
+    {
+      "item": "butchery:liver"
+    },
+    {
+      "item": "butchery:intestines"
+    },
+    {
+      "item": "butchery:cooked_cod_fillet"
+    },
+    {
+      "item": "minecraft:egg"
+    },
+    {
+      "item": "minecraft:brown_mushroom"
+    }
+  ],
+  "type": "farmersdelight:cooking"
+}

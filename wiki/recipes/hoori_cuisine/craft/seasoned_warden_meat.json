@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "hoori_cuisine:seasoned_warden_meat",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "butchery:raw_warden_meat"
+    },
+    {
+      "item": "butchery:salt"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

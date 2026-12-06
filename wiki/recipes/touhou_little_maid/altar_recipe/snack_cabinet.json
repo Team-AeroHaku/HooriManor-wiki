@@ -1,0 +1,32 @@
+{
+  "power": 0.1,
+  "result": {
+    "id": "touhou_little_maid:snack_cabinet",
+    "count": 1
+  },
+  "entity": "minecraft:item",
+  "lang": "jei.touhou_little_maid.altar_craft.item_craft.result",
+  "group": "altar_recipe",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "minecraft:planks"
+    },
+    {
+      "tag": "minecraft:planks"
+    },
+    {
+      "tag": "minecraft:planks"
+    },
+    {
+      "tag": "c:glass_panes"
+    },
+    {
+      "tag": "c:glass_panes"
+    },
+    {
+      "item": "minecraft:barrel"
+    }
+  ],
+  "type": "touhou_little_maid:altar_recipe_serializers"
+}

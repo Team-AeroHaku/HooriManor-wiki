@@ -1,0 +1,27 @@
+{
+  "key": {
+    "R": {
+      "tag": "c:rubber"
+    },
+    "O": {
+      "item": "minecraft:yellow_dye"
+    },
+    "G": {
+      "item": "minecraft:glass"
+    },
+    "#": {
+      "item": "minecraft:iron_bars"
+    }
+  },
+  "pattern": [
+    " O ",
+    "RGR",
+    "R#R"
+  ],
+  "result": {
+    "id": "mio_icif:armor/item_armor_hazmat_helmet",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

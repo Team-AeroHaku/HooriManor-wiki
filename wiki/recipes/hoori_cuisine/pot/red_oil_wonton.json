@@ -1,0 +1,24 @@
+{
+  "result": {
+    "id": "hoori_cuisine:red_oil_wonton",
+    "count": 1
+  },
+  "experience": 0.35,
+  "cookingtime": 150,
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    {
+      "item": "farmersdelight:wheat_dough"
+    },
+    {
+      "item": "farmersdelight:minced_beef"
+    },
+    {
+      "item": "butchery:animal_fat"
+    },
+    {
+      "item": "farmersdelight:onion"
+    }
+  ],
+  "type": "farmersdelight:cooking"
+}

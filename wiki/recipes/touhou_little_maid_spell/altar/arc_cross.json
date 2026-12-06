@@ -1,0 +1,31 @@
+{
+  "power": 0.6,
+  "result": {
+    "id": "touhou_little_maid_spell:arc_cross",
+    "count": 1
+  },
+  "entity": "minecraft:item",
+  "group": "altar_recipe",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:lightning_rod"
+    },
+    {
+      "item": "minecraft:nether_star"
+    },
+    {
+      "item": "irons_spellbooks:holy_rune"
+    },
+    {
+      "item": "irons_spellbooks:protection_rune"
+    },
+    {
+      "item": "irons_spellbooks:lightning_bottle"
+    },
+    {
+      "tag": "c:gems/diamond"
+    }
+  ],
+  "type": "touhou_little_maid:altar_recipe_serializers"
+}

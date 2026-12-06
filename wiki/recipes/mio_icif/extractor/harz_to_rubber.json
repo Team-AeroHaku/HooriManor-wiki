@@ -1,0 +1,10 @@
+{
+  "result": {
+    "id": "mio_icif:resource/item_rubber",
+    "count": 3
+  },
+  "ingredient": {
+    "item": "mio_icif:resource/item_harz"
+  },
+  "type": "mio_icif:extractor"
+}

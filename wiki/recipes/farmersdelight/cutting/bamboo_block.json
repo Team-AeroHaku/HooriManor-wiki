@@ -1,0 +1,34 @@
+{
+  "tool": [
+    {
+      "action": "axe_strip",
+      "type": "farmersdelight:item_ability"
+    },
+    {
+      "tag": "minecraft:axes"
+    }
+  ],
+  "result": [
+    {
+      "item": {
+        "id": "minecraft:stripped_bamboo_block",
+        "count": 1
+      }
+    },
+    {
+      "item": {
+        "id": "farmersdelight:straw",
+        "count": 1
+      }
+    }
+  ],
+  "sound": {
+    "sound_id": "minecraft:item.axe.strip"
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:bamboo_block"
+    }
+  ],
+  "type": "farmersdelight:cutting"
+}

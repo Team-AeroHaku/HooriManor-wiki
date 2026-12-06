@@ -1,0 +1,13 @@
+{
+  "result": {
+    "id": "immersiveengineering:slag_glass",
+    "count": 1
+  },
+  "experience": 0.1,
+  "cookingtime": 200,
+  "category": "blocks",
+  "ingredient": {
+    "tag": "c:slag"
+  },
+  "type": "minecraft:smelting"
+}

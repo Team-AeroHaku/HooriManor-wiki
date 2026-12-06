@@ -1,0 +1,30 @@
+{
+  "result": {
+    "id": "hoori_cuisine:yipin_pot",
+    "count": 1
+  },
+  "experience": 0.35,
+  "cookingtime": 400,
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    {
+      "item": "butchery:raw_pork_belly"
+    },
+    {
+      "item": "butchery:themightymeatball"
+    },
+    {
+      "item": "minecraft:egg"
+    },
+    {
+      "item": "farmersdelight:cabbage"
+    },
+    {
+      "item": "minecraft:brown_mushroom"
+    },
+    {
+      "item": "minecraft:carrot"
+    }
+  ],
+  "type": "farmersdelight:cooking"
+}

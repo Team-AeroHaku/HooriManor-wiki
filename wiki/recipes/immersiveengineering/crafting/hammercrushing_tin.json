@@ -1,0 +1,9 @@
+{
+  "result": {
+    "tag": "c:dusts/tin"
+  },
+  "input": {
+    "tag": "c:ores/tin"
+  },
+  "type": "immersiveengineering:hammer_crushing"
+}

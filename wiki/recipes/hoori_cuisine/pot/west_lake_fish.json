@@ -1,0 +1,24 @@
+{
+  "result": {
+    "id": "hoori_cuisine:west_lake_fish",
+    "count": 1
+  },
+  "experience": 0.35,
+  "cookingtime": 150,
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    {
+      "item": "butchery:cooked_cod_fillet"
+    },
+    {
+      "item": "farmersdelight:apple_cider"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "butchery:salt"
+    }
+  ],
+  "type": "farmersdelight:cooking"
+}

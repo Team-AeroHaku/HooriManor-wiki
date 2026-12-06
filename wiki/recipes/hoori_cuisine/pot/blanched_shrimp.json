@@ -1,0 +1,21 @@
+{
+  "result": {
+    "id": "hoori_cuisine:blanched_shrimp",
+    "count": 1
+  },
+  "experience": 0.35,
+  "cookingtime": 60,
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    {
+      "item": "croptopia:shrimp"
+    },
+    {
+      "item": "butchery:salt"
+    },
+    {
+      "item": "farmersdelight:onion"
+    }
+  ],
+  "type": "farmersdelight:cooking"
+}

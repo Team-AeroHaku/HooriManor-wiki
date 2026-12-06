@@ -1,0 +1,21 @@
+{
+  "key": {
+    "i": {
+      "item": "immersiveengineering:ingot_constantan"
+    },
+    "s": {
+      "tag": "c:ingots/constantan"
+    }
+  },
+  "pattern": [
+    "sss",
+    "sis",
+    "sss"
+  ],
+  "result": {
+    "id": "immersiveengineering:storage_constantan",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "refurbished_furniture:dark_stove",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "refurbished_furniture:light_stove"
+    },
+    {
+      "item": "minecraft:black_dye"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

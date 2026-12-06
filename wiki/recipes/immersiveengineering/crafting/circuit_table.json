@@ -1,0 +1,26 @@
+{
+  "key": {
+    "c": {
+      "item": "immersiveengineering:craftingtable"
+    },
+    "e": {
+      "item": "immersiveengineering:light_engineering"
+    },
+    "s": {
+      "tag": "immersiveengineering:treated_wood_slab"
+    },
+    "t": {
+      "item": "immersiveengineering:screwdriver"
+    }
+  },
+  "pattern": [
+    "sst",
+    "c e"
+  ],
+  "result": {
+    "id": "immersiveengineering:circuit_table",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

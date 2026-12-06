@@ -1,0 +1,14 @@
+{
+  "result": {
+    "id": "butchery:cooked_creeper_steak",
+    "count": 1
+  },
+  "experience": 1.0,
+  "cookingtime": 100,
+  "group": "creeper",
+  "category": "misc",
+  "ingredient": {
+    "item": "butchery:raw_creeper_steak"
+  },
+  "type": "minecraft:campfire_cooking"
+}

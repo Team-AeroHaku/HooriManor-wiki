@@ -1,0 +1,18 @@
+{
+  "result": {
+    "id": "minecraft:sand"
+  },
+  "input": {
+    "tag": "c:gravels"
+  },
+  "energy": 1600,
+  "secondaries": [
+    {
+      "output": {
+        "item": "minecraft:flint"
+      },
+      "chance": 0.1
+    }
+  ],
+  "type": "immersiveengineering:crusher"
+}

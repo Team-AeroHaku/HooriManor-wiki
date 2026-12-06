@@ -1,0 +1,13 @@
+{
+  "ingredients": [
+    {
+      "item": "minecraft:waxed_exposed_copper_trapdoor"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:exposed_copper_trapdoor"
+    }
+  ],
+  "type": "create:sandpaper_polishing"
+}

@@ -1,0 +1,39 @@
+{
+  "key": {
+    "S": {
+      "tag": "c:casings/steel"
+    },
+    "B": {
+      "item": "mio_icif:resource/item_copper_boiler"
+    },
+    "A": {
+      "item": "mio_icif:normal/item_iron_turning_blanks",
+      "state": [
+        1,
+        3,
+        5,
+        3,
+        1
+      ],
+      "type": "mio_icif:lathe_state"
+    },
+    "I": {
+      "tag": "c:shafts/iron"
+    },
+    "U": {
+      "fluid": "minecraft:empty",
+      "type": "mio_icif:fluid_cell"
+    }
+  },
+  "pattern": [
+    "SSS",
+    "BAI",
+    "USS"
+  ],
+  "result": {
+    "id": "mio_icif:producer/block_steam_kinetic_generator",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "tag": "c:ingots/silver"
+  },
+  "result": {
+    "id": "mio_icif:resource/item_silver_dust",
+    "count": 1
+  },
+  "type": "mio_icif:powder"
+}

@@ -1,0 +1,14 @@
+{
+  "result": {
+    "id": "butchery:cooked_blood_sausage",
+    "count": 1
+  },
+  "experience": 1.0,
+  "cookingtime": 200,
+  "group": "pork",
+  "category": "misc",
+  "ingredient": {
+    "item": "butchery:raw_blood_sausage"
+  },
+  "type": "minecraft:smelting"
+}

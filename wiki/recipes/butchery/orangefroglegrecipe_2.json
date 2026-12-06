@@ -1,0 +1,14 @@
+{
+  "result": {
+    "id": "butchery:cooked_orange_frog_leg",
+    "count": 1
+  },
+  "experience": 1.0,
+  "cookingtime": 100,
+  "group": "frog",
+  "category": "misc",
+  "ingredient": {
+    "item": "butchery:raw_orange_frog_leg"
+  },
+  "type": "minecraft:smoking"
+}

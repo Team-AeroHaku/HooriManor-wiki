@@ -1,0 +1,24 @@
+{
+  "key": {
+    "h": {
+      "item": "immersiveengineering:furnace_heater"
+    },
+    "p": {
+      "item": "immersiveengineering:fluid_pipe"
+    },
+    "s": {
+      "tag": "c:sheetmetals/iron"
+    }
+  },
+  "pattern": [
+    "ss",
+    "ss",
+    "ph"
+  ],
+  "result": {
+    "id": "immersiveengineering:blastfurnace_preheater",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

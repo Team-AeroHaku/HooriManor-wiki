@@ -1,0 +1,12 @@
+{
+  "output": {
+    "id": "butchery:sculkbonemeal",
+    "count": 2
+  },
+  "ingredients": [
+    {
+      "item": "butchery:sculk_bone"
+    }
+  ],
+  "type": "butchery:pestleandmortarrecipetype"
+}

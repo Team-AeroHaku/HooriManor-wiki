@@ -1,0 +1,25 @@
+{
+  "key": {
+    "G": {
+      "item": "mio_icif:resource/item_heatconductor"
+    },
+    "C": {
+      "fluid": "minecraft:empty",
+      "type": "mio_icif:fluid_cell"
+    },
+    "I": {
+      "tag": "c:casings/iron"
+    }
+  },
+  "pattern": [
+    "ICI",
+    "CGC",
+    "ICI"
+  ],
+  "result": {
+    "id": "mio_icif:hugenerator/block_fluid_heat_generator",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

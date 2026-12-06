@@ -1,0 +1,13 @@
+{
+  "processingtime": 400,
+  "energypertick": 20,
+  "count": 9,
+  "ingredient": {
+    "tag": "c:ingots/tin"
+  },
+  "result": {
+    "id": "mio_icif:block_tin",
+    "count": 1
+  },
+  "type": "mio_icif:compressor"
+}

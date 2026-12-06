@@ -1,0 +1,15 @@
+{
+  "ingredients": [
+    {
+      "tag": "c:plates/lead"
+    }
+  ],
+  "results": [
+    {
+      "id": "immersiveengineering:wire_lead",
+      "count": 2
+    }
+  ],
+  "processing_time": 50,
+  "type": "create:cutting"
+}

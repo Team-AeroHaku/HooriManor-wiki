@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "immersiveengineering:dust_constantan",
+    "count": 2
+  },
+  "ingredients": [
+    {
+      "tag": "c:dusts/copper"
+    },
+    {
+      "tag": "c:dusts/nickel"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

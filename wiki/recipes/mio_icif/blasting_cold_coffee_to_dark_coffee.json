@@ -1,0 +1,13 @@
+{
+  "result": {
+    "id": "mio_icif:normal/item_coffee_1",
+    "count": 1
+  },
+  "experience": 0.1,
+  "cookingtime": 100,
+  "category": "misc",
+  "ingredient": {
+    "item": "mio_icif:normal/item_coffee_0"
+  },
+  "type": "minecraft:blasting"
+}

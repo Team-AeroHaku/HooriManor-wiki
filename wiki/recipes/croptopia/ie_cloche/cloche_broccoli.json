@@ -1,0 +1,22 @@
+{
+  "results": [
+    {
+      "id": "croptopia:broccoli"
+    },
+    {
+      "id": "croptopia:broccoli_seed"
+    }
+  ],
+  "input": {
+    "item": "croptopia:broccoli_seed"
+  },
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 640,
+  "render": {
+    "block": "croptopia:broccoli_crop",
+    "type": "immersiveengineering:crop"
+  },
+  "type": "immersiveengineering:cloche"
+}

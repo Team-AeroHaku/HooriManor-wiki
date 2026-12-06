@@ -1,0 +1,19 @@
+{
+  "results": [
+    {
+      "id": "minecraft:peony"
+    }
+  ],
+  "input": {
+    "item": "minecraft:peony"
+  },
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 480,
+  "render": {
+    "block": "minecraft:peony",
+    "type": "immersiveengineering:doubleflower"
+  },
+  "type": "immersiveengineering:cloche"
+}

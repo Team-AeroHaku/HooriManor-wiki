@@ -1,0 +1,16 @@
+{
+  "result": {
+    "id": "immersiveengineering:insulating_glass",
+    "count": 2
+  },
+  "input0": {
+    "basePredicate": {
+      "tag": "c:glass_blocks"
+    },
+    "count": 2
+  },
+  "input1": {
+    "tag": "c:dusts/iron"
+  },
+  "type": "immersiveengineering:alloy"
+}

@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:currant_seed",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:currants"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,17 @@
+{
+  "key": {
+    "s": {
+      "tag": "c:slag"
+    }
+  },
+  "pattern": [
+    "ss",
+    "ss"
+  ],
+  "result": {
+    "id": "immersiveengineering:slag_brick",
+    "count": 4
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

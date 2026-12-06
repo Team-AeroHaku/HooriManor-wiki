@@ -1,0 +1,19 @@
+{
+  "key": {
+    "#": {
+      "item": "minecraft:stripped_poplar_log"
+    }
+  },
+  "pattern": [
+    "###",
+    "   ",
+    "###"
+  ],
+  "result": {
+    "id": "minecraft:poplar_shelf",
+    "count": 6
+  },
+  "group": "shelf",
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

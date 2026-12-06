@@ -1,0 +1,19 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:yoghurt",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:bowl"
+    },
+    {
+      "tag": "c:milks"
+    },
+    {
+      "tag": "c:strawberries"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

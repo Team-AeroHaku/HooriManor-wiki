@@ -1,0 +1,24 @@
+{
+  "key": {
+    "f": {
+      "item": "immersiveengineering:hemp_fabric"
+    },
+    "s": {
+      "tag": "immersiveengineering:treated_wood_slab"
+    },
+    "t": {
+      "item": "minecraft:torch"
+    }
+  },
+  "pattern": [
+    " f ",
+    "ftf",
+    " s "
+  ],
+  "result": {
+    "id": "immersiveengineering:balloon",
+    "count": 2
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

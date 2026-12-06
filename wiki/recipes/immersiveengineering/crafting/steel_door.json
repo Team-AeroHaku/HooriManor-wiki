@@ -1,0 +1,18 @@
+{
+  "key": {
+    "i": {
+      "tag": "c:ingots/steel"
+    }
+  },
+  "pattern": [
+    "ii",
+    "ii",
+    "ii"
+  ],
+  "result": {
+    "id": "immersiveengineering:steel_door",
+    "count": 3
+  },
+  "category": "misc",
+  "type": "immersiveengineering:shaped_fluid"
+}

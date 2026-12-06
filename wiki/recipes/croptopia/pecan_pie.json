@@ -1,0 +1,28 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:pecan_pie",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:pecans"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "minecraft:egg"
+    },
+    {
+      "tag": "c:flour"
+    },
+    {
+      "tag": "c:doughs"
+    },
+    {
+      "item": "croptopia:frying_pan"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

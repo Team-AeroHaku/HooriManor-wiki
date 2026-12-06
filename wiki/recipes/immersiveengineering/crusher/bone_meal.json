@@ -1,0 +1,11 @@
+{
+  "result": {
+    "id": "minecraft:bone_meal",
+    "count": 6
+  },
+  "input": {
+    "item": "minecraft:bone"
+  },
+  "energy": 1600,
+  "type": "immersiveengineering:crusher"
+}

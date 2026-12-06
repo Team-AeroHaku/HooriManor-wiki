@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "immersiveengineering:ingot_lead",
+    "count": 9
+  },
+  "ingredients": [
+    {
+      "item": "immersiveengineering:storage_lead"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

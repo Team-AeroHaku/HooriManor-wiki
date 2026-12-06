@@ -1,0 +1,19 @@
+{
+  "key": {
+    "#": {
+      "item": "minecraft:stripped_crimson_stem"
+    }
+  },
+  "pattern": [
+    "###",
+    "   ",
+    "###"
+  ],
+  "result": {
+    "id": "minecraft:crimson_shelf",
+    "count": 6
+  },
+  "group": "shelf",
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

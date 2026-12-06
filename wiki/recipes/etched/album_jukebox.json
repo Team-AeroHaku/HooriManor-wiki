@@ -1,0 +1,27 @@
+{
+  "key": {
+    "C": {
+      "tag": "c:chests/wooden"
+    },
+    "H": {
+      "item": "minecraft:repeater"
+    },
+    "J": {
+      "item": "minecraft:jukebox"
+    },
+    "R": {
+      "tag": "c:dusts/redstone"
+    }
+  },
+  "pattern": [
+    "RHR",
+    "RJR",
+    "RCR"
+  ],
+  "result": {
+    "id": "etched:album_jukebox",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:oat_seed",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:oat"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

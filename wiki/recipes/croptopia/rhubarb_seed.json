@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:rhubarb_seed",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:rhubarb"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

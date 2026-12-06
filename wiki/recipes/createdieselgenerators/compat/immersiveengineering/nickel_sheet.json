@@ -1,0 +1,13 @@
+{
+  "ingredients": [
+    {
+      "tag": "c:ingots/nickel"
+    }
+  ],
+  "results": [
+    {
+      "id": "immersiveengineering:plate_nickel"
+    }
+  ],
+  "type": "createdieselgenerators:hammering"
+}

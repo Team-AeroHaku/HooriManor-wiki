@@ -1,0 +1,16 @@
+{
+  "key": {
+    "B": {
+      "item": "mio_icif:block_lead"
+    }
+  },
+  "pattern": [
+    "B"
+  ],
+  "result": {
+    "id": "mio_icif:resource/item_lead_ingot",
+    "count": 9
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

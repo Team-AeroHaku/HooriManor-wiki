@@ -1,0 +1,24 @@
+{
+  "key": {
+    "g": {
+      "item": "minecraft:gold_ingot"
+    },
+    "n": {
+      "item": "minecraft:barrel"
+    },
+    "t": {
+      "item": "create:copper_sheet"
+    }
+  },
+  "pattern": [
+    " t ",
+    "gng",
+    " t "
+  ],
+  "result": {
+    "id": "create_dragons_plus:fragile_fluid_tank",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

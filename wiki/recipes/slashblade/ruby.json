@@ -1,0 +1,39 @@
+{
+  "key": {
+    "B": {
+      "items": [
+        "slashblade:slashblade_silverbamboo"
+      ],
+      "request": {
+        "sword_type": [
+          "broken"
+        ]
+      },
+      "type": "slashblade:blade"
+    },
+    "D": {
+      "tag": "c:dyes/red"
+    },
+    "I": {
+      "item": "slashblade:proudsoul"
+    },
+    "P": {
+      "item": "slashblade:proudsoul_ingot"
+    },
+    "S": {
+      "tag": "c:strings"
+    }
+  },
+  "pattern": [
+    "DPI",
+    "PB ",
+    "S  "
+  ],
+  "result": {
+    "id": "slashblade:slashblade",
+    "count": 1
+  },
+  "blade": "slashblade:ruby",
+  "category": "equipment",
+  "type": "slashblade:shaped_blade"
+}

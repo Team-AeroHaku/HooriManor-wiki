@@ -1,0 +1,17 @@
+{
+  "key": {
+    "#": {
+      "item": "croptopia:cinnamon_log"
+    }
+  },
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "result": {
+    "id": "croptopia:cinnamon_wood",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

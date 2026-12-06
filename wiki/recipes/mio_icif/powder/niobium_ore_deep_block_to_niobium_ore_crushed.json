@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "item": "mio_icif:block_ore_niobium_in_deep"
+  },
+  "result": {
+    "id": "mio_icif:resource/item_niobium_ore_crushed",
+    "count": 2
+  },
+  "type": "mio_icif:powder"
+}

@@ -1,0 +1,22 @@
+{
+  "results": [
+    {
+      "id": "croptopia:blackbean"
+    },
+    {
+      "id": "croptopia:blackbean_seed"
+    }
+  ],
+  "input": {
+    "item": "croptopia:blackbean_seed"
+  },
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 640,
+  "render": {
+    "block": "croptopia:blackbean_crop",
+    "type": "immersiveengineering:crop"
+  },
+  "type": "immersiveengineering:cloche"
+}

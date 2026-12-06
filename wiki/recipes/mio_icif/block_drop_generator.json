@@ -1,0 +1,32 @@
+{
+  "key": {
+    "A": {
+      "tag": "c:circuits/advanced"
+    },
+    "T": {
+      "item": "mio_icif:normal/item_lithium_battery",
+      "type": "mio_icif:electric"
+    },
+    "P": {
+      "tag": "c:casings/steel"
+    },
+    "B": {
+      "item": "minecraft:blaze_rod"
+    },
+    "G": {
+      "item": "mio_icif:generator/block_stirling_generator",
+      "type": "mio_icif:electric"
+    }
+  },
+  "pattern": [
+    "BTB",
+    "PAP",
+    "PGP"
+  ],
+  "result": {
+    "id": "mio_icif:generator/block_drop_generator",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

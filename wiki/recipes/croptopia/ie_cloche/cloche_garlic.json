@@ -1,0 +1,22 @@
+{
+  "results": [
+    {
+      "id": "croptopia:garlic"
+    },
+    {
+      "id": "croptopia:garlic_seed"
+    }
+  ],
+  "input": {
+    "item": "croptopia:garlic_seed"
+  },
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 640,
+  "render": {
+    "block": "croptopia:garlic_crop",
+    "type": "immersiveengineering:crop"
+  },
+  "type": "immersiveengineering:cloche"
+}

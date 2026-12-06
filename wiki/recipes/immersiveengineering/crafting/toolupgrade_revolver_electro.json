@@ -1,0 +1,23 @@
+{
+  "key": {
+    "e": {
+      "item": "immersiveengineering:electron_tube"
+    },
+    "r": {
+      "tag": "c:rods/steel"
+    },
+    "w": {
+      "item": "immersiveengineering:wire_copper"
+    }
+  },
+  "pattern": [
+    "eee",
+    "rwr"
+  ],
+  "result": {
+    "id": "immersiveengineering:toolupgrade_revolver_electro",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

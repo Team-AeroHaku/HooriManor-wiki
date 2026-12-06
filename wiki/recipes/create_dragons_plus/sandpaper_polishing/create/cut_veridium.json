@@ -1,0 +1,13 @@
+{
+  "ingredients": [
+    {
+      "item": "create:cut_veridium"
+    }
+  ],
+  "results": [
+    {
+      "id": "create:polished_cut_veridium"
+    }
+  ],
+  "type": "create:sandpaper_polishing"
+}

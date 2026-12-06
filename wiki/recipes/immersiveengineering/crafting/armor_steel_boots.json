@@ -1,0 +1,17 @@
+{
+  "key": {
+    "x": {
+      "tag": "c:plates/steel"
+    }
+  },
+  "pattern": [
+    "x x",
+    "x x"
+  ],
+  "result": {
+    "id": "immersiveengineering:armor_steel_boots",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

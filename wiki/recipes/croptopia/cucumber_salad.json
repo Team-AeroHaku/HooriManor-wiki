@@ -1,0 +1,22 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:cucumber_salad",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:bowl"
+    },
+    {
+      "tag": "c:cucumbers"
+    },
+    {
+      "tag": "c:lettuce"
+    },
+    {
+      "tag": "c:spinach"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

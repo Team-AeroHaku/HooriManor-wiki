@@ -1,0 +1,15 @@
+{
+  "secondary_result": {
+    "id": "mio_icif:normal/item_slag",
+    "count": 1
+  },
+  "duration": 1000,
+  "ingredient": {
+    "tag": "c:dusts/niobium_titanium"
+  },
+  "result": {
+    "id": "mio_icif:resource/item_niobium_titanium_ingot",
+    "count": 1
+  },
+  "type": "mio_icif:blast_furnace"
+}

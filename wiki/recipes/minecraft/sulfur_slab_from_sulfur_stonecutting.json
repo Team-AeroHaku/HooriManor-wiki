@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "item": "minecraft:sulfur"
+  },
+  "result": {
+    "id": "minecraft:sulfur_slab",
+    "count": 2
+  },
+  "type": "minecraft:stonecutting"
+}

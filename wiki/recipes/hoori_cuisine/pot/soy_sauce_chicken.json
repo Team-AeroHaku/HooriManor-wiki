@@ -1,0 +1,23 @@
+{
+  "result": {
+    "id": "hoori_cuisine:soy_sauce_chicken",
+    "count": 1
+  },
+  "experience": 0.35,
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    {
+      "item": "butchery:raw_chicken_leg"
+    },
+    {
+      "item": "croptopia:soy_sauce"
+    },
+    {
+      "item": "croptopia:ginger"
+    },
+    {
+      "item": "farmersdelight:onion"
+    }
+  ],
+  "type": "farmersdelight:cooking"
+}

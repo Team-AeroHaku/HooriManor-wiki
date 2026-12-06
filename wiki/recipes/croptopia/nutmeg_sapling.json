@@ -1,0 +1,19 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:nutmeg_sapling",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:nutmegs"
+    },
+    {
+      "tag": "c:nutmegs"
+    },
+    {
+      "tag": "minecraft:saplings"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

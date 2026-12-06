@@ -1,0 +1,24 @@
+{
+  "key": {
+    "M": {
+      "item": "mio_icif:reactor/item_reactor_mox_simple"
+    },
+    "I": {
+      "tag": "c:plates/iron"
+    },
+    "C": {
+      "tag": "c:plates/copper"
+    }
+  },
+  "pattern": [
+    "MIM",
+    "CIC",
+    "MIM"
+  ],
+  "result": {
+    "id": "mio_icif:reactor/item_reactor_mox_quad",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

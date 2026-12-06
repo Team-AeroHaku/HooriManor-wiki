@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "tag": "c:plates/iron"
+  },
+  "result": {
+    "id": "mio_icif:resource/item_iron_dust_small",
+    "count": 8
+  },
+  "type": "mio_icif:powder"
+}

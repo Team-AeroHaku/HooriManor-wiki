@@ -1,0 +1,23 @@
+{
+  "result": {
+    "id": "hoori_cuisine:tiramisu",
+    "count": 1
+  },
+  "experience": 0.35,
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    {
+      "item": "mio_icif:normal/item_coffee_1"
+    },
+    {
+      "item": "minecraft:egg"
+    },
+    {
+      "item": "farmersdelight:milk_bottle"
+    },
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "type": "farmersdelight:cooking"
+}

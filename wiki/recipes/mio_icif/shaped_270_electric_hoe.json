@@ -1,0 +1,21 @@
+{
+  "key": {
+    "I": {
+      "tag": "c:plates/iron"
+    },
+    "B": {
+      "item": "mio_icif:item_tool_power_unit_small",
+      "type": "mio_icif:electric"
+    }
+  },
+  "pattern": [
+    "II",
+    " I",
+    " B"
+  ],
+  "result": {
+    "id": "mio_icif:item_tool_iron_hoe",
+    "count": 1
+  },
+  "type": "mio_icif:charge_carrying"
+}

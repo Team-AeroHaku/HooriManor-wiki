@@ -1,0 +1,12 @@
+{
+  "result": {
+    "id": "minecraft:melon_slice",
+    "count": 9
+  },
+  "input": {
+    "item": "minecraft:melon"
+  },
+  "mold": "immersiveengineering:mold_unpacking",
+  "energy": 3200,
+  "type": "immersiveengineering:metal_press"
+}

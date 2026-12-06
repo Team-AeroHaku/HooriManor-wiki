@@ -1,0 +1,14 @@
+{
+  "result": {
+    "id": "butchery:cooked_pork_loin",
+    "count": 1
+  },
+  "experience": 0.5,
+  "cookingtime": 205,
+  "group": "pork",
+  "category": "misc",
+  "ingredient": {
+    "item": "butchery:raw_pork_loin"
+  },
+  "type": "minecraft:smelting"
+}

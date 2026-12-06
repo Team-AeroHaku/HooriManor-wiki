@@ -1,0 +1,28 @@
+{
+  "power": 0.3,
+  "result": {
+    "id": "touhou_little_maid_spell:floating_fox_leaf",
+    "count": 1
+  },
+  "entity": "minecraft:item",
+  "group": "altar_recipe",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:lily_pad"
+    },
+    {
+      "item": "minecraft:slime_ball"
+    },
+    {
+      "item": "minecraft:prismarine_crystals"
+    },
+    {
+      "item": "minecraft:nautilus_shell"
+    },
+    {
+      "item": "minecraft:water_bucket"
+    }
+  ],
+  "type": "touhou_little_maid:altar_recipe_serializers"
+}

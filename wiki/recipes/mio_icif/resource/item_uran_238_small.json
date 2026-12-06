@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "mio_icif:resource/item_uran_238_small",
+    "count": 9
+  },
+  "ingredients": [
+    {
+      "item": "mio_icif:resource/item_uran_238"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

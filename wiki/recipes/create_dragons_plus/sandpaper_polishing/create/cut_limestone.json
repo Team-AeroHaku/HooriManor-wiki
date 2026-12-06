@@ -1,0 +1,13 @@
+{
+  "ingredients": [
+    {
+      "item": "create:cut_limestone"
+    }
+  ],
+  "results": [
+    {
+      "id": "create:polished_cut_limestone"
+    }
+  ],
+  "type": "create:sandpaper_polishing"
+}

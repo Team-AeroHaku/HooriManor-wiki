@@ -1,0 +1,21 @@
+{
+  "key": {
+    "g": {
+      "tag": "c:glass_panes"
+    },
+    "r": {
+      "tag": "c:sheetmetals/steel"
+    }
+  },
+  "pattern": [
+    "rgr",
+    "ggg",
+    "rgr"
+  ],
+  "result": {
+    "id": "immersiveengineering:steel_window",
+    "count": 8
+  },
+  "category": "misc",
+  "type": "immersiveengineering:shaped_fluid"
+}

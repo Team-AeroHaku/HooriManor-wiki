@@ -1,0 +1,27 @@
+{
+  "result": {
+    "id": "hoori_cuisine:braised_heart",
+    "count": 1
+  },
+  "experience": 0.35,
+  "cookingtime": 300,
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    {
+      "item": "butchery:heart"
+    },
+    {
+      "item": "butchery:salt"
+    },
+    {
+      "item": "butchery:salt"
+    },
+    {
+      "item": "farmersdelight:onion"
+    },
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "type": "farmersdelight:cooking"
+}

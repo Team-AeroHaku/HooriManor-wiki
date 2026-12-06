@@ -1,0 +1,14 @@
+{
+  "group": "planks",
+  "category": "building",
+  "result": {
+    "id": "minecraft:pale_oak_planks",
+    "count": 4
+  },
+  "ingredients": [
+    {
+      "tag": "minecraft:pale_oak_logs"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

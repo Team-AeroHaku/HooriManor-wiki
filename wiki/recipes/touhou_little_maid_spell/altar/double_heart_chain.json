@@ -1,0 +1,28 @@
+{
+  "power": 0.2,
+  "result": {
+    "id": "touhou_little_maid_spell:double_heart_chain",
+    "count": 1
+  },
+  "entity": "minecraft:item",
+  "group": "altar_recipe",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:chain"
+    },
+    {
+      "item": "minecraft:chain"
+    },
+    {
+      "item": "touhou_little_maid_spell:bleeding_heart"
+    },
+    {
+      "item": "minecraft:chain"
+    },
+    {
+      "item": "minecraft:chain"
+    }
+  ],
+  "type": "touhou_little_maid:altar_recipe_serializers"
+}

@@ -1,0 +1,16 @@
+{
+  "secondary_result": {
+    "id": "mio_icif:normal/item_slag",
+    "count": 1
+  },
+  "duration": 750,
+  "count": 9,
+  "ingredient": {
+    "tag": "c:nuggets/titanium"
+  },
+  "result": {
+    "id": "mio_icif:resource/item_titanium_ingot",
+    "count": 1
+  },
+  "type": "mio_icif:blast_furnace"
+}

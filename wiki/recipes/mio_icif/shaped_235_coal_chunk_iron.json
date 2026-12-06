@@ -1,0 +1,21 @@
+{
+  "key": {
+    "#": {
+      "item": "mio_icif:resource/item_zip_coal_block"
+    },
+    "O": {
+      "item": "minecraft:iron_block"
+    }
+  },
+  "pattern": [
+    "###",
+    "#O#",
+    "###"
+  ],
+  "result": {
+    "id": "mio_icif:resource/item_coal_chunk",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

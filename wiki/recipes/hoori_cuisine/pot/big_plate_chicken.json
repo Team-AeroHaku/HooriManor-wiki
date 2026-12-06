@@ -1,0 +1,24 @@
+{
+  "result": {
+    "id": "hoori_cuisine:big_plate_chicken",
+    "count": 1
+  },
+  "experience": 0.35,
+  "cookingtime": 300,
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    {
+      "item": "minecraft:chicken"
+    },
+    {
+      "item": "minecraft:baked_potato"
+    },
+    {
+      "item": "farmersdelight:onion"
+    },
+    {
+      "item": "farmersdelight:raw_pasta"
+    }
+  ],
+  "type": "farmersdelight:cooking"
+}

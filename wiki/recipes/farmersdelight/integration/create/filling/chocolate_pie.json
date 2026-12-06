@@ -1,0 +1,18 @@
+{
+  "ingredients": [
+    {
+      "item": "farmersdelight:pie_crust"
+    },
+    {
+      "type": "neoforge:tag",
+      "tag": "c:chocolate",
+      "amount": 500
+    }
+  ],
+  "results": [
+    {
+      "id": "farmersdelight:chocolate_pie"
+    }
+  ],
+  "type": "create:filling"
+}

@@ -1,0 +1,32 @@
+{
+  "results": [
+    {
+      "id": "immersiveengineering:grindingdisk"
+    },
+    {
+      "id": "immersiveengineering:mold_gear"
+    }
+  ],
+  "inputs": [
+    {
+      "item": "immersiveengineering:mold_gear"
+    },
+    {
+      "basePredicate": {
+        "tag": "c:dusts/aluminum"
+      },
+      "count": 6
+    },
+    {
+      "basePredicate": {
+        "tag": "c:fiber_hemp"
+      },
+      "count": 8
+    }
+  ],
+  "fluid": {
+    "tag": "c:phenolic_resin",
+    "amount": 500
+  },
+  "type": "immersiveengineering:bottling_machine"
+}

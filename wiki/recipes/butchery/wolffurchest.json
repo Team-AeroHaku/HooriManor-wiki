@@ -1,0 +1,21 @@
+{
+  "key": {
+    "a": {
+      "tag": "forge:fur"
+    },
+    "b": {
+      "item": "minecraft:leather_chestplate"
+    }
+  },
+  "pattern": [
+    " a ",
+    "aba",
+    " a "
+  ],
+  "result": {
+    "id": "butchery:fur_suit_chestplate",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

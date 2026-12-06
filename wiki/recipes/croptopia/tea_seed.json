@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:tea_seed",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:tea_leaves"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

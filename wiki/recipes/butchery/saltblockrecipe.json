@@ -1,0 +1,19 @@
+{
+  "key": {
+    "a": {
+      "item": "butchery:salt"
+    }
+  },
+  "pattern": [
+    "aaa",
+    "aaa",
+    "aaa"
+  ],
+  "result": {
+    "id": "butchery:salt_block",
+    "count": 1
+  },
+  "group": "salt",
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "immersiveengineering:steel_scaffolding_standard",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "immersiveengineering:steel_scaffolding_wooden_top"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

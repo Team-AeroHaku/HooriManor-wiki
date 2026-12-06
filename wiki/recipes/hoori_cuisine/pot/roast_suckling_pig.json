@@ -1,0 +1,21 @@
+{
+  "result": {
+    "id": "hoori_cuisine:roast_suckling_pig",
+    "count": 1
+  },
+  "experience": 0.35,
+  "cookingtime": 400,
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    {
+      "item": "butchery:raw_pork_leg"
+    },
+    {
+      "item": "butchery:salt"
+    },
+    {
+      "item": "minecraft:honey_bottle"
+    }
+  ],
+  "type": "farmersdelight:cooking"
+}

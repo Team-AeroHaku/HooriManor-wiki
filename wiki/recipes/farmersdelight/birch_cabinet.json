@@ -1,0 +1,22 @@
+{
+  "key": {
+    "D": {
+      "item": "minecraft:birch_trapdoor"
+    },
+    "_": {
+      "item": "minecraft:birch_slab"
+    }
+  },
+  "pattern": [
+    "___",
+    "D D",
+    "___"
+  ],
+  "result": {
+    "id": "farmersdelight:birch_cabinet",
+    "count": 1
+  },
+  "group": "fd_cabinet",
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,15 @@
+{
+  "ingredients": [
+    {
+      "tag": "c:plates/electrum"
+    }
+  ],
+  "results": [
+    {
+      "id": "immersiveengineering:wire_electrum",
+      "count": 2
+    }
+  ],
+  "processing_time": 50,
+  "type": "create:cutting"
+}

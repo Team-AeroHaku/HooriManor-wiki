@@ -1,0 +1,13 @@
+{
+  "ingredients": [
+    {
+      "item": "create:waxed_exposed_copper_tiles"
+    }
+  ],
+  "results": [
+    {
+      "id": "create:exposed_copper_tiles"
+    }
+  ],
+  "type": "create:sandpaper_polishing"
+}

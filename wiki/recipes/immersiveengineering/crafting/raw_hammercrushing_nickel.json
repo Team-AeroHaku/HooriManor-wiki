@@ -1,0 +1,9 @@
+{
+  "result": {
+    "tag": "c:dusts/nickel"
+  },
+  "input": {
+    "tag": "c:raw_materials/nickel"
+  },
+  "type": "immersiveengineering:hammer_crushing"
+}

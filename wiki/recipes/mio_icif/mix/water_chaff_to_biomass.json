@@ -1,0 +1,18 @@
+{
+  "result_fluid": {
+    "id": "mio_icif:biomass",
+    "amount": 1000
+  },
+  "result_cell": {
+    "id": "mio_icif:cell/item_cell_biomass",
+    "count": 1
+  },
+  "input_fluid": {
+    "id": "minecraft:water",
+    "amount": 1000
+  },
+  "material": {
+    "item": "mio_icif:normal/item_biochaff"
+  },
+  "type": "mio_icif:mix"
+}

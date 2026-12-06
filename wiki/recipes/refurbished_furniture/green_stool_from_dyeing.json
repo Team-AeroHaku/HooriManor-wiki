@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "refurbished_furniture:green_stool",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:green_dye"
+    },
+    {
+      "tag": "refurbished_furniture:stools"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

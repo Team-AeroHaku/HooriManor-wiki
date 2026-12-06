@@ -1,0 +1,15 @@
+{
+  "eu_cost": 60000,
+  "duration": 1,
+  "process": {
+    "kind": "lattice"
+  },
+  "input": {
+    "item": "minecraft:charcoal"
+  },
+  "result": {
+    "id": "minecraft:coal",
+    "count": 1
+  },
+  "type": "mio_icif:molecular_transformer"
+}

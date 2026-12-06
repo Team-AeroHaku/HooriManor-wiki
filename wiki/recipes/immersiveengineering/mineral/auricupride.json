@@ -1,0 +1,44 @@
+{
+  "ores": [
+    {
+      "output": {
+        "tag": "c:ores/copper"
+      },
+      "chance": 0.7
+    },
+    {
+      "output": {
+        "tag": "c:ores/gold"
+      },
+      "chance": 0.3
+    }
+  ],
+  "spoils": [
+    {
+      "output": {
+        "id": "minecraft:gravel"
+      },
+      "chance": 0.2
+    },
+    {
+      "output": {
+        "id": "minecraft:cobblestone"
+      },
+      "chance": 0.5
+    },
+    {
+      "output": {
+        "id": "minecraft:cobbled_deepslate"
+      },
+      "chance": 0.3
+    }
+  ],
+  "weight": 20,
+  "fail_chance": 0.1,
+  "biome_predicates": [
+    [
+      "minecraft:is_overworld"
+    ]
+  ],
+  "type": "immersiveengineering:mineral_mix"
+}

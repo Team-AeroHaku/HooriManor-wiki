@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "refurbished_furniture:pink_sofa",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:pink_dye"
+    },
+    {
+      "tag": "refurbished_furniture:sofas"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}
