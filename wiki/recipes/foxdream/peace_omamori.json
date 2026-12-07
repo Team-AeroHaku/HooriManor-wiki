@@ -1,0 +1,24 @@
+{
+  "key": {
+    "S": {
+      "item": "minecraft:string"
+    },
+    "L": {
+      "item": "minecraft:leather"
+    },
+    "F": {
+      "item": "foxdream:big_sister_fox_fur"
+    }
+  },
+  "pattern": [
+    "SLS",
+    "LFL",
+    "LLL"
+  ],
+  "result": {
+    "id": "foxdream:peace_omamori",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

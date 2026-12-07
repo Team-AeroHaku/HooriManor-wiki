@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "foxdream:pocket_vault",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:chest"
+    },
+    {
+      "tag": "foxdream:fox_furs"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

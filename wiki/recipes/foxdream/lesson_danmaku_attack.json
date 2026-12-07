@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "foxdream:lesson_danmaku_attack",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:book"
+    },
+    {
+      "item": "minecraft:snowball"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

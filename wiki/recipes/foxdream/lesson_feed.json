@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "foxdream:lesson_feed",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:book"
+    },
+    {
+      "item": "minecraft:bread"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "foxdream:foxdream_diary",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:writable_book"
+    },
+    {
+      "item": "minecraft:pink_dye"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,19 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "foxdream:fox_bell",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:iron_ingot"
+    },
+    {
+      "tag": "minecraft:wool"
+    },
+    {
+      "item": "minecraft:string"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

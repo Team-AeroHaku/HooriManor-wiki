@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "foxdream:lesson_cocoa",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:book"
+    },
+    {
+      "item": "minecraft:cocoa_beans"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

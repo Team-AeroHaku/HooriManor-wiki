@@ -1,0 +1,19 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "foxdream:comb",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "minecraft:planks"
+    },
+    {
+      "item": "minecraft:stick"
+    },
+    {
+      "item": "minecraft:stick"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

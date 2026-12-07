@@ -53,6 +53,7 @@
 - [Ferrite Core](wiki:ferritecore:index)
 - [FlexModWiki](wiki:flexwiki:index)
 - [Flywheel](wiki:flywheel:index)
+- [车万女仆：狐梦伴岁](wiki:foxdream:index)
 - [Framework](wiki:framework:index)
 - [FTB Essentials](wiki:ftbessentials:index)
 - [FTB Library](wiki:ftblibrary:index)
