@@ -1,0 +1,26 @@
+{
+  "key": {
+    "1": {
+      "item": "minecraft:egg"
+    },
+    "2": {
+      "tag": "c:salts"
+    },
+    "3": {
+      "item": "minecraft:sugar"
+    },
+    "4": {
+      "tag": "c:vanilla"
+    }
+  },
+  "pattern": [
+    "243",
+    "111"
+  ],
+  "result": {
+    "id": "croptopia:meringue",
+    "count": 2
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

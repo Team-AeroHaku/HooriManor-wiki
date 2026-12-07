@@ -1,0 +1,27 @@
+{
+  "key": {
+    "C": {
+      "tag": "c:plates/carbon"
+    },
+    "c": {
+      "item": "mio_icif:normal/item_crystal_lev0",
+      "type": "mio_icif:electric"
+    },
+    "G": {
+      "tag": "c:dusts/glowstone"
+    },
+    "A": {
+      "tag": "c:plates/alloy"
+    }
+  },
+  "pattern": [
+    "GA ",
+    "GA ",
+    "CcC"
+  ],
+  "result": {
+    "id": "mio_icif:item_tool_nanosaber",
+    "count": 1
+  },
+  "type": "mio_icif:charge_carrying"
+}

@@ -1,0 +1,24 @@
+{
+  "ingredients": [
+    {
+      "item": "create:wheat_flour"
+    },
+    {
+      "item": "create:wheat_flour"
+    },
+    {
+      "item": "create:wheat_flour"
+    },
+    {
+      "type": "neoforge:tag",
+      "tag": "c:milk",
+      "amount": 250
+    }
+  ],
+  "results": [
+    {
+      "id": "farmersdelight:pie_crust"
+    }
+  ],
+  "type": "create:mixing"
+}

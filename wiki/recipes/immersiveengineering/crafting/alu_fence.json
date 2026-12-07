@@ -1,0 +1,20 @@
+{
+  "key": {
+    "i": {
+      "tag": "c:ingots/aluminum"
+    },
+    "s": {
+      "tag": "c:rods/aluminum"
+    }
+  },
+  "pattern": [
+    "isi",
+    "isi"
+  ],
+  "result": {
+    "id": "immersiveengineering:alu_fence",
+    "count": 3
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

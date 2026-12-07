@@ -1,0 +1,19 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:grape_juice",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:grapes"
+    },
+    {
+      "item": "croptopia:food_press"
+    },
+    {
+      "item": "minecraft:glass_bottle"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

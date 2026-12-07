@@ -1,0 +1,22 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:potato_chips",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:potato"
+    },
+    {
+      "item": "croptopia:frying_pan"
+    },
+    {
+      "tag": "c:salts"
+    },
+    {
+      "tag": "c:olive_oils"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

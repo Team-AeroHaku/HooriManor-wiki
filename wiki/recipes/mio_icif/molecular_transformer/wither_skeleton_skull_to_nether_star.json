@@ -1,0 +1,15 @@
+{
+  "eu_cost": 120000000,
+  "duration": 1,
+  "process": {
+    "kind": "exotic"
+  },
+  "input": {
+    "item": "minecraft:wither_skeleton_skull"
+  },
+  "result": {
+    "id": "minecraft:nether_star",
+    "count": 1
+  },
+  "type": "mio_icif:molecular_transformer"
+}

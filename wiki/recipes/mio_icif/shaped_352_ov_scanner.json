@@ -1,0 +1,34 @@
+{
+  "key": {
+    "G": {
+      "tag": "c:casings/gold"
+    },
+    "E": {
+      "item": "mio_icif:normal/item_crystal_chargebat_lev0",
+      "type": "mio_icif:electric"
+    },
+    "F": {
+      "item": "minecraft:glowstone_dust"
+    },
+    "C": {
+      "tag": "c:circuits/advanced"
+    },
+    "I": {
+      "item": "mio_icif:wiring/cable/block_gold_cable_1"
+    },
+    "O": {
+      "item": "mio_icif:item_tool_od_scanner",
+      "type": "mio_icif:electric"
+    }
+  },
+  "pattern": [
+    "GEG",
+    "FCF",
+    "IOI"
+  ],
+  "result": {
+    "id": "mio_icif:item_tool_ov_scanner",
+    "count": 1
+  },
+  "type": "mio_icif:charge_carrying"
+}

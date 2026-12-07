@@ -1,0 +1,14 @@
+{
+  "result": {
+    "id": "butchery:cooked_cave_spider_leg",
+    "count": 1
+  },
+  "experience": 1.0,
+  "cookingtime": 100,
+  "group": "spider",
+  "category": "misc",
+  "ingredient": {
+    "item": "butchery:raw_cave_spider_leg"
+  },
+  "type": "minecraft:smoking"
+}

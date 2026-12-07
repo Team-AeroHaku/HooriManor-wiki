@@ -1,0 +1,24 @@
+{
+  "key": {
+    "U": {
+      "item": "mio_icif:reactor/item_reactor_uranium_simple"
+    },
+    "I": {
+      "tag": "c:plates/iron"
+    },
+    "C": {
+      "tag": "c:plates/copper"
+    }
+  },
+  "pattern": [
+    "UIU",
+    "CIC",
+    "UIU"
+  ],
+  "result": {
+    "id": "mio_icif:reactor/item_reactor_uranium_quad",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,20 @@
+{
+  "key": {
+    "a": {
+      "item": "minecraft:light_gray_concrete_powder"
+    },
+    "b": {
+      "item": "minecraft:diorite"
+    }
+  },
+  "pattern": [
+    "abb",
+    "bb "
+  ],
+  "result": {
+    "id": "butchery:diorite_bricks",
+    "count": 4
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

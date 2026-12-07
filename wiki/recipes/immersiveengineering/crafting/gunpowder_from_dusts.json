@@ -1,0 +1,28 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "minecraft:gunpowder",
+    "count": 6
+  },
+  "ingredients": [
+    {
+      "tag": "c:dusts/saltpeter"
+    },
+    {
+      "tag": "c:dusts/saltpeter"
+    },
+    {
+      "tag": "c:dusts/saltpeter"
+    },
+    {
+      "tag": "c:dusts/saltpeter"
+    },
+    {
+      "tag": "c:dusts/sulfur"
+    },
+    {
+      "item": "minecraft:charcoal"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,28 @@
+{
+  "result": {
+    "id": "immersiveengineering:potion",
+    "amount": 1000,
+    "components": {
+      "minecraft:potion_contents": {
+        "potion": "minecraft:weakness"
+      },
+      "immersiveengineering:potion_bottle_type": "REGULAR"
+    }
+  },
+  "fluid": {
+    "tag": "minecraft:water",
+    "amount": 1000
+  },
+  "inputs": [
+    {
+      "item": "minecraft:fermented_spider_eye"
+    }
+  ],
+  "energy": 6400,
+  "type": "immersiveengineering:mixer",
+  "flexwiki_runtime": {
+    "kind": "ie_generated_child",
+    "parent_recipe": "immersiveengineering:mixer_potion_list",
+    "native_recipe_id": "immersiveengineering:mixer_potion_list010"
+  }
+}

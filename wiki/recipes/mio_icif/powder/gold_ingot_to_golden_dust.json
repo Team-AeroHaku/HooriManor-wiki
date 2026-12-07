@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "tag": "c:ingots/gold"
+  },
+  "result": {
+    "id": "mio_icif:resource/item_golden_dust",
+    "count": 1
+  },
+  "type": "mio_icif:powder"
+}

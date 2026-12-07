@@ -1,0 +1,13 @@
+{
+  "result": {
+    "basePredicate": {
+      "tag": "c:dusts/aluminum"
+    },
+    "count": 2
+  },
+  "input": {
+    "tag": "c:ores/aluminum"
+  },
+  "energy": 6000,
+  "type": "immersiveengineering:crusher"
+}

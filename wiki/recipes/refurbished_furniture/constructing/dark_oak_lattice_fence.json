@@ -1,0 +1,21 @@
+{
+  "materials": [
+    {
+      "ingredient": {
+        "item": "minecraft:dark_oak_planks"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:stick"
+      },
+      "count": 4
+    }
+  ],
+  "result": {
+    "id": "refurbished_furniture:dark_oak_lattice_fence",
+    "count": 1
+  },
+  "type": "refurbished_furniture:workbench_constructing"
+}

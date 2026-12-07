@@ -1,0 +1,11 @@
+{
+  "result": {
+    "id": "minecraft:clay_ball",
+    "count": 4
+  },
+  "input": {
+    "tag": "c:storage_blocks/clay"
+  },
+  "energy": 1600,
+  "type": "immersiveengineering:crusher"
+}

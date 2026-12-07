@@ -1,0 +1,14 @@
+{
+  "ingredients": [
+    {
+      "item": "create:crushed_raw_nickel"
+    }
+  ],
+  "results": [
+    {
+      "id": "immersiveengineering:nugget_nickel",
+      "count": 9
+    }
+  ],
+  "type": "create:splashing"
+}

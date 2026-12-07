@@ -1,0 +1,21 @@
+{
+  "key": {
+    "G": {
+      "tag": "c:storage_blocks/gold"
+    },
+    "S": {
+      "item": "sophisticatedbackpacks:stack_upgrade_tier_1"
+    }
+  },
+  "pattern": [
+    "GGG",
+    "GSG",
+    "GGG"
+  ],
+  "result": {
+    "id": "sophisticatedbackpacks:stack_upgrade_tier_2",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,17 @@
+{
+  "key": {
+    "s": {
+      "item": "immersiveengineering:hempcrete"
+    }
+  },
+  "pattern": [
+    "sss",
+    "sss"
+  ],
+  "result": {
+    "id": "immersiveengineering:wall_hempcrete",
+    "count": 6
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

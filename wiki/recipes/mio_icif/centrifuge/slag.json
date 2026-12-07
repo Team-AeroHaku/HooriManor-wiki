@@ -1,0 +1,16 @@
+{
+  "minheat": 1500,
+  "secondaryCount": 5,
+  "primaryResult": {
+    "id": "mio_icif:resource/item_golden_dust_small",
+    "count": 1
+  },
+  "secondaryResult": {
+    "id": "mio_icif:resource/item_coal_dust",
+    "count": 1
+  },
+  "ingredient": {
+    "item": "mio_icif:normal/item_slag"
+  },
+  "type": "mio_icif:centrifuge"
+}

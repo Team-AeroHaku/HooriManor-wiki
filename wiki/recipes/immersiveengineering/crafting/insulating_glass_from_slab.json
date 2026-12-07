@@ -1,0 +1,17 @@
+{
+  "key": {
+    "s": {
+      "item": "immersiveengineering:slab_insulating_glass"
+    }
+  },
+  "pattern": [
+    "s",
+    "s"
+  ],
+  "result": {
+    "id": "immersiveengineering:insulating_glass",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

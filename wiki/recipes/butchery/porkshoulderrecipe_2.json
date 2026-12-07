@@ -1,0 +1,14 @@
+{
+  "result": {
+    "id": "butchery:cooked_pork_shoulder",
+    "count": 1
+  },
+  "experience": 0.5,
+  "cookingtime": 100,
+  "group": "pork",
+  "category": "misc",
+  "ingredient": {
+    "item": "butchery:raw_pork_shoulder"
+  },
+  "type": "minecraft:smoking"
+}

@@ -1,0 +1,20 @@
+{
+  "key": {
+    "i": {
+      "tag": "c:rods/iron"
+    },
+    "s": {
+      "tag": "c:rods/wooden"
+    }
+  },
+  "pattern": [
+    " i",
+    "s "
+  ],
+  "result": {
+    "id": "immersiveengineering:screwdriver",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

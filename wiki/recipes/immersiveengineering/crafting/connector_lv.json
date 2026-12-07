@@ -1,0 +1,21 @@
+{
+  "key": {
+    "c": {
+      "tag": "immersiveengineering:connector_insulator"
+    },
+    "i": {
+      "tag": "c:ingots/copper"
+    }
+  },
+  "pattern": [
+    " i ",
+    "cic",
+    "cic"
+  ],
+  "result": {
+    "id": "immersiveengineering:connector_lv",
+    "count": 4
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

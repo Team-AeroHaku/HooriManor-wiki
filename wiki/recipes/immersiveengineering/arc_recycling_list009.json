@@ -1,0 +1,33 @@
+{
+  "results": [
+    {
+      "id": "immersiveengineering:ingot_steel",
+      "count": 3
+    }
+  ],
+  "time": 100,
+  "energy": 51200,
+  "input": {
+    "item": "immersiveengineering:axe_steel"
+  },
+  "additives": [],
+  "specialRecipeType": "recycling",
+  "type": "immersiveengineering:arc_furnace",
+  "flexwiki_runtime": {
+    "kind": "ie_arc_recycling",
+    "parent_recipe": "immersiveengineering:arc_recycling_list",
+    "native_recipe_id": "immersiveengineering:arc_recycling_list009",
+    "output_basis": "undamaged_input",
+    "damage_scaled": true,
+    "fractional_outputs": [
+      {
+        "item": {
+          "id": "immersiveengineering:ingot_steel",
+          "count": 1
+        },
+        "amount": 3.0
+      }
+    ],
+    "fractional_total": 1
+  }
+}

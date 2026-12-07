@@ -1,0 +1,24 @@
+{
+  "key": {
+    "c": {
+      "tag": "c:dusts/coal"
+    },
+    "C": {
+      "tag": "c:plates/copper"
+    },
+    "T": {
+      "tag": "c:dusts/tin"
+    }
+  },
+  "pattern": [
+    "TcT",
+    "cCc",
+    "TcT"
+  ],
+  "result": {
+    "id": "mio_icif:reactor/item_reactor_reflector",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

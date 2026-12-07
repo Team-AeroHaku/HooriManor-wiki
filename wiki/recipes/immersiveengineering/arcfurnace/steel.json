@@ -1,0 +1,21 @@
+{
+  "results": [
+    {
+      "tag": "c:ingots/steel"
+    }
+  ],
+  "slag": {
+    "tag": "c:slag"
+  },
+  "time": 400,
+  "energy": 204800,
+  "input": {
+    "tag": "c:ingots/iron"
+  },
+  "additives": [
+    {
+      "tag": "c:dusts/coal_coke"
+    }
+  ],
+  "type": "immersiveengineering:arc_furnace"
+}

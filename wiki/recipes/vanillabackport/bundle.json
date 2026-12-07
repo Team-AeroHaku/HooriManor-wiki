@@ -1,0 +1,20 @@
+{
+  "key": {
+    "-": {
+      "item": "minecraft:string"
+    },
+    "#": {
+      "item": "minecraft:leather"
+    }
+  },
+  "pattern": [
+    "-",
+    "#"
+  ],
+  "result": {
+    "id": "minecraft:bundle",
+    "count": 1
+  },
+  "category": "equipment",
+  "type": "minecraft:crafting_shaped"
+}

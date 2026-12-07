@@ -1,0 +1,21 @@
+{
+  "key": {
+    "r": {
+      "tag": "c:rods/treated_wood"
+    },
+    "s": {
+      "tag": "immersiveengineering:treated_wood_slab"
+    }
+  },
+  "pattern": [
+    "rrr",
+    "r r",
+    "sss"
+  ],
+  "result": {
+    "id": "immersiveengineering:treated_catwalk",
+    "count": 6
+  },
+  "category": "misc",
+  "type": "immersiveengineering:shaped_fluid"
+}

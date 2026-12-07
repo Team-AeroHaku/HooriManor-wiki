@@ -1,0 +1,29 @@
+{
+  "key": {
+    "B": {
+      "items": [
+        "slashblade:slashblade"
+      ],
+      "request": {
+        "name": "slashblade:orotiagito_rust",
+        "kill": 100
+      },
+      "type": "slashblade:blade"
+    },
+    "S": {
+      "item": "slashblade:proudsoul"
+    }
+  },
+  "pattern": [
+    " S ",
+    "SBS",
+    " S "
+  ],
+  "result": {
+    "id": "slashblade:slashblade",
+    "count": 1
+  },
+  "blade": "slashblade:orotiagito_sealed",
+  "category": "equipment",
+  "type": "slashblade:shaped_blade"
+}

@@ -1,0 +1,22 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "mio_icif:resource/item_bronze_dust",
+    "count": 4
+  },
+  "ingredients": [
+    {
+      "tag": "c:dusts/tin"
+    },
+    {
+      "tag": "c:dusts/copper"
+    },
+    {
+      "tag": "c:dusts/copper"
+    },
+    {
+      "tag": "c:dusts/copper"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

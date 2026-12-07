@@ -1,0 +1,22 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:enchilada",
+    "count": 2
+  },
+  "ingredients": [
+    {
+      "tag": "croptopia:meat_replacements"
+    },
+    {
+      "tag": "c:tomatoes"
+    },
+    {
+      "tag": "c:cheeses"
+    },
+    {
+      "tag": "c:tortillas"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

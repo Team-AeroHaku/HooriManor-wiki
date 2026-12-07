@@ -1,0 +1,17 @@
+{
+  "key": {
+    "s": {
+      "item": "immersiveengineering:slab_concrete_leaded"
+    }
+  },
+  "pattern": [
+    "s",
+    "s"
+  ],
+  "result": {
+    "id": "immersiveengineering:concrete_leaded",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

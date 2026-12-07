@@ -1,0 +1,11 @@
+{
+  "result": {
+    "tag": "c:plates/zinc"
+  },
+  "input": {
+    "tag": "c:ingots/zinc"
+  },
+  "mold": "immersiveengineering:mold_plate",
+  "energy": 2400,
+  "type": "immersiveengineering:metal_press"
+}

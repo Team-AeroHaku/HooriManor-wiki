@@ -1,0 +1,19 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:chocolate",
+    "count": 4
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:cocoa_beans"
+    },
+    {
+      "tag": "c:butters"
+    },
+    {
+      "item": "croptopia:cooking_pot"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

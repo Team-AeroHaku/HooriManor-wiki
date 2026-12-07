@@ -1,0 +1,20 @@
+{
+  "key": {
+    "D": {
+      "item": "minecraft:black_dye"
+    },
+    "K": {
+      "tag": "refurbished_furniture:coloured_kitchen_cabinetry"
+    }
+  },
+  "pattern": [
+    "D",
+    "K"
+  ],
+  "result": {
+    "id": "refurbished_furniture:black_kitchen_cabinetry",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,21 @@
+{
+  "key": {
+    "#": {
+      "item": "farmersdelight:canvas"
+    },
+    "b": {
+      "item": "minecraft:bamboo"
+    }
+  },
+  "pattern": [
+    "b#b",
+    "b b",
+    "b b"
+  ],
+  "result": {
+    "id": "minecraft:scaffolding",
+    "count": 6
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

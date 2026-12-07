@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "refurbished_furniture:purple_toilet",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "refurbished_furniture:wooden_toilets"
+    },
+    {
+      "item": "minecraft:purple_dye"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,25 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "hoori_cuisine:nether_skewer_platter",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "hoori_cuisine:nether_skewer"
+    },
+    {
+      "item": "hoori_cuisine:nether_skewer"
+    },
+    {
+      "item": "hoori_cuisine:nether_skewer"
+    },
+    {
+      "item": "hoori_cuisine:nether_skewer"
+    },
+    {
+      "item": "hoori_cuisine:wooden_plate"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

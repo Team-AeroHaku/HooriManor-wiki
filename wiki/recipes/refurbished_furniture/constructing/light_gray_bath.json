@@ -1,0 +1,21 @@
+{
+  "materials": [
+    {
+      "ingredient": {
+        "tag": "refurbished_furniture:wooden_baths"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:light_gray_dye"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "id": "refurbished_furniture:light_gray_bath",
+    "count": 1
+  },
+  "type": "refurbished_furniture:workbench_constructing"
+}

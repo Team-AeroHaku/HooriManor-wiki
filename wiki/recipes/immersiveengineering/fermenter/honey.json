@@ -1,0 +1,14 @@
+{
+  "fluid": {
+    "id": "immersiveengineering:ethanol",
+    "amount": 250
+  },
+  "result": {
+    "id": "minecraft:glass_bottle"
+  },
+  "input": {
+    "item": "minecraft:honey_bottle"
+  },
+  "energy": 6400,
+  "type": "immersiveengineering:fermenter"
+}

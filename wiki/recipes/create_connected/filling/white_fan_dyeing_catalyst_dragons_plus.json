@@ -1,0 +1,22 @@
+{
+  "ingredients": [
+    {
+      "item": "create_connected:empty_fan_catalyst"
+    },
+    {
+      "type": "neoforge:compound",
+      "children": [
+        {
+          "fluid": "create_dragons_plus:white_dye"
+        }
+      ],
+      "amount": 1000
+    }
+  ],
+  "results": [
+    {
+      "id": "create_connected:white_fan_dyeing_catalyst"
+    }
+  ],
+  "type": "create:filling"
+}

@@ -1,0 +1,24 @@
+{
+  "result": {
+    "id": "hoori_cuisine:farmhouse_stir_fry",
+    "count": 1
+  },
+  "experience": 0.35,
+  "cookingtime": 150,
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    {
+      "item": "butchery:raw_pork_loin"
+    },
+    {
+      "item": "farmersdelight:onion"
+    },
+    {
+      "item": "butchery:animal_fat"
+    },
+    {
+      "item": "butchery:salt"
+    }
+  ],
+  "type": "farmersdelight:cooking"
+}

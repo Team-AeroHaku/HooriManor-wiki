@@ -1,0 +1,23 @@
+{
+  "key": {
+    "i": {
+      "tag": "c:ingots/iron"
+    },
+    "l": {
+      "tag": "c:leathers"
+    },
+    "r": {
+      "tag": "c:dusts/redstone"
+    }
+  },
+  "pattern": [
+    "lll",
+    "iri"
+  ],
+  "result": {
+    "id": "immersiveengineering:conveyor_basic",
+    "count": 8
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

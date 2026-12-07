@@ -1,0 +1,21 @@
+{
+  "key": {
+    "i": {
+      "tag": "c:plates/steel"
+    },
+    "s": {
+      "tag": "c:rods/steel"
+    }
+  },
+  "pattern": [
+    " i ",
+    "isi",
+    " i "
+  ],
+  "result": {
+    "id": "immersiveengineering:gunpart_drum",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

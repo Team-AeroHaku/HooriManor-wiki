@@ -1,0 +1,21 @@
+{
+  "key": {
+    "a": {
+      "item": "minecraft:stick"
+    },
+    "b": {
+      "item": "minecraft:bone"
+    }
+  },
+  "pattern": [
+    "aaa",
+    "abb"
+  ],
+  "result": {
+    "id": "butchery:bone_hacksaw",
+    "count": 1
+  },
+  "group": "hacksaw",
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

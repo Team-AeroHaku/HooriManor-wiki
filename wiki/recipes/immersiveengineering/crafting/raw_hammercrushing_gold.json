@@ -1,0 +1,9 @@
+{
+  "result": {
+    "tag": "c:dusts/gold"
+  },
+  "input": {
+    "tag": "c:raw_materials/gold"
+  },
+  "type": "immersiveengineering:hammer_crushing"
+}

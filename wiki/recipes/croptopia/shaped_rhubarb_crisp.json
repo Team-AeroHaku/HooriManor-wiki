@@ -1,0 +1,36 @@
+{
+  "key": {
+    "1": {
+      "tag": "c:rhubarb"
+    },
+    "2": {
+      "item": "minecraft:sugar"
+    },
+    "3": {
+      "tag": "c:cinnamon"
+    },
+    "4": {
+      "tag": "c:oats"
+    },
+    "5": {
+      "tag": "c:flour"
+    },
+    "6": {
+      "tag": "c:butters"
+    },
+    "7": {
+      "tag": "c:salts"
+    }
+  },
+  "pattern": [
+    "456",
+    "123",
+    "7  "
+  ],
+  "result": {
+    "id": "croptopia:rhubarb_crisp",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

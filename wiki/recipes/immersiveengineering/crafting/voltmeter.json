@@ -1,0 +1,23 @@
+{
+  "key": {
+    "c": {
+      "tag": "c:ingots/copper"
+    },
+    "p": {
+      "item": "minecraft:compass"
+    },
+    "s": {
+      "tag": "c:rods/wooden"
+    }
+  },
+  "pattern": [
+    " p ",
+    "scs"
+  ],
+  "result": {
+    "id": "immersiveengineering:voltmeter",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

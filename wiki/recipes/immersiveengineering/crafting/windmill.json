@@ -1,0 +1,21 @@
+{
+  "key": {
+    "i": {
+      "tag": "c:ingots/iron"
+    },
+    "p": {
+      "item": "immersiveengineering:windmill_blade"
+    }
+  },
+  "pattern": [
+    "ppp",
+    "pip",
+    "ppp"
+  ],
+  "result": {
+    "id": "immersiveengineering:windmill",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,31 @@
+{
+  "power": 0.35,
+  "result": {
+    "id": "touhou_little_maid_spell:spring_bloom_return",
+    "count": 1
+  },
+  "entity": "minecraft:item",
+  "group": "altar_recipe",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:pink_petals"
+    },
+    {
+      "tag": "c:ingots/gold"
+    },
+    {
+      "item": "minecraft:ghast_tear"
+    },
+    {
+      "tag": "c:ingots/gold"
+    },
+    {
+      "item": "minecraft:echo_shard"
+    },
+    {
+      "item": "minecraft:pink_petals"
+    }
+  ],
+  "type": "touhou_little_maid:altar_recipe_serializers"
+}

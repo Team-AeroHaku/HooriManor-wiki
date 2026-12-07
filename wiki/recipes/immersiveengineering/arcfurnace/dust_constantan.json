@@ -1,0 +1,14 @@
+{
+  "results": [
+    {
+      "tag": "c:ingots/constantan"
+    }
+  ],
+  "time": 100,
+  "energy": 51200,
+  "input": {
+    "tag": "c:dusts/constantan"
+  },
+  "additives": [],
+  "type": "immersiveengineering:arc_furnace"
+}

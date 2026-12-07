@@ -1,0 +1,21 @@
+{
+  "key": {
+    "R": {
+      "tag": "c:rubber"
+    },
+    "C": {
+      "tag": "c:plates/copper"
+    }
+  },
+  "pattern": [
+    "RCR",
+    "RCR",
+    "RCR"
+  ],
+  "result": {
+    "id": "mio_icif:resource/item_heatconductor",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,25 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:fried_chicken",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:flour"
+    },
+    {
+      "tag": "c:chile_peppers"
+    },
+    {
+      "tag": "c:olive_oils"
+    },
+    {
+      "tag": "croptopia:chicken_replacements"
+    },
+    {
+      "item": "croptopia:frying_pan"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

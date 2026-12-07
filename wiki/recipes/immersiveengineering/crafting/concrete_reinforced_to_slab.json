@@ -1,0 +1,16 @@
+{
+  "key": {
+    "s": {
+      "item": "immersiveengineering:concrete_reinforced"
+    }
+  },
+  "pattern": [
+    "sss"
+  ],
+  "result": {
+    "id": "immersiveengineering:slab_concrete_reinforced",
+    "count": 6
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

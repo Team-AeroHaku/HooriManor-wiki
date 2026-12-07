@@ -1,0 +1,36 @@
+{
+  "result": {
+    "id": "farmersdelight:dumplings",
+    "count": 2
+  },
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "tag": "c:foods/dough"
+    },
+    {
+      "tag": "c:crops/cabbage"
+    },
+    {
+      "tag": "c:crops/onion"
+    },
+    {
+      "children": [
+        {
+          "tag": "c:foods/raw_chicken"
+        },
+        {
+          "tag": "c:foods/raw_pork"
+        },
+        {
+          "tag": "c:foods/raw_beef"
+        },
+        {
+          "item": "minecraft:brown_mushroom"
+        }
+      ],
+      "type": "neoforge:compound"
+    }
+  ],
+  "type": "farmersdelight:cooking"
+}

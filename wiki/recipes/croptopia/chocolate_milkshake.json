@@ -1,0 +1,22 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:chocolate_milkshake",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:glass_bottle"
+    },
+    {
+      "tag": "c:chocolates"
+    },
+    {
+      "tag": "c:milks"
+    },
+    {
+      "item": "croptopia:vanilla_ice_cream"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

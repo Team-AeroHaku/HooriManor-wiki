@@ -1,0 +1,13 @@
+{
+  "ingredients": [
+    {
+      "item": "minecraft:sulfur"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:polished_sulfur"
+    }
+  ],
+  "type": "create:sandpaper_polishing"
+}

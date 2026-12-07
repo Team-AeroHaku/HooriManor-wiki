@@ -1,0 +1,24 @@
+{
+  "key": {
+    "C": {
+      "item": "mio_icif:reactor/item_reactor_collant_triple"
+    },
+    "T": {
+      "tag": "c:plates/tin"
+    },
+    "c": {
+      "tag": "c:plates/iron"
+    }
+  },
+  "pattern": [
+    "TCT",
+    "TcT",
+    "TCT"
+  ],
+  "result": {
+    "id": "mio_icif:reactor/item_reactor_coolant_six",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

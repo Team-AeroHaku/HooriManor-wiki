@@ -1,0 +1,24 @@
+{
+  "result": {
+    "id": "hoori_cuisine:stir_fried_kidney",
+    "count": 1
+  },
+  "experience": 0.35,
+  "cookingtime": 150,
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    {
+      "item": "butchery:kidney"
+    },
+    {
+      "item": "farmersdelight:onion"
+    },
+    {
+      "item": "butchery:animal_fat"
+    },
+    {
+      "item": "butchery:salt"
+    }
+  ],
+  "type": "farmersdelight:cooking"
+}

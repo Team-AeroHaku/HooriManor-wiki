@@ -1,0 +1,25 @@
+{
+  "key": {
+    "a": {
+      "item": "minecraft:stripped_warped_hyphae"
+    },
+    "b": {
+      "item": "minecraft:warped_planks"
+    },
+    "c": {
+      "item": "minecraft:warped_slab"
+    }
+  },
+  "pattern": [
+    "aaa",
+    "bcb",
+    "b b"
+  ],
+  "result": {
+    "id": "butchery:warped_butchers_table",
+    "count": 1
+  },
+  "group": "butchers_table",
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

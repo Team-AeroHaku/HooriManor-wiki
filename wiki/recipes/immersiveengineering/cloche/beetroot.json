@@ -1,0 +1,26 @@
+{
+  "results": [
+    {
+      "id": "minecraft:beetroot",
+      "count": 2
+    },
+    {
+      "output": {
+        "id": "minecraft:beetroot_seeds"
+      },
+      "chance": 0.25
+    }
+  ],
+  "input": {
+    "item": "minecraft:beetroot_seeds"
+  },
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 800,
+  "render": {
+    "block": "minecraft:beetroots",
+    "type": "immersiveengineering:crop"
+  },
+  "type": "immersiveengineering:cloche"
+}

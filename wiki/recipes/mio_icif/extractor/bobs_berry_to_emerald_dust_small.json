@@ -1,0 +1,12 @@
+{
+  "result": {
+    "id": "mio_icif:resource/item_emerald_dust_small",
+    "count": 1
+  },
+  "processingtime": 150,
+  "energypertick": 12,
+  "ingredient": {
+    "item": "mio_icif:resource/item_bobs_yer_uncle_ranks_berry"
+  },
+  "type": "mio_icif:extractor"
+}

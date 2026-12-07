@@ -1,0 +1,25 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "hoori_cuisine:couple_lung_slices",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "butchery:cooked_liver"
+    },
+    {
+      "item": "butchery:cooked_kidney"
+    },
+    {
+      "item": "butchery:cooked_heart"
+    },
+    {
+      "item": "butchery:animal_fat"
+    },
+    {
+      "item": "farmersdelight:onion"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

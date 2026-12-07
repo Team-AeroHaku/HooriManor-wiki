@@ -1,0 +1,32 @@
+{
+  "power": 0.1,
+  "result": {
+    "id": "touhou_little_maid:gomoku",
+    "count": 1
+  },
+  "entity": "minecraft:item",
+  "lang": "jei.touhou_little_maid.altar_craft.item_craft.result",
+  "group": "altar_recipe",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "minecraft:planks"
+    },
+    {
+      "tag": "minecraft:planks"
+    },
+    {
+      "tag": "minecraft:planks"
+    },
+    {
+      "tag": "c:dyes/black"
+    },
+    {
+      "tag": "c:dyes/white"
+    },
+    {
+      "tag": "c:gems/diamond"
+    }
+  ],
+  "type": "touhou_little_maid:altar_recipe_serializers"
+}

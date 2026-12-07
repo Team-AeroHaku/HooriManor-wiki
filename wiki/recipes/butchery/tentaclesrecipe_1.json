@@ -1,0 +1,14 @@
+{
+  "result": {
+    "id": "butchery:calamari",
+    "count": 1
+  },
+  "experience": 1.0,
+  "cookingtime": 200,
+  "group": "squid",
+  "category": "misc",
+  "ingredient": {
+    "item": "butchery:tentacles"
+  },
+  "type": "minecraft:smelting"
+}

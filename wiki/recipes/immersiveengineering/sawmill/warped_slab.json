@@ -1,0 +1,17 @@
+{
+  "result": {
+    "id": "minecraft:warped_slab",
+    "count": 2
+  },
+  "input": {
+    "item": "minecraft:warped_planks"
+  },
+  "energy": 800,
+  "strippingSecondaries": [
+    {
+      "tag": "c:dusts/wood"
+    }
+  ],
+  "secondaryOutputs": [],
+  "type": "immersiveengineering:sawmill"
+}

@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "item": "minecraft:sunflower"
+  },
+  "result": {
+    "id": "minecraft:yellow_dye",
+    "count": 3
+  },
+  "type": "refurbished_furniture:cutting_board_slicing"
+}

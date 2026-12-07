@@ -1,0 +1,21 @@
+{
+  "key": {
+    "f": {
+      "item": "immersiveengineering:hemp_fabric"
+    },
+    "s": {
+      "tag": "c:rods/all_metal"
+    }
+  },
+  "pattern": [
+    "sss",
+    "fff",
+    "fff"
+  ],
+  "result": {
+    "id": "immersiveengineering:strip_curtain",
+    "count": 3
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

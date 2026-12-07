@@ -1,0 +1,19 @@
+{
+  "template": {
+    "item": "minecraft:netherite_upgrade_smithing_template"
+  },
+  "base": {
+    "items": [
+      "slashblade:slashblade"
+    ],
+    "request": {
+      "name": "slashblade:rodai_diamond"
+    },
+    "type": "slashblade:blade"
+  },
+  "addition": {
+    "tag": "c:ingots/netherite"
+  },
+  "blade": "slashblade:rodai_netherite",
+  "type": "slashblade:slashblade_smithing"
+}

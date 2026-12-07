@@ -1,0 +1,22 @@
+{
+  "results": [
+    {
+      "id": "croptopia:strawberry"
+    },
+    {
+      "id": "croptopia:strawberry_seed"
+    }
+  ],
+  "input": {
+    "item": "croptopia:strawberry_seed"
+  },
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 640,
+  "render": {
+    "block": "croptopia:strawberry_crop",
+    "type": "immersiveengineering:crop"
+  },
+  "type": "immersiveengineering:cloche"
+}

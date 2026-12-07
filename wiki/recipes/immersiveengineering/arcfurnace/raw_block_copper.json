@@ -1,0 +1,25 @@
+{
+  "results": [
+    {
+      "basePredicate": {
+        "tag": "c:ingots/copper"
+      },
+      "count": 13
+    }
+  ],
+  "secondaries": [
+    {
+      "output": {
+        "tag": "c:ingots/copper"
+      },
+      "chance": 0.5
+    }
+  ],
+  "time": 900,
+  "energy": 230400,
+  "input": {
+    "tag": "c:storage_blocks/raw_copper"
+  },
+  "additives": [],
+  "type": "immersiveengineering:arc_furnace"
+}

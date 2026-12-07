@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "hoori_cuisine:espresso",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "mio_icif:normal/item_coffee_1"
+    },
+    {
+      "item": "minecraft:glass_bottle"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

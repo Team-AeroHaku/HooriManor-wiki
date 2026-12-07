@@ -1,0 +1,31 @@
+{
+  "group": "suspicious_stew",
+  "category": "misc",
+  "result": {
+    "id": "minecraft:suspicious_stew",
+    "count": 1,
+    "components": {
+      "minecraft:suspicious_stew_effects": [
+        {
+          "id": "minecraft:blindness",
+          "duration": 220
+        }
+      ]
+    }
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:bowl"
+    },
+    {
+      "tag": "minecraft:mushrooms"
+    },
+    {
+      "tag": "minecraft:mushrooms"
+    },
+    {
+      "item": "minecraft:azure_bluet"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

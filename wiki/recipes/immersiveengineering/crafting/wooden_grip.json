@@ -1,0 +1,21 @@
+{
+  "key": {
+    "c": {
+      "tag": "c:nuggets/copper"
+    },
+    "s": {
+      "tag": "c:rods/treated_wood"
+    }
+  },
+  "pattern": [
+    "ss",
+    "cs",
+    "ss"
+  ],
+  "result": {
+    "id": "immersiveengineering:wooden_grip",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

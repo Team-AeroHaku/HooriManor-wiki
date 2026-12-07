@@ -1,0 +1,32 @@
+{
+  "power": 0.15,
+  "result": {
+    "id": "touhou_little_maid:sanae_gohei",
+    "count": 1
+  },
+  "entity": "minecraft:item",
+  "lang": "jei.touhou_little_maid.altar_craft.item_craft.result",
+  "group": "altar_recipe",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:rods/wooden"
+    },
+    {
+      "tag": "c:rods/wooden"
+    },
+    {
+      "tag": "c:rods/wooden"
+    },
+    {
+      "tag": "c:rods/wooden"
+    },
+    {
+      "item": "minecraft:paper"
+    },
+    {
+      "item": "minecraft:paper"
+    }
+  ],
+  "type": "touhou_little_maid:altar_recipe_serializers"
+}

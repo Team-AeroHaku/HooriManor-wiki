@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "immersiveengineering:nugget_electrum",
+    "count": 9
+  },
+  "ingredients": [
+    {
+      "item": "immersiveengineering:ingot_electrum"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

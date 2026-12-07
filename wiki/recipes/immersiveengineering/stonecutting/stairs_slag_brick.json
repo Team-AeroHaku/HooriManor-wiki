@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "item": "immersiveengineering:slag_brick"
+  },
+  "result": {
+    "id": "immersiveengineering:stairs_slag_brick",
+    "count": 1
+  },
+  "type": "minecraft:stonecutting"
+}

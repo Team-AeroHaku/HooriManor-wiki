@@ -1,0 +1,28 @@
+{
+  "results": [
+    {
+      "id": "mio_icif:resource/item_tin_dust_small",
+      "count": 4
+    }
+  ],
+  "input": {
+    "plant": "mio_icif:stagnium",
+    "min_gain": 16,
+    "max_gain": 23,
+    "type": "mio_icif:crop_seed"
+  },
+  "soil": [
+    {
+      "tag": "c:ores/tin"
+    },
+    {
+      "tag": "c:storage_blocks/tin"
+    }
+  ],
+  "time": 1440,
+  "render": {
+    "block": "minecraft:fern",
+    "type": "immersiveengineering:generic"
+  },
+  "type": "immersiveengineering:cloche"
+}

@@ -1,0 +1,27 @@
+{
+  "result": {
+    "id": "hoori_cuisine:oyakodon",
+    "count": 1
+  },
+  "container": {
+    "id": "minecraft:bowl",
+    "count": 1
+  },
+  "experience": 0.35,
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    {
+      "item": "farmersdelight:rice"
+    },
+    {
+      "item": "minecraft:chicken"
+    },
+    {
+      "item": "minecraft:egg"
+    },
+    {
+      "item": "farmersdelight:onion"
+    }
+  ],
+  "type": "farmersdelight:cooking"
+}

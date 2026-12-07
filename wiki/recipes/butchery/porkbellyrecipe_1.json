@@ -1,0 +1,14 @@
+{
+  "result": {
+    "id": "butchery:cooked_pork_belly",
+    "count": 1
+  },
+  "experience": 0.6,
+  "cookingtime": 210,
+  "group": "pork",
+  "category": "misc",
+  "ingredient": {
+    "item": "butchery:raw_pork_belly"
+  },
+  "type": "minecraft:smelting"
+}

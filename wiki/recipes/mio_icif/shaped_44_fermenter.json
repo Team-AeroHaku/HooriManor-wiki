@@ -1,0 +1,25 @@
+{
+  "key": {
+    "C": {
+      "fluid": "minecraft:empty",
+      "type": "mio_icif:fluid_cell"
+    },
+    "G": {
+      "item": "mio_icif:resource/item_heatconductor"
+    },
+    "I": {
+      "tag": "c:casings/iron"
+    }
+  },
+  "pattern": [
+    "III",
+    "CCC",
+    "IGI"
+  ],
+  "result": {
+    "id": "mio_icif:producer/block_fermenter_elc",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

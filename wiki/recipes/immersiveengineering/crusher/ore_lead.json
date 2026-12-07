@@ -1,0 +1,30 @@
+{
+  "result": {
+    "basePredicate": {
+      "tag": "c:dusts/lead"
+    },
+    "count": 2
+  },
+  "input": {
+    "tag": "c:ores/lead"
+  },
+  "energy": 6000,
+  "secondaries": [
+    {
+      "output": {
+        "tag": "c:dusts/silver"
+      },
+      "chance": 0.1,
+      "conditions": [
+        {
+          "value": {
+            "tag": "c:dusts/silver",
+            "type": "neoforge:tag_empty"
+          },
+          "type": "neoforge:not"
+        }
+      ]
+    }
+  ],
+  "type": "immersiveengineering:crusher"
+}

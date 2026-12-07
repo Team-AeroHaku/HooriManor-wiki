@@ -1,0 +1,10 @@
+{
+  "result": {
+    "id": "minecraft:dirt"
+  },
+  "input": {
+    "item": "minecraft:coarse_dirt"
+  },
+  "energy": 1600,
+  "type": "immersiveengineering:crusher"
+}

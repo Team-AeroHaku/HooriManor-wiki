@@ -1,0 +1,13 @@
+{
+  "result": {
+    "id": "hoori_cuisine:nether_skewer",
+    "count": 1
+  },
+  "experience": 0.35,
+  "cookingtime": 200,
+  "category": "food",
+  "ingredient": {
+    "item": "hoori_cuisine:seasoned_hoglin_meat"
+  },
+  "type": "minecraft:smoking"
+}

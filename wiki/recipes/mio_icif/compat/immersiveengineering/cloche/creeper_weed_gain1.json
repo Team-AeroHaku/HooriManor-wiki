@@ -1,0 +1,28 @@
+{
+  "results": [
+    {
+      "id": "minecraft:gunpowder"
+    },
+    {
+      "output": {
+        "id": "minecraft:gunpowder"
+      },
+      "chance": 0.5
+    }
+  ],
+  "input": {
+    "plant": "mio_icif:creeper_weed",
+    "min_gain": 8,
+    "max_gain": 15,
+    "type": "mio_icif:crop_seed"
+  },
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 1600,
+  "render": {
+    "block": "minecraft:fern",
+    "type": "immersiveengineering:generic"
+  },
+  "type": "immersiveengineering:cloche"
+}

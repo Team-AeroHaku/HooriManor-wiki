@@ -1,0 +1,13 @@
+{
+  "result": {
+    "basePredicate": {
+      "tag": "c:dusts/tin"
+    },
+    "count": 2
+  },
+  "input": {
+    "tag": "c:ores/tin"
+  },
+  "energy": 6000,
+  "type": "immersiveengineering:crusher"
+}

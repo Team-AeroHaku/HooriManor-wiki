@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "touhou_little_maid:entity_id_copy",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:leathers"
+    },
+    {
+      "item": "minecraft:paper"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

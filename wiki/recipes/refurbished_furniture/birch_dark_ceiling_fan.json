@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "refurbished_furniture:birch_dark_ceiling_fan",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "refurbished_furniture:birch_light_ceiling_fan"
+    },
+    {
+      "item": "minecraft:black_dye"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

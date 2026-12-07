@@ -1,0 +1,41 @@
+{
+  "key": {
+    "B": {
+      "items": [
+        "slashblade:slashblade_white"
+      ],
+      "request": {
+        "sword_type": [
+          "broken"
+        ]
+      },
+      "type": "slashblade:blade"
+    },
+    "D": {
+      "tag": "c:storage_blocks/coal"
+    },
+    "E": {
+      "tag": "c:rods/blaze"
+    },
+    "I": {
+      "tag": "c:ingots/gold"
+    },
+    "P": {
+      "tag": "c:dyes/blue"
+    },
+    "S": {
+      "tag": "c:strings"
+    }
+  },
+  "pattern": [
+    " EI",
+    "PBD",
+    "SI "
+  ],
+  "result": {
+    "id": "slashblade:slashblade",
+    "count": 1
+  },
+  "category": "equipment",
+  "type": "slashblade:shaped_blade"
+}

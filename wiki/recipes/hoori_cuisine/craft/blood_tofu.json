@@ -1,0 +1,19 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "hoori_cuisine:blood_tofu",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "butchery:bottle_of_blood"
+    },
+    {
+      "item": "butchery:salt"
+    },
+    {
+      "item": "minecraft:bowl"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

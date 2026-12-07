@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:paprika",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:chile_peppers"
+    },
+    {
+      "item": "croptopia:mortar_and_pestle"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

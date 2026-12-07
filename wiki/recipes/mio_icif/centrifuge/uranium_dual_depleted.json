@@ -1,0 +1,22 @@
+{
+  "minheat": 4000,
+  "secondaryCount": 8,
+  "tertiaryResult": {
+    "id": "mio_icif:resource/item_iron_dust",
+    "count": 1
+  },
+  "tertiaryCount": 3,
+  "primaryResult": {
+    "id": "mio_icif:resource/item_plutonium_small",
+    "count": 1
+  },
+  "primaryCount": 2,
+  "secondaryResult": {
+    "id": "mio_icif:resource/item_uran_238",
+    "count": 1
+  },
+  "ingredient": {
+    "item": "mio_icif:reactor/item_reactor_uranium_dual_depleted"
+  },
+  "type": "mio_icif:centrifuge"
+}

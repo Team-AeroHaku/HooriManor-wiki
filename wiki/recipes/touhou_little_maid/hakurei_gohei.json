@@ -1,0 +1,24 @@
+{
+  "key": {
+    "D": {
+      "tag": "c:gems/diamond"
+    },
+    "P": {
+      "item": "minecraft:paper"
+    },
+    "S": {
+      "tag": "c:rods/wooden"
+    }
+  },
+  "pattern": [
+    "  D",
+    " SP",
+    "S P"
+  ],
+  "result": {
+    "id": "touhou_little_maid:hakurei_gohei",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

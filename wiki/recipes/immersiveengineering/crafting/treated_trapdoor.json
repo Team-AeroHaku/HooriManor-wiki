@@ -1,0 +1,17 @@
+{
+  "key": {
+    "w": {
+      "tag": "immersiveengineering:treated_wood"
+    }
+  },
+  "pattern": [
+    "www",
+    "www"
+  ],
+  "result": {
+    "id": "immersiveengineering:treated_trapdoor",
+    "count": 3
+  },
+  "category": "misc",
+  "type": "immersiveengineering:shaped_fluid"
+}

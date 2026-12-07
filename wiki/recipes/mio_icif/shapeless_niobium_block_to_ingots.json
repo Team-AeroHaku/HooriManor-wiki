@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "mio_icif:resource/item_niobium_ingot",
+    "count": 9
+  },
+  "ingredients": [
+    {
+      "item": "mio_icif:block_niobium"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

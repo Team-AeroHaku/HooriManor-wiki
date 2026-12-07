@@ -1,0 +1,22 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "hoori_cuisine:lamb_skewers",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "butchery:cooked_lamb_shoulder"
+    },
+    {
+      "item": "farmersdelight:tomato"
+    },
+    {
+      "item": "farmersdelight:onion"
+    },
+    {
+      "item": "minecraft:stick"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

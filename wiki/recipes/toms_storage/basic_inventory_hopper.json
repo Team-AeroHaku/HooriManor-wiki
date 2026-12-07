@@ -1,0 +1,23 @@
+{
+  "key": {
+    "P": {
+      "tag": "minecraft:planks"
+    },
+    "c": {
+      "item": "toms_storage:inventory_cable"
+    },
+    "H": {
+      "item": "minecraft:hopper"
+    }
+  },
+  "pattern": [
+    "PcP",
+    " H "
+  ],
+  "result": {
+    "id": "toms_storage:basic_inventory_hopper",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

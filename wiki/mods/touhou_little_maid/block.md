@@ -1,0 +1,20 @@
+# Touhou Little Maid · 方块
+
+[模组主页](wiki:touhou_little_maid:index)
+
+- [祭坛](wiki:touhou_little_maid:block/altar)
+- [书架](wiki:touhou_little_maid:block/bookshelf)
+- [中国象棋](wiki:touhou_little_maid:block/cchess)
+- [电脑](wiki:touhou_little_maid:block/computer)
+- [手办](wiki:touhou_little_maid:block/garage_kit)
+- [五子棋](wiki:touhou_little_maid:block/gomoku)
+- [电子琴](wiki:touhou_little_maid:block/keyboard)
+- [神社庭灯](wiki:touhou_little_maid:block/maid_beacon)
+- [女仆床](wiki:touhou_little_maid:block/maid_bed)
+- [模型切换器](wiki:touhou_little_maid:block/model_switcher)
+- [野餐垫](wiki:touhou_little_maid:block/picnic_mat)
+- [麻石狐像](wiki:touhou_little_maid:block/scarecrow)
+- [神龛](wiki:touhou_little_maid:block/shrine)
+- [零食柜](wiki:touhou_little_maid:block/snack_cabinet)
+- [雕像](wiki:touhou_little_maid:block/statue)
+- [国际象棋](wiki:touhou_little_maid:block/wchess)

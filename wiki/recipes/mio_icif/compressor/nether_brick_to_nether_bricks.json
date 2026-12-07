@@ -1,0 +1,13 @@
+{
+  "processingtime": 100,
+  "energypertick": 5,
+  "count": 4,
+  "ingredient": {
+    "item": "minecraft:nether_brick"
+  },
+  "result": {
+    "id": "minecraft:nether_bricks",
+    "count": 1
+  },
+  "type": "mio_icif:compressor"
+}

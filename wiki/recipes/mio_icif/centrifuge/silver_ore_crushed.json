@@ -1,0 +1,16 @@
+{
+  "minheat": 2000,
+  "secondaryCount": 1,
+  "primaryResult": {
+    "id": "mio_icif:resource/item_silver_dust",
+    "count": 1
+  },
+  "secondaryResult": {
+    "id": "mio_icif:resource/item_stone_dust",
+    "count": 1
+  },
+  "ingredient": {
+    "tag": "c:crushed_ores/silver"
+  },
+  "type": "mio_icif:centrifuge"
+}

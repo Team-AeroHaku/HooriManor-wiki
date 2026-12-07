@@ -1,0 +1,19 @@
+{
+  "results": [
+    {
+      "id": "minecraft:cornflower"
+    }
+  ],
+  "input": {
+    "item": "minecraft:cornflower"
+  },
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 480,
+  "render": {
+    "block": "minecraft:cornflower",
+    "type": "immersiveengineering:generic"
+  },
+  "type": "immersiveengineering:cloche"
+}

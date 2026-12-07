@@ -1,0 +1,21 @@
+{
+  "key": {
+    "i": {
+      "item": "immersiveengineering:raw_aluminum"
+    },
+    "s": {
+      "tag": "c:raw_materials/aluminum"
+    }
+  },
+  "pattern": [
+    "sss",
+    "sis",
+    "sss"
+  ],
+  "result": {
+    "id": "immersiveengineering:raw_block_aluminum",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

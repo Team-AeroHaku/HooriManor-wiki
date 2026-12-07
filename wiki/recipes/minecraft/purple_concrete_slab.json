@@ -1,0 +1,16 @@
+{
+  "key": {
+    "#": {
+      "item": "minecraft:purple_concrete"
+    }
+  },
+  "pattern": [
+    "###"
+  ],
+  "result": {
+    "id": "minecraft:purple_concrete_slab",
+    "count": 6
+  },
+  "category": "building",
+  "type": "minecraft:crafting_shaped"
+}

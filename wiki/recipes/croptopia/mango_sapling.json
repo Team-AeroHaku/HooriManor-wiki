@@ -1,0 +1,19 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:mango_sapling",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:mangos"
+    },
+    {
+      "tag": "c:mangos"
+    },
+    {
+      "tag": "minecraft:saplings"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

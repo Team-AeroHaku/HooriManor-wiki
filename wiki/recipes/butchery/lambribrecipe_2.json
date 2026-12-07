@@ -1,0 +1,14 @@
+{
+  "result": {
+    "id": "butchery:cooked_lamb_rib",
+    "count": 1
+  },
+  "experience": 1.0,
+  "cookingtime": 100,
+  "group": "lamb",
+  "category": "misc",
+  "ingredient": {
+    "item": "butchery:raw_lamb_rib"
+  },
+  "type": "minecraft:smoking"
+}

@@ -1,0 +1,12 @@
+{
+  "result": {
+    "id": "minecraft:item_frame",
+    "count": 1
+  },
+  "processingtime": 100,
+  "energypertick": 10,
+  "ingredient": {
+    "item": "minecraft:glow_item_frame"
+  },
+  "type": "mio_icif:extractor"
+}

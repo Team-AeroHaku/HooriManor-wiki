@@ -1,0 +1,9 @@
+{
+  "result": {
+    "tag": "c:dusts/silver"
+  },
+  "input": {
+    "tag": "c:raw_materials/silver"
+  },
+  "type": "immersiveengineering:hammer_crushing"
+}

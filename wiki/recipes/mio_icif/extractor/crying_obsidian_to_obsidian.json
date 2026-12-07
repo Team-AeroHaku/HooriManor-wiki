@@ -1,0 +1,12 @@
+{
+  "result": {
+    "id": "minecraft:obsidian",
+    "count": 1
+  },
+  "processingtime": 100,
+  "energypertick": 10,
+  "ingredient": {
+    "item": "minecraft:crying_obsidian"
+  },
+  "type": "mio_icif:extractor"
+}

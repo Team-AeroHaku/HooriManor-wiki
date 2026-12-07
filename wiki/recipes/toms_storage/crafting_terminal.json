@@ -1,0 +1,24 @@
+{
+  "key": {
+    "d": {
+      "tag": "c:gems/diamond"
+    },
+    "c": {
+      "item": "minecraft:crafting_table"
+    },
+    "t": {
+      "item": "toms_storage:storage_terminal"
+    }
+  },
+  "pattern": [
+    "cdc",
+    "dtd",
+    "cdc"
+  ],
+  "result": {
+    "id": "toms_storage:crafting_terminal",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

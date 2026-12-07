@@ -1,0 +1,28 @@
+{
+  "key": {
+    "I": {
+      "tag": "c:plates/iridium"
+    },
+    "C": {
+      "tag": "c:circuits/elite"
+    },
+    "L": {
+      "item": "mio_icif:normal/item_lapotron_crystal_lev0",
+      "type": "mio_icif:electric"
+    },
+    "X": {
+      "item": "minecraft:shulker_shell"
+    }
+  },
+  "pattern": [
+    "ICI",
+    "LXL",
+    "ICI"
+  ],
+  "result": {
+    "id": "mio_icif:module/item_quantum_bay_expander",
+    "count": 1
+  },
+  "category": "equipment",
+  "type": "minecraft:crafting_shaped"
+}

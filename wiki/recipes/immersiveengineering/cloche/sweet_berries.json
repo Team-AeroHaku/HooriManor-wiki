@@ -1,0 +1,20 @@
+{
+  "results": [
+    {
+      "id": "minecraft:sweet_berries",
+      "count": 2
+    }
+  ],
+  "input": {
+    "item": "minecraft:sweet_berries"
+  },
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 560,
+  "render": {
+    "block": "minecraft:sweet_berry_bush",
+    "type": "immersiveengineering:crop"
+  },
+  "type": "immersiveengineering:cloche"
+}

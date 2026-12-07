@@ -1,0 +1,27 @@
+{
+  "key": {
+    "e": {
+      "item": "immersiveengineering:component_electronic_adv"
+    },
+    "i": {
+      "tag": "c:ingots/iron"
+    },
+    "r": {
+      "tag": "c:rods/steel"
+    },
+    "w": {
+      "item": "immersiveengineering:wirecoil_copper"
+    }
+  },
+  "pattern": [
+    "rer",
+    "wiw",
+    " w "
+  ],
+  "result": {
+    "id": "immersiveengineering:toolupgrade_powerpack_magnet",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

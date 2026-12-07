@@ -1,0 +1,10 @@
+{
+  "output_fluid": {
+    "id": "mio_icif:distilledwater",
+    "amount": 1
+  },
+  "processingtime": 10,
+  "energypertick": 8,
+  "input_fluid": "mio_icif:steam",
+  "type": "mio_icif:fluid_refining"
+}

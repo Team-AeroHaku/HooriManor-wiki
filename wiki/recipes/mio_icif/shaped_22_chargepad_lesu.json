@@ -1,0 +1,27 @@
+{
+  "key": {
+    "S": {
+      "tag": "c:rubber"
+    },
+    "P": {
+      "item": "minecraft:stone_pressure_plate"
+    },
+    "M": {
+      "item": "mio_icif:wiring/block_lesu",
+      "type": "mio_icif:electric"
+    },
+    "C": {
+      "tag": "c:circuits/basic"
+    }
+  },
+  "pattern": [
+    "CPC",
+    "SMS"
+  ],
+  "result": {
+    "id": "mio_icif:wiring/block_lesu_charger",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

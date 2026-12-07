@@ -1,0 +1,10 @@
+{
+  "result": {
+    "tag": "c:dusts/hop_graphite"
+  },
+  "input": {
+    "tag": "c:ingots/hop_graphite"
+  },
+  "energy": 2400,
+  "type": "immersiveengineering:crusher"
+}

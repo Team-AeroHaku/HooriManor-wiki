@@ -1,0 +1,27 @@
+{
+  "result": {
+    "id": "hoori_cuisine:budae_jjigae",
+    "count": 1
+  },
+  "experience": 0.35,
+  "cookingtime": 300,
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    {
+      "item": "butchery:cooked_sausage"
+    },
+    {
+      "item": "farmersdelight:smoked_ham"
+    },
+    {
+      "item": "farmersdelight:cooked_bacon"
+    },
+    {
+      "item": "farmersdelight:raw_pasta"
+    },
+    {
+      "item": "farmersdelight:cabbage"
+    }
+  ],
+  "type": "farmersdelight:cooking"
+}

@@ -1,0 +1,25 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "hoori_cuisine:full_breakfast",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "farmersdelight:cooked_bacon"
+    },
+    {
+      "item": "minecraft:egg"
+    },
+    {
+      "item": "farmersdelight:cooked_bacon"
+    },
+    {
+      "item": "butchery:cooked_sausage"
+    },
+    {
+      "item": "farmersdelight:tomato"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

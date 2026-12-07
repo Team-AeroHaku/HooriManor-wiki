@@ -1,0 +1,33 @@
+{
+  "materials": [
+    {
+      "ingredient": {
+        "tag": "minecraft:planks"
+      },
+      "count": 3
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:wheat"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:white_wool"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:green_dye"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "id": "refurbished_furniture:green_stool",
+    "count": 1
+  },
+  "type": "refurbished_furniture:workbench_constructing"
+}

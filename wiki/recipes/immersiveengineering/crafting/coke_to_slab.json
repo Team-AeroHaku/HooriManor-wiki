@@ -1,0 +1,16 @@
+{
+  "key": {
+    "s": {
+      "item": "immersiveengineering:coke"
+    }
+  },
+  "pattern": [
+    "sss"
+  ],
+  "result": {
+    "id": "immersiveengineering:slab_coke",
+    "count": 6
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

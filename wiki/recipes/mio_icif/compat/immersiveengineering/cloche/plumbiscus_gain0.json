@@ -1,0 +1,27 @@
+{
+  "results": [
+    {
+      "id": "mio_icif:resource/item_lead_dust_small",
+      "count": 2
+    }
+  ],
+  "input": {
+    "plant": "mio_icif:plumbiscus",
+    "max_gain": 7,
+    "type": "mio_icif:crop_seed"
+  },
+  "soil": [
+    {
+      "tag": "c:ores/lead"
+    },
+    {
+      "tag": "c:storage_blocks/lead"
+    }
+  ],
+  "time": 1440,
+  "render": {
+    "block": "minecraft:fern",
+    "type": "immersiveengineering:generic"
+  },
+  "type": "immersiveengineering:cloche"
+}

@@ -1,0 +1,17 @@
+{
+  "result": {
+    "id": "hoori_cuisine:bbq_ribs",
+    "count": 1
+  },
+  "experience": 0.35,
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    {
+      "item": "butchery:raw_lamb_rib"
+    },
+    {
+      "item": "minecraft:honey_bottle"
+    }
+  ],
+  "type": "farmersdelight:cooking"
+}

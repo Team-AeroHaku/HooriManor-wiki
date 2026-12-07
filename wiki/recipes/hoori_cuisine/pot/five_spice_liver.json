@@ -1,0 +1,27 @@
+{
+  "result": {
+    "id": "hoori_cuisine:five_spice_liver",
+    "count": 1
+  },
+  "experience": 0.35,
+  "cookingtime": 150,
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    {
+      "item": "butchery:liver"
+    },
+    {
+      "item": "farmersdelight:onion"
+    },
+    {
+      "item": "butchery:animal_fat"
+    },
+    {
+      "item": "farmersdelight:wheat_dough"
+    },
+    {
+      "item": "butchery:salt"
+    }
+  ],
+  "type": "farmersdelight:cooking"
+}

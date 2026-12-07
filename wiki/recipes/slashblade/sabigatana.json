@@ -1,0 +1,32 @@
+{
+  "key": {
+    "B": {
+      "items": [
+        "slashblade:slashblade"
+      ],
+      "request": {
+        "sword_type": [
+          "broken",
+          "sealed"
+        ],
+        "name": "slashblade:sabigatana"
+      },
+      "type": "slashblade:blade"
+    },
+    "P": {
+      "item": "slashblade:proudsoul_ingot"
+    }
+  },
+  "pattern": [
+    "  P",
+    " P ",
+    "B  "
+  ],
+  "result": {
+    "id": "slashblade:slashblade",
+    "count": 1
+  },
+  "blade": "slashblade:sabigatana",
+  "category": "equipment",
+  "type": "slashblade:shaped_blade"
+}

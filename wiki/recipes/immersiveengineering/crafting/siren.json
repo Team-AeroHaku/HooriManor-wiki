@@ -1,0 +1,24 @@
+{
+  "key": {
+    "c": {
+      "item": "immersiveengineering:connector_redstone"
+    },
+    "m": {
+      "item": "immersiveengineering:component_iron"
+    },
+    "p": {
+      "tag": "c:plates/iron"
+    }
+  },
+  "pattern": [
+    " c ",
+    "pmp",
+    " p "
+  ],
+  "result": {
+    "id": "immersiveengineering:siren",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

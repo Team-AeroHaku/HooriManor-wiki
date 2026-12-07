@@ -1,0 +1,14 @@
+{
+  "result": {
+    "id": "butchery:cooked_villager_steak",
+    "count": 1
+  },
+  "experience": 1.0,
+  "cookingtime": 100,
+  "group": "villager",
+  "category": "misc",
+  "ingredient": {
+    "item": "butchery:raw_villager_steak"
+  },
+  "type": "minecraft:smoking"
+}

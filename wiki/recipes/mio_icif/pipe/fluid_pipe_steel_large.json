@@ -1,0 +1,18 @@
+{
+  "key": {
+    "C": {
+      "tag": "c:plates/steel"
+    }
+  },
+  "pattern": [
+    "C C",
+    "C C",
+    "C C"
+  ],
+  "result": {
+    "id": "mio_icif:pipe/fluid_pipe_steel_large",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,21 @@
+{
+  "materials": [
+    {
+      "ingredient": {
+        "tag": "refurbished_furniture:wooden_toilets"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:cyan_dye"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "id": "refurbished_furniture:cyan_toilet",
+    "count": 1
+  },
+  "type": "refurbished_furniture:workbench_constructing"
+}

@@ -1,0 +1,32 @@
+{
+  "key": {
+    "S": {
+      "tag": "c:casings/titanium"
+    },
+    "P": {
+      "tag": "c:plates/titanium"
+    },
+    "A": {
+      "item": "mio_icif:normal/item_super_lapotron_crystal",
+      "type": "mio_icif:electric"
+    },
+    "M": {
+      "item": "mio_icif:generator/block_experience_generator",
+      "type": "mio_icif:electric"
+    },
+    "C": {
+      "tag": "c:circuits/elite"
+    }
+  },
+  "pattern": [
+    "SPS",
+    "AMA",
+    "SCS"
+  ],
+  "result": {
+    "id": "mio_icif:generator/block_advanced_experience_generator",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

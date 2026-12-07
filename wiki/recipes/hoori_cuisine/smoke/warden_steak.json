@@ -1,0 +1,13 @@
+{
+  "result": {
+    "id": "hoori_cuisine:warden_steak",
+    "count": 1
+  },
+  "experience": 0.35,
+  "cookingtime": 300,
+  "category": "food",
+  "ingredient": {
+    "item": "hoori_cuisine:seasoned_warden_meat"
+  },
+  "type": "minecraft:smoking"
+}

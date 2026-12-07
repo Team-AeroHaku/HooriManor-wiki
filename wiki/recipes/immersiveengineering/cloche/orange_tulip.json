@@ -1,0 +1,19 @@
+{
+  "results": [
+    {
+      "id": "minecraft:orange_tulip"
+    }
+  ],
+  "input": {
+    "item": "minecraft:orange_tulip"
+  },
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 480,
+  "render": {
+    "block": "minecraft:orange_tulip",
+    "type": "immersiveengineering:generic"
+  },
+  "type": "immersiveengineering:cloche"
+}

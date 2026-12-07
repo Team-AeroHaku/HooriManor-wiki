@@ -1,0 +1,13 @@
+{
+  "ingredients": [
+    {
+      "item": "create:cut_granite_wall"
+    }
+  ],
+  "results": [
+    {
+      "id": "create:polished_cut_granite_wall"
+    }
+  ],
+  "type": "create:sandpaper_polishing"
+}

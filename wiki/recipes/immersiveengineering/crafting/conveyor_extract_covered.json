@@ -1,0 +1,24 @@
+{
+  "key": {
+    "c": {
+      "item": "immersiveengineering:conveyor_extract"
+    },
+    "s": {
+      "tag": "immersiveengineering:scaffoldings/steel"
+    }
+  },
+  "pattern": [
+    "s",
+    "c"
+  ],
+  "result": {
+    "id": "immersiveengineering:conveyor_extract",
+    "count": 1,
+    "components": {
+      "immersiveengineering:default_cover": "immersiveengineering:steel_scaffolding_standard"
+    }
+  },
+  "show_notification": false,
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

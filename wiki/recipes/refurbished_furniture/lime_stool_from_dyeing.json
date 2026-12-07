@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "refurbished_furniture:lime_stool",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:lime_dye"
+    },
+    {
+      "tag": "refurbished_furniture:stools"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

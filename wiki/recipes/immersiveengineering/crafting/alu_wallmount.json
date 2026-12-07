@@ -1,0 +1,20 @@
+{
+  "key": {
+    "i": {
+      "tag": "c:ingots/aluminum"
+    },
+    "s": {
+      "tag": "c:rods/aluminum"
+    }
+  },
+  "pattern": [
+    "ii",
+    "is"
+  ],
+  "result": {
+    "id": "immersiveengineering:alu_wallmount",
+    "count": 4
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

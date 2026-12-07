@@ -1,0 +1,23 @@
+{
+  "key": {
+    "b": {
+      "item": "immersiveengineering:wooden_barrel"
+    },
+    "f": {
+      "item": "immersiveengineering:hemp_fiber"
+    },
+    "g": {
+      "tag": "c:gunpowders"
+    }
+  },
+  "pattern": [
+    "gfg",
+    "gbg"
+  ],
+  "result": {
+    "id": "immersiveengineering:gunpowder_barrel",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

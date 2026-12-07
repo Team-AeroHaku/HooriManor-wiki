@@ -1,0 +1,17 @@
+{
+  "ingredients": [
+    {
+      "item": "minecraft:dragon_breath"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:glass_bottle"
+    },
+    {
+      "id": "create_dragons_plus:dragon_breath",
+      "amount": 250
+    }
+  ],
+  "type": "create:emptying"
+}

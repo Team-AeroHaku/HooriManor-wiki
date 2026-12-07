@@ -1,0 +1,22 @@
+{
+  "results": [
+    {
+      "id": "croptopia:leek"
+    },
+    {
+      "id": "croptopia:leek_seed"
+    }
+  ],
+  "input": {
+    "item": "croptopia:leek_seed"
+  },
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 640,
+  "render": {
+    "block": "croptopia:leek_crop",
+    "type": "immersiveengineering:crop"
+  },
+  "type": "immersiveengineering:cloche"
+}

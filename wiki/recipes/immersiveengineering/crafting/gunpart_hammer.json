@@ -1,0 +1,23 @@
+{
+  "key": {
+    "f": {
+      "item": "minecraft:flint"
+    },
+    "i": {
+      "tag": "c:ingots/steel"
+    },
+    "s": {
+      "tag": "c:rods/steel"
+    }
+  },
+  "pattern": [
+    "iif",
+    " s "
+  ],
+  "result": {
+    "id": "immersiveengineering:gunpart_hammer",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:lettuce_seed",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:lettuce"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

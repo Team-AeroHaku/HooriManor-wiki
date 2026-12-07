@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "item": "butchery:broken_wishbone"
+  },
+  "result": {
+    "id": "minecraft:bone_meal",
+    "count": 1
+  },
+  "type": "minecraft:stonecutting"
+}

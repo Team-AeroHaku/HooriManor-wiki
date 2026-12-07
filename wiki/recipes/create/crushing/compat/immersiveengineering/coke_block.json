@@ -1,0 +1,17 @@
+{
+  "ingredients": [
+    [
+      {
+        "item": "immersiveengineering:coke"
+      }
+    ]
+  ],
+  "results": [
+    {
+      "id": "immersiveengineering:dust_coke",
+      "count": 9
+    }
+  ],
+  "processing_time": 200,
+  "type": "create:crushing"
+}

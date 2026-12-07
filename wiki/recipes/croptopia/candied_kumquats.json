@@ -1,0 +1,37 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:candied_kumquats",
+    "count": 7
+  },
+  "ingredients": [
+    {
+      "tag": "c:kumquats"
+    },
+    {
+      "tag": "c:kumquats"
+    },
+    {
+      "tag": "c:kumquats"
+    },
+    {
+      "tag": "c:kumquats"
+    },
+    {
+      "tag": "c:kumquats"
+    },
+    {
+      "tag": "c:kumquats"
+    },
+    {
+      "tag": "c:kumquats"
+    },
+    {
+      "tag": "c:vanilla"
+    },
+    {
+      "item": "minecraft:honey_bottle"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,28 @@
+{
+  "power": 0.3,
+  "result": {
+    "id": "touhou_little_maid_spell:quick_chant_ring",
+    "count": 1
+  },
+  "entity": "minecraft:item",
+  "group": "altar_recipe",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:ingots/gold"
+    },
+    {
+      "tag": "c:ingots/gold"
+    },
+    {
+      "tag": "c:dusts/redstone"
+    },
+    {
+      "tag": "c:dusts/redstone"
+    },
+    {
+      "item": "minecraft:ender_pearl"
+    }
+  ],
+  "type": "touhou_little_maid:altar_recipe_serializers"
+}

@@ -1,0 +1,21 @@
+{
+  "key": {
+    "1": {
+      "tag": "c:water_bottles"
+    },
+    "2": {
+      "tag": "c:tea_leaves"
+    }
+  },
+  "pattern": [
+    "   ",
+    " 2 ",
+    " 1 "
+  ],
+  "result": {
+    "id": "croptopia:tea",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

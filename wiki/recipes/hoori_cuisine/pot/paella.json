@@ -1,0 +1,31 @@
+{
+  "result": {
+    "id": "hoori_cuisine:paella",
+    "count": 1
+  },
+  "container": {
+    "id": "minecraft:bowl",
+    "count": 1
+  },
+  "experience": 0.35,
+  "cookingtime": 300,
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    {
+      "item": "farmersdelight:rice"
+    },
+    {
+      "item": "butchery:cooked_cod_fillet"
+    },
+    {
+      "item": "butchery:calamari"
+    },
+    {
+      "item": "farmersdelight:tomato"
+    },
+    {
+      "item": "farmersdelight:onion"
+    }
+  ],
+  "type": "farmersdelight:cooking"
+}

@@ -1,0 +1,24 @@
+{
+  "result": {
+    "id": "hoori_cuisine:beggar_chicken",
+    "count": 1
+  },
+  "experience": 0.35,
+  "cookingtime": 250,
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    {
+      "item": "butchery:raw_chicken_leg"
+    },
+    {
+      "item": "butchery:salt"
+    },
+    {
+      "item": "farmersdelight:cabbage_leaf"
+    },
+    {
+      "item": "farmersdelight:cabbage_leaf"
+    }
+  ],
+  "type": "farmersdelight:cooking"
+}

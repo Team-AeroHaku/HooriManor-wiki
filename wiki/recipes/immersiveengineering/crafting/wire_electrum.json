@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "immersiveengineering:wire_electrum",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:plates/electrum"
+    },
+    {
+      "item": "immersiveengineering:wirecutter"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

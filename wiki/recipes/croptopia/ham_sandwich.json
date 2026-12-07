@@ -1,0 +1,19 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:ham_sandwich",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:bread"
+    },
+    {
+      "item": "minecraft:cooked_porkchop"
+    },
+    {
+      "tag": "c:cheeses"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

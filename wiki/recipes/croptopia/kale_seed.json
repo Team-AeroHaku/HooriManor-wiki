@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:kale_seed",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:kale"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

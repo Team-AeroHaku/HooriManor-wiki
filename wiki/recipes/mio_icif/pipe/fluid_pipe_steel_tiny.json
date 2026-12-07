@@ -1,0 +1,18 @@
+{
+  "key": {
+    "C": {
+      "tag": "c:casings/steel"
+    }
+  },
+  "pattern": [
+    "CCC",
+    "   ",
+    "CCC"
+  ],
+  "result": {
+    "id": "mio_icif:pipe/fluid_pipe_steel_tiny",
+    "count": 6
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

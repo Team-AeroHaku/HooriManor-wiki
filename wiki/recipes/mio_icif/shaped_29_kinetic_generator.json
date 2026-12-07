@@ -1,0 +1,28 @@
+{
+  "key": {
+    "M": {
+      "item": "mio_icif:generator/block_thermal_generator",
+      "type": "mio_icif:electric"
+    },
+    "E": {
+      "item": "mio_icif:resource/item_motor"
+    },
+    "S": {
+      "tag": "c:shafts/iron"
+    },
+    "I": {
+      "tag": "c:casings/iron"
+    }
+  },
+  "pattern": [
+    "III",
+    "MES",
+    "III"
+  ],
+  "result": {
+    "id": "mio_icif:generator/block_kinetic_generator",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

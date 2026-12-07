@@ -1,0 +1,24 @@
+{
+  "key": {
+    "I": {
+      "tag": "c:casings/iron"
+    },
+    "B": {
+      "item": "mio_icif:resource/item_copper_boiler"
+    },
+    "G": {
+      "item": "mio_icif:resource/item_heatconductor"
+    }
+  },
+  "pattern": [
+    "III",
+    "IBI",
+    "IGI"
+  ],
+  "result": {
+    "id": "mio_icif:producer/block_steam_generator",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

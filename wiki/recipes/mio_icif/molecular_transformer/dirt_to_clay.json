@@ -1,0 +1,15 @@
+{
+  "eu_cost": 50000,
+  "duration": 1,
+  "process": {
+    "kind": "molecular"
+  },
+  "input": {
+    "item": "minecraft:dirt"
+  },
+  "result": {
+    "id": "minecraft:clay",
+    "count": 1
+  },
+  "type": "mio_icif:molecular_transformer"
+}

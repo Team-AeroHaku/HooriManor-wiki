@@ -1,0 +1,28 @@
+{
+  "key": {
+    "I": {
+      "tag": "c:casings/iron"
+    },
+    "B": {
+      "item": "mio_icif:normal/item_bat_lev0",
+      "type": "mio_icif:electric"
+    },
+    "M": {
+      "item": "mio_icif:resource/item_motor"
+    },
+    "S": {
+      "tag": "c:shafts/iron"
+    }
+  },
+  "pattern": [
+    "IBI",
+    "ISI",
+    "IMI"
+  ],
+  "result": {
+    "id": "mio_icif:kugenerator/block_kinetic_generator_elc",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

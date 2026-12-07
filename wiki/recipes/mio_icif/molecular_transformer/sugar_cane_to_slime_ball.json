@@ -1,0 +1,15 @@
+{
+  "eu_cost": 90000,
+  "duration": 1,
+  "process": {
+    "kind": "molecular"
+  },
+  "input": {
+    "item": "minecraft:sugar_cane"
+  },
+  "result": {
+    "id": "minecraft:slime_ball",
+    "count": 1
+  },
+  "type": "mio_icif:molecular_transformer"
+}

@@ -1,0 +1,36 @@
+{
+  "key": {
+    "P": {
+      "tag": "c:dense_plates/super_iridium"
+    },
+    "A": {
+      "item": "mio_icif:item_electric_force_field_generator",
+      "type": "mio_icif:electric"
+    },
+    "L": {
+      "item": "mio_icif:item_electric_first_aid_life_support",
+      "type": "mio_icif:electric"
+    },
+    "S": {
+      "item": "mio_icif:item_trinket_lapotron_crystal_belt"
+    },
+    "N": {
+      "item": "mio_icif:item_electric_nutrition_supply",
+      "type": "mio_icif:electric"
+    },
+    "B": {
+      "item": "mio_icif:normal/item_super_lapotron_crystal",
+      "type": "mio_icif:electric"
+    }
+  },
+  "pattern": [
+    "PAP",
+    "LSN",
+    "PBP"
+  ],
+  "result": {
+    "id": "mio_icif:item_trinket_life_support_ring",
+    "count": 1
+  },
+  "type": "mio_icif:charge_carrying"
+}

@@ -1,0 +1,24 @@
+{
+  "key": {
+    "S": {
+      "tag": "c:dusts/energium"
+    },
+    "T": {
+      "item": "mio_icif:wiring/cable/block_glass_cable"
+    },
+    "X": {
+      "tag": "c:plates/niobium_titanium"
+    }
+  },
+  "pattern": [
+    "XXX",
+    "STS",
+    "XXX"
+  ],
+  "result": {
+    "id": "mio_icif:wiring/cable/block_superconducting_cable",
+    "count": 2
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

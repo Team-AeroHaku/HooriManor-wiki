@@ -1,0 +1,21 @@
+{
+  "key": {
+    "m": {
+      "item": "immersiveengineering:component_steel"
+    },
+    "n": {
+      "tag": "c:ingots/netherite"
+    }
+  },
+  "pattern": [
+    " n ",
+    " mn",
+    "n  "
+  ],
+  "result": {
+    "id": "immersiveengineering:toolupgrade_skyhook_mace",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "immersiveengineering:raw_uranium",
+    "count": 9
+  },
+  "ingredients": [
+    {
+      "item": "immersiveengineering:raw_block_uranium"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

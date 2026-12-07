@@ -1,0 +1,19 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "foxdream:adult_gift",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "minecraft:wool"
+    },
+    {
+      "item": "minecraft:diamond"
+    },
+    {
+      "tag": "foxdream:fox_furs"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

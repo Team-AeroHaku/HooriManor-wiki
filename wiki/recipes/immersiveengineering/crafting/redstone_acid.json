@@ -1,0 +1,28 @@
+{
+  "baseRecipe": {
+    "category": "misc",
+    "result": {
+      "id": "immersiveengineering:redstone_acid_bucket",
+      "count": 1
+    },
+    "ingredients": [
+      {
+        "tag": "c:dusts/redstone"
+      },
+      {
+        "tag": "c:dusts/redstone"
+      },
+      {
+        "tag": "c:dusts/redstone"
+      },
+      {
+        "tag": "c:dusts/redstone"
+      },
+      {
+        "item": "minecraft:water_bucket"
+      }
+    ],
+    "type": "minecraft:crafting_shapeless"
+  },
+  "type": "immersiveengineering:no_container_item"
+}

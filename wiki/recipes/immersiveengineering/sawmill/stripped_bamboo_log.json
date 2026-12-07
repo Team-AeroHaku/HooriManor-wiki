@@ -1,0 +1,17 @@
+{
+  "result": {
+    "id": "minecraft:bamboo_planks",
+    "count": 3
+  },
+  "input": {
+    "item": "minecraft:stripped_bamboo_block"
+  },
+  "energy": 800,
+  "strippingSecondaries": [],
+  "secondaryOutputs": [
+    {
+      "tag": "c:dusts/wood"
+    }
+  ],
+  "type": "immersiveengineering:sawmill"
+}

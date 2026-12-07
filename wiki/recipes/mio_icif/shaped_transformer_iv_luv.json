@@ -1,0 +1,29 @@
+{
+  "key": {
+    "C": {
+      "item": "mio_icif:wiring/cable/block_glass_cable"
+    },
+    "S": {
+      "tag": "c:circuits/elite"
+    },
+    "T": {
+      "item": "mio_icif:wiring/transformer_ev_sc",
+      "type": "mio_icif:electric"
+    },
+    "B": {
+      "item": "mio_icif:normal/item_super_lapotron_crystal",
+      "type": "mio_icif:electric"
+    }
+  },
+  "pattern": [
+    " C ",
+    "STB",
+    " C "
+  ],
+  "result": {
+    "id": "mio_icif:wiring/transformer_iv_luv",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

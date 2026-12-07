@@ -1,0 +1,11 @@
+{
+  "result": {
+    "id": "mio_icif:resource/item_rubber",
+    "count": 1
+  },
+  "processingtime": 300,
+  "ingredient": {
+    "item": "mio_icif:block_rub_wood"
+  },
+  "type": "mio_icif:extractor"
+}

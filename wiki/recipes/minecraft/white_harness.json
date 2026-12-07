@@ -1,0 +1,24 @@
+{
+  "key": {
+    "#": {
+      "item": "minecraft:white_wool"
+    },
+    "G": {
+      "item": "minecraft:glass"
+    },
+    "L": {
+      "item": "minecraft:leather"
+    }
+  },
+  "pattern": [
+    "LLL",
+    "G#G"
+  ],
+  "result": {
+    "id": "minecraft:white_harness",
+    "count": 1
+  },
+  "group": "harness",
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

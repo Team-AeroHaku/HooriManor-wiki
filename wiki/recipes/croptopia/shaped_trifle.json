@@ -1,0 +1,36 @@
+{
+  "key": {
+    "1": {
+      "item": "minecraft:egg"
+    },
+    "2": {
+      "tag": "c:milks"
+    },
+    "3": {
+      "tag": "c:vanilla"
+    },
+    "4": {
+      "tag": "c:wines"
+    },
+    "5": {
+      "tag": "c:strawberries"
+    },
+    "6": {
+      "item": "minecraft:bread"
+    },
+    "7": {
+      "tag": "c:butters"
+    }
+  },
+  "pattern": [
+    " 5 ",
+    "647",
+    "123"
+  ],
+  "result": {
+    "id": "croptopia:trifle",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,13 @@
+{
+  "ingredients": [
+    {
+      "item": "create:exposed_copper_tile_slab"
+    }
+  ],
+  "results": [
+    {
+      "id": "create:copper_tile_slab"
+    }
+  ],
+  "type": "create:sandpaper_polishing"
+}

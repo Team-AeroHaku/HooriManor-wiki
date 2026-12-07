@@ -1,0 +1,18 @@
+{
+  "key": {
+    "s": {
+      "item": "farmersdelight:straw"
+    }
+  },
+  "pattern": [
+    "ss ",
+    "ss ",
+    "  s"
+  ],
+  "result": {
+    "id": "minecraft:lead",
+    "count": 1
+  },
+  "category": "equipment",
+  "type": "minecraft:crafting_shaped"
+}

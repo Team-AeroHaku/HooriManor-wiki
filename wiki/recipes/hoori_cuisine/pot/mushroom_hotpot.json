@@ -1,0 +1,24 @@
+{
+  "result": {
+    "id": "hoori_cuisine:mushroom_hotpot",
+    "count": 1
+  },
+  "experience": 0.35,
+  "cookingtime": 300,
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    {
+      "item": "minecraft:brown_mushroom"
+    },
+    {
+      "item": "minecraft:red_mushroom"
+    },
+    {
+      "item": "farmersdelight:cabbage"
+    },
+    {
+      "item": "minecraft:chicken"
+    }
+  ],
+  "type": "farmersdelight:cooking"
+}

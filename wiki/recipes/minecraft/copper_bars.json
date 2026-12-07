@@ -1,0 +1,17 @@
+{
+  "key": {
+    "#": {
+      "item": "minecraft:copper_ingot"
+    }
+  },
+  "pattern": [
+    "###",
+    "###"
+  ],
+  "result": {
+    "id": "minecraft:copper_bars",
+    "count": 16
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

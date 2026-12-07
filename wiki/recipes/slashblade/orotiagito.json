@@ -1,0 +1,34 @@
+{
+  "key": {
+    "B": {
+      "items": [
+        "slashblade:slashblade"
+      ],
+      "request": {
+        "refine": 10,
+        "name": "slashblade:orotiagito_sealed",
+        "proud_soul": 1000,
+        "kill": 1000
+      },
+      "type": "slashblade:blade"
+    },
+    "P": {
+      "item": "slashblade:proudsoul"
+    },
+    "S": {
+      "item": "slashblade:proudsoul_sphere"
+    }
+  },
+  "pattern": [
+    "PSP",
+    "SBS",
+    "PSP"
+  ],
+  "result": {
+    "id": "slashblade:slashblade",
+    "count": 1
+  },
+  "blade": "slashblade:orotiagito",
+  "category": "equipment",
+  "type": "slashblade:shaped_blade"
+}

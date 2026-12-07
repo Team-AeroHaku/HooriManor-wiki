@@ -1,0 +1,14 @@
+{
+  "result": {
+    "id": "butchery:cooked_shulker_meat",
+    "count": 1
+  },
+  "experience": 1.0,
+  "cookingtime": 200,
+  "group": "shulker",
+  "category": "misc",
+  "ingredient": {
+    "item": "butchery:raw_shulker_meat"
+  },
+  "type": "minecraft:smelting"
+}

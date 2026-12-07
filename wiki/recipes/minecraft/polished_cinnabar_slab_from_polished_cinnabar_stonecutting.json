@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "item": "minecraft:polished_cinnabar"
+  },
+  "result": {
+    "id": "minecraft:polished_cinnabar_slab",
+    "count": 2
+  },
+  "type": "minecraft:stonecutting"
+}

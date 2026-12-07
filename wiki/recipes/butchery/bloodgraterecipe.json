@@ -1,0 +1,25 @@
+{
+  "key": {
+    "a": {
+      "item": "minecraft:iron_ingot"
+    },
+    "b": {
+      "item": "minecraft:iron_trapdoor"
+    },
+    "c": {
+      "item": "minecraft:barrel"
+    }
+  },
+  "pattern": [
+    "aba",
+    "aca",
+    "aaa"
+  ],
+  "result": {
+    "id": "butchery:blood_grate",
+    "count": 1
+  },
+  "group": "block",
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,17 @@
+{
+  "key": {
+    "c": {
+      "item": "immersiveengineering:concrete_tile"
+    }
+  },
+  "pattern": [
+    "cc",
+    "cc"
+  ],
+  "result": {
+    "id": "immersiveengineering:concrete_brick",
+    "count": 4
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

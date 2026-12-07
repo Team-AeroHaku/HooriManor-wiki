@@ -1,0 +1,25 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:salsa",
+    "count": 4
+  },
+  "ingredients": [
+    {
+      "tag": "c:tomatoes"
+    },
+    {
+      "tag": "c:chile_peppers"
+    },
+    {
+      "tag": "c:salts"
+    },
+    {
+      "tag": "c:limes"
+    },
+    {
+      "tag": "c:tomatillos"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,16 @@
+{
+  "result": {
+    "id": "immersiveengineering:phenolic_resin",
+    "amount": 8
+  },
+  "input0": {
+    "tag": "c:acetaldehyde",
+    "amount": 12
+  },
+  "input1": {
+    "tag": "c:creosote",
+    "amount": 8
+  },
+  "energy": 240,
+  "type": "immersiveengineering:refinery"
+}

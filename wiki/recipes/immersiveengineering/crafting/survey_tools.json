@@ -1,0 +1,29 @@
+{
+  "baseRecipe": {
+    "key": {
+      "b": {
+        "item": "minecraft:glass_bottle"
+      },
+      "c": {
+        "item": "minecraft:writable_book"
+      },
+      "f": {
+        "tag": "c:fabric_hemp"
+      },
+      "h": {
+        "item": "immersiveengineering:hammer"
+      }
+    },
+    "pattern": [
+      "cbh",
+      "fff"
+    ],
+    "result": {
+      "id": "immersiveengineering:survey_tools",
+      "count": 1
+    },
+    "category": "misc",
+    "type": "minecraft:crafting_shaped"
+  },
+  "type": "immersiveengineering:no_container_item"
+}

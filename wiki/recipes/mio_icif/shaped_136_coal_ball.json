@@ -1,0 +1,21 @@
+{
+  "key": {
+    "C": {
+      "tag": "c:dusts/coal"
+    },
+    "F": {
+      "item": "minecraft:flint"
+    }
+  },
+  "pattern": [
+    "CCC",
+    "CFC",
+    "CCC"
+  ],
+  "result": {
+    "id": "mio_icif:resource/item_coal_ball",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,25 @@
+{
+  "results": [
+    {
+      "basePredicate": {
+        "tag": "c:ingots/silver"
+      },
+      "count": 13
+    }
+  ],
+  "secondaries": [
+    {
+      "output": {
+        "tag": "c:ingots/silver"
+      },
+      "chance": 0.5
+    }
+  ],
+  "time": 900,
+  "energy": 230400,
+  "input": {
+    "tag": "c:storage_blocks/raw_silver"
+  },
+  "additives": [],
+  "type": "immersiveengineering:arc_furnace"
+}

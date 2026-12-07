@@ -1,0 +1,16 @@
+{
+  "template": {
+    "item": "minecraft:netherite_upgrade_smithing_template"
+  },
+  "base": {
+    "item": "sophisticatedbackpacks:diamond_backpack"
+  },
+  "addition": {
+    "item": "minecraft:netherite_ingot"
+  },
+  "result": {
+    "id": "sophisticatedbackpacks:netherite_backpack",
+    "count": 1
+  },
+  "type": "sophisticatedbackpacks:smithing_backpack_upgrade"
+}

@@ -1,0 +1,24 @@
+{
+  "key": {
+    "g": {
+      "tag": "c:dusts/glowstone"
+    },
+    "i": {
+      "tag": "c:nuggets/iron"
+    },
+    "p": {
+      "item": "minecraft:glass_pane"
+    }
+  },
+  "pattern": [
+    "iii",
+    "pgp",
+    "iii"
+  ],
+  "result": {
+    "id": "immersiveengineering:lantern",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

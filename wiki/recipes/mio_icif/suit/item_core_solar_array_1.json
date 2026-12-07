@@ -1,0 +1,32 @@
+{
+  "key": {
+    "S": {
+      "item": "mio_icif:generator/block_advanced_solar_panel",
+      "type": "mio_icif:electric"
+    },
+    "C": {
+      "tag": "c:circuits/advanced"
+    },
+    "P": {
+      "tag": "c:plates/carbon"
+    },
+    "G": {
+      "item": "mio_icif:wiring/cable/block_gold_cable_1"
+    },
+    "T": {
+      "item": "mio_icif:wiring/transformer_lv_mv",
+      "type": "mio_icif:electric"
+    }
+  },
+  "pattern": [
+    " S ",
+    "CPC",
+    "GTG"
+  ],
+  "result": {
+    "id": "mio_icif:module/item_core_solar_array_1",
+    "count": 1
+  },
+  "category": "equipment",
+  "type": "minecraft:crafting_shaped"
+}

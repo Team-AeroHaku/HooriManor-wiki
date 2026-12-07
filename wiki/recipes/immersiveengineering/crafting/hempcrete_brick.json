@@ -1,0 +1,17 @@
+{
+  "key": {
+    "h": {
+      "item": "immersiveengineering:hempcrete"
+    }
+  },
+  "pattern": [
+    "hh",
+    "hh"
+  ],
+  "result": {
+    "id": "immersiveengineering:hempcrete_brick",
+    "count": 4
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

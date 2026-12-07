@@ -1,0 +1,14 @@
+{
+  "result": {
+    "basePredicate": {
+      "tag": "c:wires/steel"
+    },
+    "count": 2
+  },
+  "input": {
+    "tag": "c:ingots/steel"
+  },
+  "mold": "immersiveengineering:mold_wire",
+  "energy": 2400,
+  "type": "immersiveengineering:metal_press"
+}

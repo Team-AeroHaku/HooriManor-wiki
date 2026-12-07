@@ -1,0 +1,15 @@
+{
+  "category": "bannerpatterns",
+  "result": {
+    "id": "immersiveengineering:bannerpattern_ornate"
+  },
+  "inputs": [
+    {
+      "tag": "c:paper"
+    },
+    {
+      "tag": "c:dusts/silver"
+    }
+  ],
+  "type": "immersiveengineering:blueprint"
+}

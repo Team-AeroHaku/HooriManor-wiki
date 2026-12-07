@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "immersiveengineering:ingot_constantan",
+    "count": 9
+  },
+  "ingredients": [
+    {
+      "item": "immersiveengineering:storage_constantan"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

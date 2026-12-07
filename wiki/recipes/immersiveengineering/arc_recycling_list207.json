@@ -1,0 +1,35 @@
+{
+  "results": [
+    {
+      "basePredicate": {
+        "tag": "c:nuggets/aluminum"
+      },
+      "count": 4
+    }
+  ],
+  "time": 100,
+  "energy": 51200,
+  "input": {
+    "item": "immersiveengineering:alu_scaffolding_wooden_top"
+  },
+  "additives": [],
+  "specialRecipeType": "recycling",
+  "type": "immersiveengineering:arc_furnace",
+  "flexwiki_runtime": {
+    "kind": "ie_arc_recycling",
+    "parent_recipe": "immersiveengineering:arc_recycling_list",
+    "native_recipe_id": "immersiveengineering:arc_recycling_list207",
+    "output_basis": "undamaged_input",
+    "damage_scaled": true,
+    "fractional_outputs": [
+      {
+        "item": {
+          "id": "immersiveengineering:ingot_aluminum",
+          "count": 1
+        },
+        "amount": 0.5
+      }
+    ],
+    "fractional_total": 1
+  }
+}

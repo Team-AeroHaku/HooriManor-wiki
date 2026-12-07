@@ -1,0 +1,21 @@
+{
+  "key": {
+    "b": {
+      "tag": "c:storage_blocks/iron"
+    },
+    "i": {
+      "tag": "c:ingots/iron"
+    }
+  },
+  "pattern": [
+    "  i",
+    "ii ",
+    "bi "
+  ],
+  "result": {
+    "id": "immersiveengineering:drillhead_iron",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

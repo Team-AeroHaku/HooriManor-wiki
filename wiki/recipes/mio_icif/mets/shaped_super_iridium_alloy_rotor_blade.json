@@ -1,0 +1,21 @@
+{
+  "key": {
+    "P": {
+      "tag": "c:plates/super_iridium"
+    },
+    "S": {
+      "tag": "c:ingots/super_iridium"
+    }
+  },
+  "pattern": [
+    "PSP",
+    "PSP",
+    "PSP"
+  ],
+  "result": {
+    "id": "mio_icif:resource/item_super_iridium_alloy_rotor_blade",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

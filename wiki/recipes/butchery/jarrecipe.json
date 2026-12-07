@@ -1,0 +1,22 @@
+{
+  "key": {
+    "a": {
+      "item": "minecraft:glass"
+    },
+    "b": {
+      "item": "minecraft:water_bucket"
+    }
+  },
+  "pattern": [
+    "a a",
+    "aba",
+    " a "
+  ],
+  "result": {
+    "id": "butchery:jar",
+    "count": 3
+  },
+  "group": "jar",
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

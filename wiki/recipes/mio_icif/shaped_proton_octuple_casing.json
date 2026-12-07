@@ -1,0 +1,28 @@
+{
+  "key": {
+    "D": {
+      "tag": "c:dense_plates/iron"
+    },
+    "Q": {
+      "items": "mio_icif:reactor/item_reactor_proton_quad",
+      "components": {
+        "mio_icif:fuel_rod_durability": {
+          "remaining_uses": 40000,
+          "max_uses": 40000,
+          "tick_counter": 0
+        }
+      },
+      "type": "neoforge:components"
+    }
+  },
+  "pattern": [
+    "DQD",
+    "DQD"
+  ],
+  "result": {
+    "id": "mio_icif:reactor/item_proton_octuple_casing",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

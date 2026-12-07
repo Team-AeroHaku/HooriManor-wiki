@@ -1,0 +1,21 @@
+{
+  "key": {
+    "B": {
+      "item": "minecraft:wooden_sword"
+    },
+    "L": {
+      "tag": "minecraft:logs"
+    }
+  },
+  "pattern": [
+    "  L",
+    " L ",
+    "B  "
+  ],
+  "result": {
+    "id": "slashblade:slashblade_wood",
+    "count": 1
+  },
+  "category": "equipment",
+  "type": "minecraft:crafting_shaped"
+}

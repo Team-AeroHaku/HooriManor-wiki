@@ -1,0 +1,12 @@
+{
+  "result": {
+    "id": "minecraft:gold_nugget",
+    "count": 9
+  },
+  "processingtime": 100,
+  "energypertick": 10,
+  "ingredient": {
+    "item": "minecraft:nether_gold_ore"
+  },
+  "type": "mio_icif:extractor"
+}

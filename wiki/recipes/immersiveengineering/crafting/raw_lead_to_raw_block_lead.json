@@ -1,0 +1,21 @@
+{
+  "key": {
+    "i": {
+      "item": "immersiveengineering:raw_lead"
+    },
+    "s": {
+      "tag": "c:raw_materials/lead"
+    }
+  },
+  "pattern": [
+    "sss",
+    "sis",
+    "sss"
+  ],
+  "result": {
+    "id": "immersiveengineering:raw_block_lead",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,24 @@
+{
+  "key": {
+    "I": {
+      "tag": "c:plates/iron"
+    },
+    "R": {
+      "tag": "c:rubber"
+    },
+    "W": {
+      "tag": "minecraft:wool"
+    }
+  },
+  "pattern": [
+    " I ",
+    "R R",
+    "W W"
+  ],
+  "result": {
+    "id": "mio_icif:armor/item_soundproof_earmuffs",
+    "count": 1
+  },
+  "category": "equipment",
+  "type": "minecraft:crafting_shaped"
+}

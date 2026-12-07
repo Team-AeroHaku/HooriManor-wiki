@@ -1,0 +1,11 @@
+{
+  "processingtime": 200,
+  "ingredient": {
+    "tag": "c:ingots/bronze"
+  },
+  "result": {
+    "id": "mio_icif:resource/item_bronze_plate",
+    "count": 1
+  },
+  "type": "mio_icif:metal_former_rolling"
+}

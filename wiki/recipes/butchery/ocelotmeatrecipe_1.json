@@ -1,0 +1,14 @@
+{
+  "result": {
+    "id": "butchery:cooked_ocelot_meat",
+    "count": 1
+  },
+  "experience": 1.0,
+  "cookingtime": 200,
+  "group": "ocelot",
+  "category": "misc",
+  "ingredient": {
+    "item": "butchery:raw_ocelot_meat"
+  },
+  "type": "minecraft:smelting"
+}

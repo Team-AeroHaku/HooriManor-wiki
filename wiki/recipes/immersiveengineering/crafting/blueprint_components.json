@@ -1,0 +1,34 @@
+{
+  "key": {
+    "d": {
+      "tag": "c:dyes/blue"
+    },
+    "j": {
+      "tag": "c:ingots/copper"
+    },
+    "k": {
+      "tag": "c:ingots/lead"
+    },
+    "l": {
+      "tag": "c:ingots/iron"
+    },
+    "p": {
+      "tag": "c:paper"
+    }
+  },
+  "pattern": [
+    "jkl",
+    "ddd",
+    "ppp"
+  ],
+  "result": {
+    "id": "immersiveengineering:blueprint",
+    "count": 1,
+    "components": {
+      "immersiveengineering:blueprint": "components"
+    }
+  },
+  "show_notification": false,
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

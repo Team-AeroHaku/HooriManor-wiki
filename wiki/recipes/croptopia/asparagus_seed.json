@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:asparagus_seed",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:asparagus"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

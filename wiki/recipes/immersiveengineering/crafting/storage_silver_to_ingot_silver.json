@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "immersiveengineering:ingot_silver",
+    "count": 9
+  },
+  "ingredients": [
+    {
+      "item": "immersiveengineering:storage_silver"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

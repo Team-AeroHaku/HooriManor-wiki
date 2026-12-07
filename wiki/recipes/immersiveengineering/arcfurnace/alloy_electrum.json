@@ -1,0 +1,21 @@
+{
+  "results": [
+    {
+      "basePredicate": {
+        "tag": "c:ingots/electrum"
+      },
+      "count": 2
+    }
+  ],
+  "time": 100,
+  "energy": 51200,
+  "input": {
+    "tag": "c:ingots/gold"
+  },
+  "additives": [
+    {
+      "tag": "c:ingots/silver"
+    }
+  ],
+  "type": "immersiveengineering:arc_furnace"
+}

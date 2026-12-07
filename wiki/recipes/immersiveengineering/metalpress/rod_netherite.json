@@ -1,0 +1,12 @@
+{
+  "result": {
+    "id": "immersiveengineering:stick_netherite",
+    "count": 2
+  },
+  "input": {
+    "tag": "c:ingots/netherite"
+  },
+  "mold": "immersiveengineering:mold_rod",
+  "energy": 2400,
+  "type": "immersiveengineering:metal_press"
+}

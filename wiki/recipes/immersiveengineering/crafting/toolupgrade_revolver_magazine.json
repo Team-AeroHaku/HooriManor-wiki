@@ -1,0 +1,24 @@
+{
+  "key": {
+    "c": {
+      "item": "immersiveengineering:component_iron"
+    },
+    "i": {
+      "tag": "c:plates/steel"
+    },
+    "w": {
+      "tag": "c:wires/copper"
+    }
+  },
+  "pattern": [
+    " wi",
+    "wiw",
+    "cw "
+  ],
+  "result": {
+    "id": "immersiveengineering:toolupgrade_revolver_magazine",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

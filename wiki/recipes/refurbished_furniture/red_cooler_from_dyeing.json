@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "refurbished_furniture:red_cooler",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:red_dye"
+    },
+    {
+      "tag": "refurbished_furniture:coolers"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

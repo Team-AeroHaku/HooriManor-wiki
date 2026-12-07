@@ -1,0 +1,24 @@
+{
+  "key": {
+    "#": {
+      "item": "farmersdelight:canvas"
+    },
+    "X": {
+      "item": "minecraft:chain"
+    },
+    "w": {
+      "tag": "minecraft:logs"
+    }
+  },
+  "pattern": [
+    "X X",
+    "w#w",
+    "w#w"
+  ],
+  "result": {
+    "id": "farmersdelight:hanging_canvas_sign",
+    "count": 6
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

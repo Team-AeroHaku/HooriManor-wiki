@@ -1,0 +1,18 @@
+{
+  "key": {
+    "s": {
+      "tag": "c:sheetmetals/iron"
+    }
+  },
+  "pattern": [
+    "s s",
+    "s s",
+    "s s"
+  ],
+  "result": {
+    "id": "immersiveengineering:chute_iron",
+    "count": 12
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

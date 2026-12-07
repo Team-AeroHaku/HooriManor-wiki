@@ -1,0 +1,16 @@
+{
+  "result": {
+    "id": "immersiveengineering:treated_wood_packaged"
+  },
+  "input": {
+    "item": "immersiveengineering:stairs_treated_wood_packaged"
+  },
+  "energy": 1600,
+  "strippingSecondaries": [
+    {
+      "tag": "c:dusts/wood"
+    }
+  ],
+  "secondaryOutputs": [],
+  "type": "immersiveengineering:sawmill"
+}

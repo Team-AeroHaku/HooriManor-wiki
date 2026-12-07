@@ -23,6 +23,9 @@
       "item": "minecraft:golden_sword"
     },
     {
+      "item": "minecraft:golden_spear"
+    },
+    {
       "item": "minecraft:golden_helmet"
     },
     {
@@ -36,6 +39,9 @@
     },
     {
       "item": "minecraft:golden_horse_armor"
+    },
+    {
+      "item": "minecraft:golden_nautilus_armor"
     }
   ],
   "type": "minecraft:smelting"

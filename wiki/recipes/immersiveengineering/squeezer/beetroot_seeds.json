@@ -1,0 +1,11 @@
+{
+  "fluid": {
+    "id": "immersiveengineering:plantoil",
+    "amount": 60
+  },
+  "input": {
+    "item": "minecraft:beetroot_seeds"
+  },
+  "energy": 6400,
+  "type": "immersiveengineering:squeezer"
+}

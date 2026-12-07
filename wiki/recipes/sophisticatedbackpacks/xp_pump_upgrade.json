@@ -1,0 +1,27 @@
+{
+  "key": {
+    "C": {
+      "item": "minecraft:experience_bottle"
+    },
+    "E": {
+      "item": "minecraft:ender_eye"
+    },
+    "P": {
+      "item": "sophisticatedbackpacks:advanced_pump_upgrade"
+    },
+    "R": {
+      "tag": "c:dusts/redstone"
+    }
+  },
+  "pattern": [
+    "RER",
+    "CPC",
+    "RER"
+  ],
+  "result": {
+    "id": "sophisticatedbackpacks:xp_pump_upgrade",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

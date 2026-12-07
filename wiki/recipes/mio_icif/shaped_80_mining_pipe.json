@@ -1,0 +1,21 @@
+{
+  "key": {
+    "I": {
+      "tag": "c:plates/iron"
+    },
+    "T": {
+      "item": "mio_icif:item_tool_wooden_treetap"
+    }
+  },
+  "pattern": [
+    "I I",
+    "I I",
+    "ITI"
+  ],
+  "result": {
+    "id": "mio_icif:produce/block_mining_pipe",
+    "count": 8
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

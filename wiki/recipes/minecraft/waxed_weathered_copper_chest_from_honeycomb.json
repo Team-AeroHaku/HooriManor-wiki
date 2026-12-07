@@ -1,0 +1,17 @@
+{
+  "group": "waxed_weathered_copper_chest",
+  "category": "building",
+  "result": {
+    "id": "minecraft:waxed_weathered_copper_chest",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:weathered_copper_chest"
+    },
+    {
+      "item": "minecraft:honeycomb"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

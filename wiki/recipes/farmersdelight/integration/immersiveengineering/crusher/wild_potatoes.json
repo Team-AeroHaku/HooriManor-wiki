@@ -1,0 +1,21 @@
+{
+  "result": {
+    "basePredicate": {
+      "item": "minecraft:purple_dye"
+    },
+    "count": 2
+  },
+  "input": {
+    "item": "farmersdelight:wild_potatoes"
+  },
+  "energy": 3200,
+  "secondaries": [
+    {
+      "output": {
+        "item": "minecraft:lime_dye"
+      },
+      "chance": 0.1
+    }
+  ],
+  "type": "immersiveengineering:crusher"
+}

@@ -1,0 +1,13 @@
+{
+  "ingredients": [
+    {
+      "item": "create:cut_tuff"
+    }
+  ],
+  "results": [
+    {
+      "id": "create:polished_cut_tuff"
+    }
+  ],
+  "type": "create:sandpaper_polishing"
+}

@@ -1,0 +1,24 @@
+{
+  "result": {
+    "id": "hoori_cuisine:steamed_fish",
+    "count": 1
+  },
+  "experience": 0.35,
+  "cookingtime": 120,
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    {
+      "item": "butchery:cooked_cod_fillet"
+    },
+    {
+      "item": "farmersdelight:onion"
+    },
+    {
+      "item": "butchery:salt"
+    },
+    {
+      "item": "farmersdelight:apple_cider"
+    }
+  ],
+  "type": "farmersdelight:cooking"
+}

@@ -1,0 +1,47 @@
+{
+  "results": [
+    {
+      "id": "immersiveengineering:bullet_potion",
+      "components": {
+        "minecraft:potion_contents": {
+          "potion": "minecraft:slowness"
+        }
+      }
+    }
+  ],
+  "input": {
+    "item": "immersiveengineering:bullet_potion"
+  },
+  "fluid": {
+    "children": [
+      {
+        "fluids": "immersiveengineering:potion",
+        "components": {
+          "minecraft:potion_contents": {
+            "potion": "minecraft:slowness"
+          },
+          "immersiveengineering:potion_bottle_type": "REGULAR"
+        },
+        "type": "neoforge:components"
+      },
+      {
+        "fluids": "create:potion",
+        "components": {
+          "minecraft:potion_contents": {
+            "potion": "minecraft:slowness"
+          },
+          "create:potion_fluid_bottle_type": "regular"
+        },
+        "type": "neoforge:components"
+      }
+    ],
+    "type": "neoforge:compound",
+    "amount": 250
+  },
+  "type": "immersiveengineering:bottling_machine",
+  "flexwiki_runtime": {
+    "kind": "ie_generated_child",
+    "parent_recipe": "immersiveengineering:potion_bottling_list",
+    "native_recipe_id": "immersiveengineering:potion_bottling_list182"
+  }
+}

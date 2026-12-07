@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "item": "minecraft:cinnabar"
+  },
+  "result": {
+    "id": "minecraft:cinnabar_slab",
+    "count": 2
+  },
+  "type": "minecraft:stonecutting"
+}

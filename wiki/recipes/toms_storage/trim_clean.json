@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "toms_storage:trim",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "toms_storage:painted_trim"
+    },
+    {
+      "item": "minecraft:water_bucket"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

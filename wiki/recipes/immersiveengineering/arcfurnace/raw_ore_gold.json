@@ -1,0 +1,22 @@
+{
+  "results": [
+    {
+      "tag": "c:ingots/gold"
+    }
+  ],
+  "secondaries": [
+    {
+      "output": {
+        "tag": "c:ingots/gold"
+      },
+      "chance": 0.5
+    }
+  ],
+  "time": 100,
+  "energy": 25600,
+  "input": {
+    "tag": "c:raw_materials/gold"
+  },
+  "additives": [],
+  "type": "immersiveengineering:arc_furnace"
+}

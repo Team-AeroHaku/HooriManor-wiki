@@ -1,0 +1,21 @@
+{
+  "category": "specialBullet",
+  "result": {
+    "id": "immersiveengineering:bullet_wolfpack"
+  },
+  "inputs": [
+    {
+      "item": "immersiveengineering:empty_shell"
+    },
+    {
+      "tag": "c:gunpowders"
+    },
+    {
+      "basePredicate": {
+        "item": "immersiveengineering:bullet_homing"
+      },
+      "count": 4
+    }
+  ],
+  "type": "immersiveengineering:blueprint"
+}

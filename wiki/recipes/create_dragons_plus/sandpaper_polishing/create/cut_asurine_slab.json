@@ -1,0 +1,13 @@
+{
+  "ingredients": [
+    {
+      "item": "create:cut_asurine_slab"
+    }
+  ],
+  "results": [
+    {
+      "id": "create:polished_cut_asurine_slab"
+    }
+  ],
+  "type": "create:sandpaper_polishing"
+}

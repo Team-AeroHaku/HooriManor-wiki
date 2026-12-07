@@ -1,0 +1,23 @@
+{
+  "key": {
+    "F": {
+      "tag": "c:fabric_hemp"
+    },
+    "S": {
+      "tag": "c:rods/wooden"
+    },
+    "A": {
+      "item": "create:andesite_alloy"
+    }
+  },
+  "pattern": [
+    "FS",
+    "SA"
+  ],
+  "result": {
+    "id": "create:white_sail",
+    "count": 2
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

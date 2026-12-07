@@ -1,10 +1,10 @@
 {
   "key": {
+    "S": {
+      "tag": "c:slime_balls"
+    },
     "P": {
       "item": "minecraft:piston"
-    },
-    "S": {
-      "item": "minecraft:slime_ball"
     }
   },
   "pattern": [
@@ -15,6 +15,6 @@
     "id": "minecraft:sticky_piston",
     "count": 1
   },
-  "category": "redstone",
+  "category": "misc",
   "type": "minecraft:crafting_shaped"
 }

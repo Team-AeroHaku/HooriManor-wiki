@@ -1,0 +1,16 @@
+{
+  "result": {
+    "id": "minecraft:warped_planks"
+  },
+  "input": {
+    "item": "minecraft:warped_stairs"
+  },
+  "energy": 1600,
+  "strippingSecondaries": [
+    {
+      "tag": "c:dusts/wood"
+    }
+  ],
+  "secondaryOutputs": [],
+  "type": "immersiveengineering:sawmill"
+}

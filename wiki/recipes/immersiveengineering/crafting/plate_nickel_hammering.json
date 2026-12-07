@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "immersiveengineering:plate_nickel",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:ingots/nickel"
+    },
+    {
+      "item": "immersiveengineering:hammer"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

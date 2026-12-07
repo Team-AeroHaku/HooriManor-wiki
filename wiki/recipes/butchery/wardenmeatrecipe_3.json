@@ -1,0 +1,14 @@
+{
+  "result": {
+    "id": "butchery:cooked_warden_meat",
+    "count": 1
+  },
+  "experience": 1.4,
+  "cookingtime": 400,
+  "group": "warden",
+  "category": "misc",
+  "ingredient": {
+    "item": "butchery:raw_warden_meat"
+  },
+  "type": "minecraft:campfire_cooking"
+}

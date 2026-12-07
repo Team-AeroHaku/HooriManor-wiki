@@ -1,0 +1,19 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "hoori_cuisine:nigiri_sushi",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:salmon"
+    },
+    {
+      "item": "farmersdelight:cooked_rice"
+    },
+    {
+      "item": "minecraft:dried_kelp"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

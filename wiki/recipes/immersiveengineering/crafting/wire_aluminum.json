@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "immersiveengineering:wire_aluminum",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:plates/aluminum"
+    },
+    {
+      "item": "immersiveengineering:wirecutter"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

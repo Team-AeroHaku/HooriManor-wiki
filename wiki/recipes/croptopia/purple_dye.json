@@ -1,0 +1,19 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "minecraft:purple_dye",
+    "count": 2
+  },
+  "ingredients": [
+    {
+      "tag": "c:grapes"
+    },
+    {
+      "tag": "c:grapes"
+    },
+    {
+      "tag": "c:grapes"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

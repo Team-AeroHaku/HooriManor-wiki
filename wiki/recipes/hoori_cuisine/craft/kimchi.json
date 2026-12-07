@@ -1,0 +1,22 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "hoori_cuisine:kimchi",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "farmersdelight:cabbage"
+    },
+    {
+      "item": "minecraft:carrot"
+    },
+    {
+      "item": "butchery:salt"
+    },
+    {
+      "item": "butchery:salt"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

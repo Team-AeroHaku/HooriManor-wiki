@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "item": "mio_icif:block_ore_iridium_in_deep"
+  },
+  "result": {
+    "id": "mio_icif:resource/item_iridium_dust_small",
+    "count": 2
+  },
+  "type": "mio_icif:powder"
+}

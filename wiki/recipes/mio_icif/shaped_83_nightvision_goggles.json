@@ -1,0 +1,33 @@
+{
+  "key": {
+    "H": {
+      "item": "mio_icif:reactor/item_reactor_heat_switch_spread"
+    },
+    "C": {
+      "item": "mio_icif:normal/item_advchargebat_lev0",
+      "type": "mio_icif:electric"
+    },
+    "L": {
+      "item": "minecraft:glowstone_dust"
+    },
+    "G": {
+      "item": "mio_icif:build/block_alloy_glass"
+    },
+    "R": {
+      "tag": "c:rubber"
+    },
+    "A": {
+      "tag": "c:circuits/advanced"
+    }
+  },
+  "pattern": [
+    "HCH",
+    "LGL",
+    "RAR"
+  ],
+  "result": {
+    "id": "mio_icif:armor/item_armor_nightvision_goggles",
+    "count": 1
+  },
+  "type": "mio_icif:charge_carrying"
+}

@@ -1,0 +1,14 @@
+{
+  "results": [
+    {
+      "tag": "c:ingots/lead"
+    }
+  ],
+  "time": 100,
+  "energy": 51200,
+  "input": {
+    "tag": "c:dusts/lead"
+  },
+  "additives": [],
+  "type": "immersiveengineering:arc_furnace"
+}

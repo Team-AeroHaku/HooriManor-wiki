@@ -1,0 +1,18 @@
+{
+  "key": {
+    "s": {
+      "item": "immersiveengineering:concrete"
+    }
+  },
+  "pattern": [
+    "s  ",
+    "ss ",
+    "sss"
+  ],
+  "result": {
+    "id": "immersiveengineering:stairs_concrete",
+    "count": 4
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

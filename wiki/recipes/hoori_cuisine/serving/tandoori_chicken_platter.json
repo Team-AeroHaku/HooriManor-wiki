@@ -1,0 +1,25 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "hoori_cuisine:tandoori_chicken_platter",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "hoori_cuisine:tandoori_chicken"
+    },
+    {
+      "item": "hoori_cuisine:tandoori_chicken"
+    },
+    {
+      "item": "hoori_cuisine:tandoori_chicken"
+    },
+    {
+      "item": "hoori_cuisine:tandoori_chicken"
+    },
+    {
+      "item": "hoori_cuisine:wooden_plate"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

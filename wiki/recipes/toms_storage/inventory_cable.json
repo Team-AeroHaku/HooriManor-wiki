@@ -1,0 +1,27 @@
+{
+  "key": {
+    "P": {
+      "tag": "minecraft:planks"
+    },
+    "S": {
+      "tag": "c:rods/wooden"
+    },
+    "c": {
+      "tag": "c:chests"
+    },
+    "T": {
+      "tag": "minecraft:trapdoors"
+    }
+  },
+  "pattern": [
+    "SPS",
+    "TcT",
+    "SPS"
+  ],
+  "result": {
+    "id": "toms_storage:inventory_cable",
+    "count": 6
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

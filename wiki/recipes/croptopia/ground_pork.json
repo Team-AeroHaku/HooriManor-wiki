@@ -1,0 +1,20 @@
+{
+  "key": {
+    "1": {
+      "tag": "croptopia:pork_replacements"
+    },
+    "2": {
+      "item": "croptopia:food_press"
+    }
+  },
+  "pattern": [
+    "1",
+    "2"
+  ],
+  "result": {
+    "id": "croptopia:ground_pork",
+    "count": 2
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

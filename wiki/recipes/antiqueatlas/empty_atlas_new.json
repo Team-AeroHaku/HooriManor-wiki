@@ -1,0 +1,17 @@
+{
+  "group": "minecraft:misc",
+  "category": "misc",
+  "result": {
+    "id": "antiqueatlas:empty_antique_atlas",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:writable_book"
+    },
+    {
+      "item": "minecraft:compass"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

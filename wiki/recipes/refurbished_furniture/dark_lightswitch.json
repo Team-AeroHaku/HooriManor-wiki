@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "refurbished_furniture:dark_lightswitch",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "refurbished_furniture:light_lightswitch"
+    },
+    {
+      "item": "minecraft:black_dye"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

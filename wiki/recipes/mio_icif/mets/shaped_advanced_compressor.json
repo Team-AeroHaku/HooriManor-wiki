@@ -1,0 +1,25 @@
+{
+  "key": {
+    "B": {
+      "tag": "c:plates/titanium"
+    },
+    "M": {
+      "item": "mio_icif:producer/block_compressor_elc",
+      "type": "mio_icif:electric"
+    },
+    "C": {
+      "tag": "c:circuits/elite"
+    }
+  },
+  "pattern": [
+    "B B",
+    "BMB",
+    "BCB"
+  ],
+  "result": {
+    "id": "mio_icif:producer/block_compressor_advanced_elc",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

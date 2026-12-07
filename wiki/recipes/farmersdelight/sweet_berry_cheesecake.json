@@ -1,0 +1,25 @@
+{
+  "key": {
+    "O": {
+      "item": "farmersdelight:pie_crust"
+    },
+    "m": {
+      "tag": "c:drinks/milk"
+    },
+    "s": {
+      "item": "minecraft:sweet_berries"
+    }
+  },
+  "pattern": [
+    "sss",
+    "sss",
+    "mOm"
+  ],
+  "result": {
+    "id": "farmersdelight:sweet_berry_cheesecake",
+    "count": 1
+  },
+  "group": "fd_sweet_berry_cheesecake",
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,33 @@
+{
+  "category": "specialBullet",
+  "result": {
+    "id": "immersiveengineering:bullet_flare",
+    "count": 4,
+    "components": {
+      "immersiveengineering:flare": {
+        "r": 0.17254902,
+        "g": 0.6392157,
+        "b": 0.043137256,
+        "a": 1.0
+      }
+    }
+  },
+  "inputs": [
+    {
+      "basePredicate": {
+        "item": "immersiveengineering:empty_shell"
+      },
+      "count": 4
+    },
+    {
+      "tag": "c:gunpowders"
+    },
+    {
+      "tag": "c:dusts/aluminum"
+    },
+    {
+      "tag": "c:dyes/green"
+    }
+  ],
+  "type": "immersiveengineering:blueprint"
+}

@@ -1,0 +1,13 @@
+{
+  "result": {
+    "basePredicate": {
+      "tag": "c:dusts/uranium"
+    },
+    "count": 12
+  },
+  "input": {
+    "tag": "c:storage_blocks/raw_uranium"
+  },
+  "energy": 54000,
+  "type": "immersiveengineering:crusher"
+}

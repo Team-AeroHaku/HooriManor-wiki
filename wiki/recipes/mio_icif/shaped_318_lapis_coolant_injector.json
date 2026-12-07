@@ -1,0 +1,28 @@
+{
+  "key": {
+    "I": {
+      "tag": "c:plates/iron"
+    },
+    "C": {
+      "item": "mio_icif:reactor/item_reactor_condensator_lap"
+    },
+    "L": {
+      "item": "minecraft:lapis_lazuli"
+    },
+    "U": {
+      "fluid": "mio_icif:coolant",
+      "type": "mio_icif:fluid_cell"
+    }
+  },
+  "pattern": [
+    "ICI",
+    "LUL",
+    "ICI"
+  ],
+  "result": {
+    "id": "mio_icif:producer/block_lapis_reactor_coolant_injector",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

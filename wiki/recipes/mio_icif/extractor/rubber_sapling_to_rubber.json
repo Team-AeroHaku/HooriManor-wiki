@@ -1,0 +1,10 @@
+{
+  "result": {
+    "id": "mio_icif:resource/item_rubber",
+    "count": 1
+  },
+  "ingredient": {
+    "item": "mio_icif:block_rub_sapling"
+  },
+  "type": "mio_icif:extractor"
+}

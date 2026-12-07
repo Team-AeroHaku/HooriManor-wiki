@@ -1,0 +1,13 @@
+{
+  "ingredients": [
+    {
+      "tag": "c:plates/steel"
+    }
+  ],
+  "results": [
+    {
+      "id": "immersiveengineering:wire_steel"
+    }
+  ],
+  "type": "createdieselgenerators:wire_cutting"
+}

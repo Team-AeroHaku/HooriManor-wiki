@@ -1,0 +1,17 @@
+{
+  "group": "harness_dye",
+  "category": "building",
+  "result": {
+    "id": "minecraft:brown_harness",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:brown_dye"
+    },
+    {
+      "tag": "minecraft:harnesses"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

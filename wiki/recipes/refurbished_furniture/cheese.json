@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "refurbished_furniture:cheese",
+    "count": 2
+  },
+  "ingredients": [
+    {
+      "item": "refurbished_furniture:sea_salt"
+    },
+    {
+      "item": "minecraft:milk_bucket"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

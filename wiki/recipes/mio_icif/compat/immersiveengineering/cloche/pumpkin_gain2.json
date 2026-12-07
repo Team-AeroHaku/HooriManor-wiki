@@ -1,0 +1,23 @@
+{
+  "results": [
+    {
+      "id": "minecraft:pumpkin",
+      "count": 2
+    }
+  ],
+  "input": {
+    "plant": "mio_icif:pumpkin",
+    "min_gain": 16,
+    "max_gain": 23,
+    "type": "mio_icif:crop_seed"
+  },
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 640,
+  "render": {
+    "block": "minecraft:pumpkin",
+    "type": "immersiveengineering:generic"
+  },
+  "type": "immersiveengineering:cloche"
+}

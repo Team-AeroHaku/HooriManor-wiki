@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "item": "minecraft:observer"
+  },
+  "result": {
+    "id": "minecraft:quartz",
+    "count": 4
+  },
+  "type": "mio_icif:powder"
+}

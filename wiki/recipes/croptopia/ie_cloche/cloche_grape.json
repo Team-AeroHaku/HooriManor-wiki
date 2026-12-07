@@ -1,0 +1,22 @@
+{
+  "results": [
+    {
+      "id": "croptopia:grape"
+    },
+    {
+      "id": "croptopia:grape_seed"
+    }
+  ],
+  "input": {
+    "item": "croptopia:grape_seed"
+  },
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 640,
+  "render": {
+    "block": "croptopia:grape_crop",
+    "type": "immersiveengineering:crop"
+  },
+  "type": "immersiveengineering:cloche"
+}

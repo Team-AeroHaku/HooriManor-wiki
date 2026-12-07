@@ -1,0 +1,15 @@
+{
+  "category": "bannerpatterns",
+  "result": {
+    "id": "immersiveengineering:bannerpattern_screwdriver"
+  },
+  "inputs": [
+    {
+      "tag": "c:paper"
+    },
+    {
+      "item": "immersiveengineering:screwdriver"
+    }
+  ],
+  "type": "immersiveengineering:blueprint"
+}

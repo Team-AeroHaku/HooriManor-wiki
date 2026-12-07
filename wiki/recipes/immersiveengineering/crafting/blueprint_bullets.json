@@ -1,0 +1,31 @@
+{
+  "key": {
+    "c": {
+      "item": "immersiveengineering:empty_casing"
+    },
+    "d": {
+      "tag": "c:dyes/blue"
+    },
+    "g": {
+      "tag": "c:gunpowders"
+    },
+    "p": {
+      "tag": "c:paper"
+    }
+  },
+  "pattern": [
+    "gcg",
+    "ddd",
+    "ppp"
+  ],
+  "result": {
+    "id": "immersiveengineering:blueprint",
+    "count": 1,
+    "components": {
+      "immersiveengineering:blueprint": "bullet"
+    }
+  },
+  "show_notification": false,
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

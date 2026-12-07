@@ -1,0 +1,22 @@
+{
+  "results": [
+    {
+      "id": "immersiveengineering:insulating_glass",
+      "count": 2
+    }
+  ],
+  "time": 100,
+  "energy": 51200,
+  "input": {
+    "basePredicate": {
+      "tag": "c:glass_blocks"
+    },
+    "count": 2
+  },
+  "additives": [
+    {
+      "tag": "c:dusts/iron"
+    }
+  ],
+  "type": "immersiveengineering:arc_furnace"
+}

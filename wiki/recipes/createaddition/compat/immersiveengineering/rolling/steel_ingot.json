@@ -1,0 +1,14 @@
+{
+  "ingredients": [
+    {
+      "tag": "c:ingots/steel"
+    }
+  ],
+  "results": [
+    {
+      "id": "immersiveengineering:stick_steel",
+      "count": 2
+    }
+  ],
+  "type": "createaddition:rolling"
+}

@@ -1,0 +1,19 @@
+{
+  "results": [
+    {
+      "id": "immersiveengineering:duroplast",
+      "count": 4
+    },
+    {
+      "id": "immersiveengineering:mold_packing_4"
+    }
+  ],
+  "input": {
+    "item": "immersiveengineering:mold_packing_4"
+  },
+  "fluid": {
+    "tag": "c:phenolic_resin",
+    "amount": 4000
+  },
+  "type": "immersiveengineering:bottling_machine"
+}

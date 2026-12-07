@@ -1,0 +1,33 @@
+{
+  "materials": [
+    {
+      "ingredient": {
+        "item": "minecraft:iron_ingot"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:string"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:white_dye"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:slime_ball"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "id": "refurbished_furniture:white_trampoline",
+    "count": 1
+  },
+  "type": "refurbished_furniture:workbench_constructing"
+}

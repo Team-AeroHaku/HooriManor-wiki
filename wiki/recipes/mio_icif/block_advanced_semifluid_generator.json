@@ -1,0 +1,31 @@
+{
+  "key": {
+    "S": {
+      "tag": "c:casings/titanium"
+    },
+    "C": {
+      "tag": "c:circuits/elite"
+    },
+    "E": {
+      "tag": "c:circuits/elite"
+    },
+    "M": {
+      "item": "mio_icif:generator/block_semifluid_generator",
+      "type": "mio_icif:electric"
+    },
+    "P": {
+      "item": "mio_icif:upgrade/fluid_pulling_upgrade"
+    }
+  },
+  "pattern": [
+    "SPS",
+    "MEM",
+    "SCS"
+  ],
+  "result": {
+    "id": "mio_icif:generator/block_advanced_semifluid_generator",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

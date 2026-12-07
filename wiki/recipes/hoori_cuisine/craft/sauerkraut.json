@@ -1,0 +1,19 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "hoori_cuisine:sauerkraut",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "farmersdelight:cabbage"
+    },
+    {
+      "item": "butchery:salt"
+    },
+    {
+      "item": "butchery:salt"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

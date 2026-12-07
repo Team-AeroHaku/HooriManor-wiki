@@ -1,0 +1,14 @@
+{
+  "ingredients": [
+    {
+      "tag": "c:ingots/aluminum"
+    }
+  ],
+  "results": [
+    {
+      "id": "immersiveengineering:stick_aluminum",
+      "count": 2
+    }
+  ],
+  "type": "createaddition:rolling"
+}

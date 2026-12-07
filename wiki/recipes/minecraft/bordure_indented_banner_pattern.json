@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "minecraft:bordure_indented_banner_pattern",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:paper"
+    },
+    {
+      "item": "minecraft:vine"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

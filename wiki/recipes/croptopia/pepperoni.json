@@ -1,0 +1,22 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:pepperoni",
+    "count": 4
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:beef"
+    },
+    {
+      "item": "minecraft:porkchop"
+    },
+    {
+      "tag": "c:paprika"
+    },
+    {
+      "tag": "c:chile_peppers"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

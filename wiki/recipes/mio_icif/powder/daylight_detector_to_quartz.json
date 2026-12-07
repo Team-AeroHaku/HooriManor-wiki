@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "item": "minecraft:daylight_detector"
+  },
+  "result": {
+    "id": "minecraft:quartz",
+    "count": 3
+  },
+  "type": "mio_icif:powder"
+}

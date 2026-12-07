@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "item": "minecraft:iron_block"
+  },
+  "result": {
+    "id": "mio_icif:resource/item_iron_dust",
+    "count": 9
+  },
+  "type": "mio_icif:powder"
+}

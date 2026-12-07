@@ -1,0 +1,14 @@
+{
+  "result": {
+    "id": "butchery:cooked_ham",
+    "count": 1
+  },
+  "experience": 0.5,
+  "cookingtime": 100,
+  "group": "pork",
+  "category": "misc",
+  "ingredient": {
+    "item": "butchery:raw_ham"
+  },
+  "type": "minecraft:smoking"
+}

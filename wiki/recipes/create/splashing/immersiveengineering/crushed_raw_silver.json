@@ -1,0 +1,14 @@
+{
+  "ingredients": [
+    {
+      "item": "create:crushed_raw_silver"
+    }
+  ],
+  "results": [
+    {
+      "id": "immersiveengineering:nugget_silver",
+      "count": 9
+    }
+  ],
+  "type": "create:splashing"
+}

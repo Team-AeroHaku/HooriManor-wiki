@@ -1,0 +1,23 @@
+{
+  "copyNBT": [
+    0
+  ],
+  "key": {
+    "c": {
+      "item": "immersiveengineering:empty_shell"
+    },
+    "f": {
+      "item": "minecraft:firework_rocket"
+    }
+  },
+  "pattern": [
+    "f",
+    "c"
+  ],
+  "result": {
+    "id": "immersiveengineering:bullet_firework",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "immersiveengineering:turn_and_copy"
+}

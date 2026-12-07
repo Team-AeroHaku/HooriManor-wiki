@@ -1,0 +1,19 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:crema",
+    "count": 4
+  },
+  "ingredients": [
+    {
+      "tag": "c:milks"
+    },
+    {
+      "tag": "c:limes"
+    },
+    {
+      "tag": "c:salts"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

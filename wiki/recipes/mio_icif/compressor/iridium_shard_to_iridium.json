@@ -1,0 +1,13 @@
+{
+  "processingtime": 500,
+  "energypertick": 25,
+  "count": 9,
+  "ingredient": {
+    "item": "mio_icif:resource/item_shard_iridium"
+  },
+  "result": {
+    "id": "mio_icif:resource/item_iridium",
+    "count": 1
+  },
+  "type": "mio_icif:compressor"
+}

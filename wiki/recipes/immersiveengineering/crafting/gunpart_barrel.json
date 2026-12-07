@@ -1,0 +1,24 @@
+{
+  "key": {
+    "h": {
+      "tag": "immersiveengineering:tools/hammers"
+    },
+    "i": {
+      "tag": "c:ingots/steel"
+    },
+    "s": {
+      "tag": "c:rods/steel"
+    }
+  },
+  "pattern": [
+    "  h",
+    " s ",
+    "i  "
+  ],
+  "result": {
+    "id": "immersiveengineering:gunpart_barrel",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

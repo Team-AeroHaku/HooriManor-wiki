@@ -1,0 +1,30 @@
+{
+  "result": {
+    "basePredicate": {
+      "item": "minecraft:quartz"
+    },
+    "count": 3
+  },
+  "input": {
+    "tag": "c:ores/quartz"
+  },
+  "energy": 6000,
+  "secondaries": [
+    {
+      "output": {
+        "tag": "c:dusts/sulfur"
+      },
+      "chance": 0.25,
+      "conditions": [
+        {
+          "value": {
+            "tag": "c:dusts/sulfur",
+            "type": "neoforge:tag_empty"
+          },
+          "type": "neoforge:not"
+        }
+      ]
+    }
+  ],
+  "type": "immersiveengineering:crusher"
+}

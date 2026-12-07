@@ -1,0 +1,14 @@
+{
+  "result": {
+    "id": "butchery:cooked_camel_meat",
+    "count": 1
+  },
+  "experience": 1.0,
+  "cookingtime": 200,
+  "group": "camel",
+  "category": "misc",
+  "ingredient": {
+    "item": "butchery:raw_camel_meat"
+  },
+  "type": "minecraft:campfire_cooking"
+}

@@ -1,0 +1,10 @@
+{
+  "result": {
+    "tag": "c:dusts/aluminum"
+  },
+  "input": {
+    "tag": "c:ingots/aluminum"
+  },
+  "energy": 3000,
+  "type": "immersiveengineering:crusher"
+}

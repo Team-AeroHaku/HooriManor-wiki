@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "mio_icif:resource/item_titanium_dust_small",
+    "count": 9
+  },
+  "ingredients": [
+    {
+      "tag": "c:dusts/titanium"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

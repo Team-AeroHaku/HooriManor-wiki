@@ -1,0 +1,13 @@
+{
+  "processingtime": 400,
+  "energypertick": 20,
+  "count": 9,
+  "ingredient": {
+    "tag": "c:plates/steel"
+  },
+  "result": {
+    "id": "mio_icif:resource/item_adviron_denseplate",
+    "count": 1
+  },
+  "type": "mio_icif:compressor"
+}

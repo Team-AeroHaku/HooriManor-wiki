@@ -1,0 +1,13 @@
+{
+  "ingredients": [
+    {
+      "item": "minecraft:stone_brick_wall"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:end_stone_brick_wall"
+    }
+  ],
+  "type": "create_dragons_plus:ending"
+}

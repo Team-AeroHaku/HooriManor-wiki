@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "tag": "c:ores/iron"
+  },
+  "result": {
+    "id": "mio_icif:resource/item_iron_ore_crushed",
+    "count": 2
+  },
+  "type": "mio_icif:powder"
+}

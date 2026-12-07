@@ -1,0 +1,15 @@
+{
+  "category": "bannerpatterns",
+  "result": {
+    "id": "immersiveengineering:bannerpattern_wirecutter"
+  },
+  "inputs": [
+    {
+      "tag": "c:paper"
+    },
+    {
+      "item": "immersiveengineering:wirecutter"
+    }
+  ],
+  "type": "immersiveengineering:blueprint"
+}

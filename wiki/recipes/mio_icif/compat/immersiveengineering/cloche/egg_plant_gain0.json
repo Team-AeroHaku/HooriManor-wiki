@@ -1,0 +1,21 @@
+{
+  "results": [
+    {
+      "id": "minecraft:egg"
+    }
+  ],
+  "input": {
+    "plant": "mio_icif:egg_plant",
+    "max_gain": 7,
+    "type": "mio_icif:crop_seed"
+  },
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 1440,
+  "render": {
+    "block": "minecraft:sweet_berry_bush",
+    "type": "immersiveengineering:generic"
+  },
+  "type": "immersiveengineering:cloche"
+}

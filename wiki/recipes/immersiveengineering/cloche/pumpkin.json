@@ -1,0 +1,21 @@
+{
+  "results": [
+    {
+      "id": "minecraft:pumpkin"
+    }
+  ],
+  "input": {
+    "item": "minecraft:pumpkin_seeds"
+  },
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 800,
+  "render": {
+    "crop": "minecraft:pumpkin",
+    "stem": "minecraft:pumpkin_stem",
+    "attachedStem": "minecraft:attached_pumpkin_stem",
+    "type": "immersiveengineering:stem"
+  },
+  "type": "immersiveengineering:cloche"
+}

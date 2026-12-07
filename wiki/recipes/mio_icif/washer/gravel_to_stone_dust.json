@@ -1,0 +1,11 @@
+{
+  "wateramount": 1000,
+  "primaryResult": {
+    "id": "mio_icif:resource/item_stone_dust",
+    "count": 1
+  },
+  "ingredient": {
+    "item": "minecraft:gravel"
+  },
+  "type": "mio_icif:washer"
+}

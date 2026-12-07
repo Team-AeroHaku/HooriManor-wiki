@@ -1,0 +1,12 @@
+{
+  "generatorID": "immersiveengineering:arc_recycling_list",
+  "type": "immersiveengineering:generated_list",
+  "flexwiki_runtime": {
+    "kind": "ie_generated_list",
+    "total_children": 229,
+    "child_count": 229,
+    "partial": false,
+    "per_parent_limit": 2048,
+    "total_limit": 4096
+  }
+}

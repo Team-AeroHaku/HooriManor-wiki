@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:hops_seed",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:hops"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

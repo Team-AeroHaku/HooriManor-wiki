@@ -1,0 +1,15 @@
+{
+  "results": [
+    {
+      "id": "minecraft:cyan_concrete"
+    }
+  ],
+  "input": {
+    "item": "minecraft:cyan_concrete_powder"
+  },
+  "fluid": {
+    "tag": "minecraft:water",
+    "amount": 125
+  },
+  "type": "immersiveengineering:bottling_machine"
+}

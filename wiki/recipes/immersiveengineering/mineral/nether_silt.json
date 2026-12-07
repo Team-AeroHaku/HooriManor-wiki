@@ -1,0 +1,51 @@
+{
+  "ores": [
+    {
+      "output": {
+        "id": "minecraft:soul_soil"
+      },
+      "chance": 0.5
+    },
+    {
+      "output": {
+        "id": "minecraft:soul_sand"
+      },
+      "chance": 0.3
+    },
+    {
+      "output": {
+        "id": "minecraft:gravel"
+      },
+      "chance": 0.2
+    }
+  ],
+  "spoils": [
+    {
+      "output": {
+        "id": "minecraft:netherrack"
+      },
+      "chance": 0.5
+    },
+    {
+      "output": {
+        "id": "minecraft:basalt"
+      },
+      "chance": 0.3
+    },
+    {
+      "output": {
+        "id": "minecraft:gravel"
+      },
+      "chance": 0.2
+    }
+  ],
+  "weight": 15,
+  "fail_chance": 0.05,
+  "biome_predicates": [
+    [
+      "minecraft:is_nether"
+    ]
+  ],
+  "sample_background": "minecraft:soul_soil",
+  "type": "immersiveengineering:mineral_mix"
+}

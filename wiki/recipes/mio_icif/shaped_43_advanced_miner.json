@@ -1,0 +1,33 @@
+{
+  "key": {
+    "A": {
+      "item": "mio_icif:producer/block_machine_hull_advanced"
+    },
+    "B": {
+      "item": "mio_icif:producer/block_miner_elc",
+      "type": "mio_icif:electric"
+    },
+    "C": {
+      "tag": "c:plates/alloy"
+    },
+    "T": {
+      "item": "mio_icif:producer/block_teleporter_elc",
+      "type": "mio_icif:electric"
+    },
+    "M": {
+      "item": "mio_icif:wiring/block_mfe",
+      "type": "mio_icif:electric"
+    }
+  },
+  "pattern": [
+    "CBC",
+    "MAT",
+    "CBC"
+  ],
+  "result": {
+    "id": "mio_icif:producer/block_advanced_miner_elc",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,16 @@
+{
+  "ingredients": [
+    {
+      "type": "neoforge:tag",
+      "tag": "c:phenolic_resin",
+      "amount": 250
+    }
+  ],
+  "results": [
+    {
+      "id": "immersiveengineering:plate_duroplast"
+    }
+  ],
+  "mold": "createdieselgenerators:bar",
+  "type": "createdieselgenerators:casting"
+}

@@ -1,0 +1,26 @@
+{
+  "key": {
+    "C": {
+      "item": "mio_icif:wiring/cable/block_cable"
+    },
+    "T": {
+      "tag": "c:casings/bronze"
+    },
+    "S": {
+      "tag": "c:dusts/sulfur"
+    },
+    "L": {
+      "tag": "c:dusts/lead"
+    }
+  },
+  "pattern": [
+    "CTC",
+    "TST",
+    "TLT"
+  ],
+  "result": {
+    "id": "mio_icif:normal/item_advbat_lev0",
+    "count": 1
+  },
+  "type": "mio_icif:charge_carrying"
+}

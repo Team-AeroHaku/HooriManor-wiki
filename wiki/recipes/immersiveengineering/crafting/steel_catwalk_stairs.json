@@ -1,0 +1,21 @@
+{
+  "key": {
+    "r": {
+      "tag": "c:rods/steel"
+    },
+    "s": {
+      "tag": "immersiveengineering:scaffolding_slabs/steel"
+    }
+  },
+  "pattern": [
+    "s  ",
+    "rs ",
+    " rs"
+  ],
+  "result": {
+    "id": "immersiveengineering:steel_catwalk_stairs",
+    "count": 4
+  },
+  "category": "misc",
+  "type": "immersiveengineering:shaped_fluid"
+}

@@ -1,0 +1,21 @@
+{
+  "key": {
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "D": {
+      "tag": "c:dusts/diamond"
+    }
+  },
+  "pattern": [
+    "RDR",
+    "DRD",
+    "RDR"
+  ],
+  "result": {
+    "id": "mio_icif:resource/item_energium_dust",
+    "count": 9
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

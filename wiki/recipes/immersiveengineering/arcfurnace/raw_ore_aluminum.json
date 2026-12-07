@@ -1,0 +1,22 @@
+{
+  "results": [
+    {
+      "tag": "c:ingots/aluminum"
+    }
+  ],
+  "secondaries": [
+    {
+      "output": {
+        "tag": "c:ingots/aluminum"
+      },
+      "chance": 0.5
+    }
+  ],
+  "time": 100,
+  "energy": 25600,
+  "input": {
+    "tag": "c:raw_materials/aluminum"
+  },
+  "additives": [],
+  "type": "immersiveengineering:arc_furnace"
+}

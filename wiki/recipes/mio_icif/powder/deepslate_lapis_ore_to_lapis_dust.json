@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "item": "minecraft:deepslate_lapis_ore"
+  },
+  "result": {
+    "id": "mio_icif:resource/item_lapi_dust",
+    "count": 2
+  },
+  "type": "mio_icif:powder"
+}

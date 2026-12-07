@@ -1,0 +1,20 @@
+{
+  "result": {
+    "id": "immersiveengineering:herbicide",
+    "amount": 500
+  },
+  "fluid": {
+    "tag": "c:ethanol",
+    "amount": 500
+  },
+  "inputs": [
+    {
+      "tag": "c:dusts/sulfur"
+    },
+    {
+      "tag": "c:dusts/copper"
+    }
+  ],
+  "energy": 3200,
+  "type": "immersiveengineering:mixer"
+}

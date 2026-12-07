@@ -1,0 +1,19 @@
+{
+  "result_fluid": {
+    "id": "mio_icif:coolant",
+    "amount": 1000
+  },
+  "result_cell": {
+    "id": "mio_icif:cell/item_cell_coolant",
+    "count": 1
+  },
+  "input_fluid": {
+    "id": "minecraft:water",
+    "amount": 1000
+  },
+  "material": {
+    "tag": "c:dusts/lapis"
+  },
+  "material_count": 8,
+  "type": "mio_icif:mix"
+}

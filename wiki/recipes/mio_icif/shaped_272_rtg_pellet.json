@@ -1,0 +1,21 @@
+{
+  "key": {
+    "D": {
+      "tag": "c:dense_plates/iron"
+    },
+    "P": {
+      "item": "mio_icif:resource/item_plutonium"
+    }
+  },
+  "pattern": [
+    "DPD",
+    "DPD",
+    "DPD"
+  ],
+  "result": {
+    "id": "mio_icif:resource/item_rtg_pellet",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

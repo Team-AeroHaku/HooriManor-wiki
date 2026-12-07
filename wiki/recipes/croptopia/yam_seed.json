@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:yam_seed",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:yams"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

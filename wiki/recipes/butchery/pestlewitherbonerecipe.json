@@ -1,0 +1,12 @@
+{
+  "output": {
+    "id": "butchery:wither_bone_meal",
+    "count": 2
+  },
+  "ingredients": [
+    {
+      "item": "butchery:wither_bone"
+    }
+  ],
+  "type": "butchery:pestleandmortarrecipetype"
+}

@@ -1,0 +1,24 @@
+{
+  "key": {
+    "P": {
+      "tag": "minecraft:planks"
+    },
+    "C": {
+      "item": "mio_icif:wiring/cable/block_tin_cable_1"
+    },
+    "c": {
+      "item": "mio_icif:resource/item_coil"
+    }
+  },
+  "pattern": [
+    "PCP",
+    "PcP",
+    "PCP"
+  ],
+  "result": {
+    "id": "mio_icif:wiring/transformer_lv_mv",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

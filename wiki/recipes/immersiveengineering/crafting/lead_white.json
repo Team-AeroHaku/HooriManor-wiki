@@ -1,0 +1,27 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "minecraft:white_dye",
+    "count": 16
+  },
+  "ingredients": [
+    {
+      "tag": "c:ethanol",
+      "amount": 1000,
+      "type": "immersiveengineering:fluid_stack"
+    },
+    {
+      "item": "minecraft:rotten_flesh"
+    },
+    {
+      "item": "minecraft:rotten_flesh"
+    },
+    {
+      "item": "minecraft:rotten_flesh"
+    },
+    {
+      "tag": "c:dusts/lead"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

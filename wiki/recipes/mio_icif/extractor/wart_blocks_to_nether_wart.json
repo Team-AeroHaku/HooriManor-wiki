@@ -1,0 +1,12 @@
+{
+  "result": {
+    "id": "minecraft:nether_wart",
+    "count": 9
+  },
+  "processingtime": 100,
+  "energypertick": 10,
+  "ingredient": {
+    "tag": "minecraft:wart_blocks"
+  },
+  "type": "mio_icif:extractor"
+}

@@ -1,0 +1,32 @@
+{
+  "key": {
+    "P": {
+      "tag": "c:plates/iridium"
+    },
+    "R": {
+      "item": "minecraft:comparator"
+    },
+    "C": {
+      "tag": "c:circuits/elite"
+    },
+    "X": {
+      "item": "mio_icif:normal/item_lapotron_crystal_lev0",
+      "type": "mio_icif:electric"
+    },
+    "E": {
+      "item": "mio_icif:normal/item_crystal_lev0",
+      "type": "mio_icif:electric"
+    }
+  },
+  "pattern": [
+    "PRP",
+    "CXC",
+    "PEP"
+  ],
+  "result": {
+    "id": "mio_icif:module/item_module_compute_core",
+    "count": 1
+  },
+  "category": "equipment",
+  "type": "minecraft:crafting_shaped"
+}

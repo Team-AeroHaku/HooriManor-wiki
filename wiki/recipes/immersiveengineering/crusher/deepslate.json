@@ -1,0 +1,10 @@
+{
+  "result": {
+    "id": "minecraft:cobbled_deepslate"
+  },
+  "input": {
+    "item": "minecraft:deepslate"
+  },
+  "energy": 2000,
+  "type": "immersiveengineering:crusher"
+}

@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "mio_icif:resource/item_raw_niobium_ore",
+    "count": 9
+  },
+  "ingredients": [
+    {
+      "tag": "c:storage_blocks/raw_niobium"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

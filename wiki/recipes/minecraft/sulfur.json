@@ -1,0 +1,17 @@
+{
+  "key": {
+    "S": {
+      "item": "minecraft:sulfur_spike"
+    }
+  },
+  "pattern": [
+    "SS",
+    "SS"
+  ],
+  "result": {
+    "id": "minecraft:sulfur",
+    "count": 1
+  },
+  "category": "building",
+  "type": "minecraft:crafting_shaped"
+}

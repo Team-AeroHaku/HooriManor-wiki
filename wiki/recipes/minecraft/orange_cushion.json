@@ -1,0 +1,17 @@
+{
+  "key": {
+    "#": {
+      "item": "minecraft:orange_wool_slab"
+    }
+  },
+  "pattern": [
+    "###"
+  ],
+  "result": {
+    "id": "minecraft:orange_cushion",
+    "count": 1
+  },
+  "group": "cushion",
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

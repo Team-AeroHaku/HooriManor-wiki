@@ -1,0 +1,13 @@
+{
+  "ingredients": [
+    {
+      "item": "minecraft:tuff"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:polished_tuff"
+    }
+  ],
+  "type": "create:sandpaper_polishing"
+}

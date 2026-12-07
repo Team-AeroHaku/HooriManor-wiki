@@ -1,0 +1,10 @@
+{
+  "result": {
+    "id": "minecraft:cobblestone"
+  },
+  "input": {
+    "item": "minecraft:stone"
+  },
+  "energy": 1600,
+  "type": "immersiveengineering:crusher"
+}

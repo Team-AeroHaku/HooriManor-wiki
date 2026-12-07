@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "immersiveengineering:plate_aluminum",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:ingots/aluminum"
+    },
+    {
+      "item": "immersiveengineering:hammer"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

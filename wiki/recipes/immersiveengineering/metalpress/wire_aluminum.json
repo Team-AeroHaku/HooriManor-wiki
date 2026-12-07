@@ -1,0 +1,14 @@
+{
+  "result": {
+    "basePredicate": {
+      "tag": "c:wires/aluminum"
+    },
+    "count": 2
+  },
+  "input": {
+    "tag": "c:ingots/aluminum"
+  },
+  "mold": "immersiveengineering:mold_wire",
+  "energy": 2400,
+  "type": "immersiveengineering:metal_press"
+}

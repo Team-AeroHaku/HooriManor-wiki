@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "item": "mio_icif:resource/item_coal_ball"
+  },
+  "result": {
+    "id": "mio_icif:resource/item_zip_coal_block",
+    "count": 1
+  },
+  "type": "mio_icif:compressor"
+}

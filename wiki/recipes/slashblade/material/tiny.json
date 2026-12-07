@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "slashblade:proudsoul_tiny",
+    "count": 4
+  },
+  "ingredients": [
+    {
+      "item": "slashblade:proudsoul"
+    }
+  ],
+  "type": "slashblade:proudsoul"
+}

@@ -1,0 +1,30 @@
+{
+  "key": {
+    "B": {
+      "item": "minecraft:stonecutter"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "P": {
+      "tag": "minecraft:planks"
+    },
+    "R": {
+      "item": "minecraft:redstone_block"
+    },
+    "S": {
+      "tag": "minecraft:wooden_slabs"
+    }
+  },
+  "pattern": [
+    "SBS",
+    "PRP",
+    "PIP"
+  ],
+  "result": {
+    "id": "refurbished_furniture:workbench",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

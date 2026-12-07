@@ -1,0 +1,22 @@
+{
+  "key": {
+    "a": {
+      "item": "butchery:dragon_scale"
+    },
+    "b": {
+      "item": "minecraft:netherite_ingot"
+    }
+  },
+  "pattern": [
+    "aaa",
+    "abb",
+    "bb "
+  ],
+  "result": {
+    "id": "butchery:dragon_scale_ingot",
+    "count": 1
+  },
+  "group": "dragon",
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

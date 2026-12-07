@@ -1,0 +1,24 @@
+{
+  "key": {
+    "F": {
+      "item": "mio_icif:normal/item_field_generator"
+    },
+    "G": {
+      "item": "mio_icif:normal/item_super_lapotron_crystal",
+      "type": "mio_icif:electric"
+    },
+    "S": {
+      "tag": "c:circuits/ultimate"
+    }
+  },
+  "pattern": [
+    "FGF",
+    "GSG",
+    "FGF"
+  ],
+  "result": {
+    "id": "mio_icif:normal/item_charging_super_lapotron_crystal",
+    "count": 1
+  },
+  "type": "mio_icif:charge_carrying"
+}

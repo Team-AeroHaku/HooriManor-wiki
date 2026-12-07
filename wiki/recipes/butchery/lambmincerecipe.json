@@ -1,0 +1,24 @@
+{
+  "output": {
+    "id": "butchery:raw_lamb_mince",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "butchery:raw_mutton"
+    },
+    {
+      "tag": "butchery:jei_empty_tag"
+    },
+    {
+      "tag": "butchery:jei_empty_tag"
+    },
+    {
+      "tag": "butchery:jei_empty_tag"
+    },
+    {
+      "tag": "butchery:jei_empty_tag"
+    }
+  ],
+  "type": "butchery:meatgrinderjei"
+}

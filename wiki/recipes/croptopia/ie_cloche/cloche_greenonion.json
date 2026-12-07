@@ -1,0 +1,22 @@
+{
+  "results": [
+    {
+      "id": "croptopia:greenonion"
+    },
+    {
+      "id": "croptopia:greenonion_seed"
+    }
+  ],
+  "input": {
+    "item": "croptopia:greenonion_seed"
+  },
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 640,
+  "render": {
+    "block": "croptopia:greenonion_crop",
+    "type": "immersiveengineering:crop"
+  },
+  "type": "immersiveengineering:cloche"
+}

@@ -1,0 +1,18 @@
+{
+  "key": {
+    "p": {
+      "tag": "c:plates/aluminum"
+    }
+  },
+  "pattern": [
+    " p ",
+    "p p",
+    " p "
+  ],
+  "result": {
+    "id": "immersiveengineering:sheetmetal_aluminum",
+    "count": 4
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,32 @@
+{
+  "key": {
+    "N": {
+      "tag": "c:plates/niobium_titanium"
+    },
+    "P": {
+      "item": "minecraft:glowstone"
+    },
+    "C": {
+      "tag": "c:circuits/elite"
+    },
+    "M": {
+      "item": "mio_icif:oilrig/block_oil_rig_base",
+      "type": "mio_icif:electric"
+    },
+    "B": {
+      "item": "mio_icif:normal/item_advchargebat_lev0",
+      "type": "mio_icif:electric"
+    }
+  },
+  "pattern": [
+    "NPN",
+    "MCM",
+    "NBN"
+  ],
+  "result": {
+    "id": "mio_icif:oilrig/block_oil_rig_panel",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

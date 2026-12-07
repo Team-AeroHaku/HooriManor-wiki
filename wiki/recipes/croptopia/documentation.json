@@ -1,0 +1,22 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:guide",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:crops"
+    },
+    {
+      "tag": "c:crops"
+    },
+    {
+      "tag": "c:crops"
+    },
+    {
+      "item": "minecraft:book"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "immersiveengineering:plate_steel",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:ingots/steel"
+    },
+    {
+      "item": "immersiveengineering:hammer"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

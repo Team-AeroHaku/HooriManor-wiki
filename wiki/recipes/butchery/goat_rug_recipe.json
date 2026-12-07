@@ -1,0 +1,21 @@
+{
+  "key": {
+    "a": {
+      "item": "butchery:goat_skin"
+    },
+    "b": {
+      "item": "butchery:goat_head"
+    }
+  },
+  "pattern": [
+    "aba",
+    "aaa",
+    " a "
+  ],
+  "result": {
+    "id": "butchery:goat_rug",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

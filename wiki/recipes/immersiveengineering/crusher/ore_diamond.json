@@ -1,0 +1,13 @@
+{
+  "result": {
+    "basePredicate": {
+      "item": "minecraft:diamond"
+    },
+    "count": 2
+  },
+  "input": {
+    "tag": "c:ores/diamond"
+  },
+  "energy": 6000,
+  "type": "immersiveengineering:crusher"
+}

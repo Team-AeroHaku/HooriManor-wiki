@@ -1,0 +1,23 @@
+{
+  "key": {
+    "h": {
+      "tag": "c:fiber_hemp"
+    },
+    "r": {
+      "tag": "c:rods/iron"
+    },
+    "t": {
+      "tag": "immersiveengineering:treated_wood"
+    }
+  },
+  "pattern": [
+    "rht",
+    "rt "
+  ],
+  "result": {
+    "id": "immersiveengineering:toolupgrade_buzzsaw_spareblades",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

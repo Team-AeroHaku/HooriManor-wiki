@@ -1,0 +1,24 @@
+{
+  "key": {
+    "P": {
+      "tag": "minecraft:planks"
+    },
+    "C": {
+      "tag": "c:chests"
+    },
+    "T": {
+      "tag": "minecraft:trapdoors"
+    }
+  },
+  "pattern": [
+    "PPP",
+    "TCT",
+    "PTP"
+  ],
+  "result": {
+    "id": "toms_storage:inventory_proxy",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

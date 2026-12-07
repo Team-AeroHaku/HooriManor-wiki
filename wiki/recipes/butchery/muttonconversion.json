@@ -1,0 +1,16 @@
+{
+  "key": {
+    "a": {
+      "tag": "butchery:raw_mutton"
+    }
+  },
+  "pattern": [
+    "a"
+  ],
+  "result": {
+    "id": "minecraft:mutton",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

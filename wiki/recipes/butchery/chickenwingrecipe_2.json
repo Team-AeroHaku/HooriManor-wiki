@@ -1,0 +1,14 @@
+{
+  "result": {
+    "id": "butchery:cooked_chicken_wing",
+    "count": 1
+  },
+  "experience": 1.0,
+  "cookingtime": 75,
+  "group": "chicken",
+  "category": "misc",
+  "ingredient": {
+    "item": "butchery:raw_chicken_wing"
+  },
+  "type": "minecraft:smoking"
+}

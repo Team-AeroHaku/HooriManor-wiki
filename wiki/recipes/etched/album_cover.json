@@ -1,0 +1,21 @@
+{
+  "key": {
+    "M": {
+      "item": "etched:music_label"
+    },
+    "P": {
+      "tag": "c:paper"
+    }
+  },
+  "pattern": [
+    "PPP",
+    "PMP",
+    "PPP"
+  ],
+  "result": {
+    "id": "etched:album_cover",
+    "count": 1
+  },
+  "category": "equipment",
+  "type": "minecraft:crafting_shaped"
+}

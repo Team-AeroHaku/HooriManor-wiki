@@ -1,0 +1,30 @@
+{
+  "result": {
+    "basePredicate": {
+      "tag": "c:dusts/iron"
+    },
+    "count": 2
+  },
+  "input": {
+    "tag": "c:ores/iron"
+  },
+  "energy": 6000,
+  "secondaries": [
+    {
+      "output": {
+        "tag": "c:dusts/nickel"
+      },
+      "chance": 0.1,
+      "conditions": [
+        {
+          "value": {
+            "tag": "c:dusts/nickel",
+            "type": "neoforge:tag_empty"
+          },
+          "type": "neoforge:not"
+        }
+      ]
+    }
+  ],
+  "type": "immersiveengineering:crusher"
+}

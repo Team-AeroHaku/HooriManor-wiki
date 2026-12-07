@@ -1,0 +1,15 @@
+{
+  "category": "warning_sign",
+  "result": {
+    "id": "immersiveengineering:warning_sign_arrow_double_right"
+  },
+  "inputs": [
+    {
+      "tag": "c:plates"
+    },
+    {
+      "tag": "c:dyes/yellow"
+    }
+  ],
+  "type": "immersiveengineering:blueprint"
+}

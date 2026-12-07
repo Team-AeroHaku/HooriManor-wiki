@@ -1,0 +1,23 @@
+{
+  "key": {
+    "c": {
+      "item": "immersiveengineering:component_iron"
+    },
+    "p": {
+      "item": "immersiveengineering:fluid_pipe"
+    },
+    "t": {
+      "item": "immersiveengineering:toolupgrade_drill_capacity"
+    }
+  },
+  "pattern": [
+    " p ",
+    "tct"
+  ],
+  "result": {
+    "id": "immersiveengineering:toolupgrade_chemthrower_multitank",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

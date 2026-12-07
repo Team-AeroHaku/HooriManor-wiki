@@ -1,0 +1,44 @@
+{
+  "results": [
+    {
+      "id": "mio_icif:resource/item_alloy_ingot",
+      "count": 2
+    },
+    {
+      "id": "mio_icif:resource/item_iridium_ingot",
+      "count": 4
+    }
+  ],
+  "time": 100,
+  "energy": 51200,
+  "input": {
+    "item": "mio_icif:armor/item_armor_quantum_chestplate"
+  },
+  "additives": [],
+  "specialRecipeType": "recycling",
+  "type": "immersiveengineering:arc_furnace",
+  "flexwiki_runtime": {
+    "kind": "ie_arc_recycling",
+    "parent_recipe": "immersiveengineering:arc_recycling_list",
+    "native_recipe_id": "immersiveengineering:arc_recycling_list225",
+    "output_basis": "undamaged_input",
+    "damage_scaled": true,
+    "fractional_outputs": [
+      {
+        "item": {
+          "id": "mio_icif:resource/item_alloy_ingot",
+          "count": 1
+        },
+        "amount": 2.0
+      },
+      {
+        "item": {
+          "id": "mio_icif:resource/item_iridium_ingot",
+          "count": 1
+        },
+        "amount": 4.0
+      }
+    ],
+    "fractional_total": 2
+  }
+}

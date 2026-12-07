@@ -1,0 +1,26 @@
+{
+  "key": {
+    "G": {
+      "item": "mio_icif:generator/block_geo_generator",
+      "type": "mio_icif:electric"
+    },
+    "C": {
+      "fluid": "minecraft:empty",
+      "type": "mio_icif:fluid_cell"
+    },
+    "I": {
+      "tag": "c:casings/iron"
+    }
+  },
+  "pattern": [
+    "ICI",
+    "CGC",
+    "ICI"
+  ],
+  "result": {
+    "id": "mio_icif:generator/block_semifluid_generator",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

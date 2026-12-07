@@ -1,0 +1,13 @@
+{
+  "ingredients": [
+    {
+      "item": "minecraft:waxed_oxidized_copper_bulb"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:oxidized_copper_bulb"
+    }
+  ],
+  "type": "create:sandpaper_polishing"
+}

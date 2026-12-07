@@ -1,0 +1,17 @@
+{
+  "group": "harness_dye",
+  "category": "building",
+  "result": {
+    "id": "minecraft:purple_harness",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:purple_dye"
+    },
+    {
+      "tag": "minecraft:harnesses"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

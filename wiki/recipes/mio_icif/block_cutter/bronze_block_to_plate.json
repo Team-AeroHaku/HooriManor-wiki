@@ -1,0 +1,11 @@
+{
+  "hardness": 5,
+  "ingredient": {
+    "item": "mio_icif:block_bronze"
+  },
+  "result": {
+    "id": "mio_icif:resource/item_bronze_plate",
+    "count": 9
+  },
+  "type": "mio_icif:block_cutter"
+}

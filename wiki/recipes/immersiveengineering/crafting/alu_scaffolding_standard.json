@@ -1,0 +1,21 @@
+{
+  "key": {
+    "i": {
+      "tag": "c:ingots/aluminum"
+    },
+    "s": {
+      "tag": "c:rods/aluminum"
+    }
+  },
+  "pattern": [
+    "iii",
+    " s ",
+    "s s"
+  ],
+  "result": {
+    "id": "immersiveengineering:alu_scaffolding_standard",
+    "count": 6
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

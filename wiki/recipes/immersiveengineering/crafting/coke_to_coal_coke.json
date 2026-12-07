@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "immersiveengineering:coal_coke",
+    "count": 9
+  },
+  "ingredients": [
+    {
+      "item": "immersiveengineering:coke"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

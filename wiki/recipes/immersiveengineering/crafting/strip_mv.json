@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "immersiveengineering:wirecoil_electrum",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "immersiveengineering:wirecoil_electrum_ins"
+    },
+    {
+      "item": "immersiveengineering:wirecutter"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

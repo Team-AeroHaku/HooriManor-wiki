@@ -1,0 +1,20 @@
+{
+  "results": [
+    {
+      "id": "farmersdelight:tomato",
+      "count": 2
+    }
+  ],
+  "input": {
+    "item": "farmersdelight:tomato_seeds"
+  },
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 800,
+  "render": {
+    "block": "farmersdelight:tomatoes",
+    "type": "immersiveengineering:crop"
+  },
+  "type": "immersiveengineering:cloche"
+}

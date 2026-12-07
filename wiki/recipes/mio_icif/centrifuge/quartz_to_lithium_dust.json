@@ -1,0 +1,11 @@
+{
+  "minheat": 500,
+  "primaryResult": {
+    "id": "mio_icif:resource/item_lithium_dust_small",
+    "count": 1
+  },
+  "ingredient": {
+    "item": "minecraft:quartz"
+  },
+  "type": "mio_icif:centrifuge"
+}

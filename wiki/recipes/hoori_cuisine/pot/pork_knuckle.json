@@ -1,0 +1,24 @@
+{
+  "result": {
+    "id": "hoori_cuisine:pork_knuckle",
+    "count": 1
+  },
+  "experience": 0.35,
+  "cookingtime": 400,
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    {
+      "item": "butchery:raw_pork_leg"
+    },
+    {
+      "item": "mio_icif:normal/item_beer"
+    },
+    {
+      "item": "butchery:salt"
+    },
+    {
+      "item": "farmersdelight:cabbage"
+    }
+  ],
+  "type": "farmersdelight:cooking"
+}

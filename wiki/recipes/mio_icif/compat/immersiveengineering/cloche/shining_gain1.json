@@ -1,0 +1,28 @@
+{
+  "results": [
+    {
+      "id": "mio_icif:resource/item_silver_dust_small",
+      "count": 3
+    }
+  ],
+  "input": {
+    "plant": "mio_icif:shining",
+    "min_gain": 8,
+    "max_gain": 15,
+    "type": "mio_icif:crop_seed"
+  },
+  "soil": [
+    {
+      "tag": "c:ores/silver"
+    },
+    {
+      "tag": "c:storage_blocks/silver"
+    }
+  ],
+  "time": 1440,
+  "render": {
+    "block": "minecraft:fern",
+    "type": "immersiveengineering:generic"
+  },
+  "type": "immersiveengineering:cloche"
+}

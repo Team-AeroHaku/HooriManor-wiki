@@ -1,0 +1,51 @@
+{
+  "ores": [
+    {
+      "output": {
+        "id": "minecraft:magma_block"
+      },
+      "chance": 0.5
+    },
+    {
+      "output": {
+        "id": "minecraft:smooth_basalt"
+      },
+      "chance": 0.3
+    },
+    {
+      "output": {
+        "id": "minecraft:obsidian"
+      },
+      "chance": 0.2
+    }
+  ],
+  "spoils": [
+    {
+      "output": {
+        "id": "minecraft:netherrack"
+      },
+      "chance": 0.5
+    },
+    {
+      "output": {
+        "id": "minecraft:basalt"
+      },
+      "chance": 0.3
+    },
+    {
+      "output": {
+        "id": "minecraft:gravel"
+      },
+      "chance": 0.2
+    }
+  ],
+  "weight": 15,
+  "fail_chance": 0.05,
+  "biome_predicates": [
+    [
+      "minecraft:is_nether"
+    ]
+  ],
+  "sample_background": "minecraft:netherrack",
+  "type": "immersiveengineering:mineral_mix"
+}

@@ -1,0 +1,19 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "foxdream:maid_wardrobe",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:chest"
+    },
+    {
+      "item": "minecraft:diamond"
+    },
+    {
+      "tag": "foxdream:fox_furs"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

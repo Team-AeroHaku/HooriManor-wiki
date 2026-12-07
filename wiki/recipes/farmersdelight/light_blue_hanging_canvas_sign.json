@@ -1,0 +1,17 @@
+{
+  "group": "fd_hanging_canvas_sign",
+  "category": "misc",
+  "result": {
+    "id": "farmersdelight:light_blue_hanging_canvas_sign",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "farmersdelight:hanging_canvas_signs"
+    },
+    {
+      "tag": "c:dyes/light_blue"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

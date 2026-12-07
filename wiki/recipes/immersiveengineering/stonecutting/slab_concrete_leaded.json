@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "item": "immersiveengineering:concrete_leaded"
+  },
+  "result": {
+    "id": "immersiveengineering:slab_concrete_leaded",
+    "count": 2
+  },
+  "type": "minecraft:stonecutting"
+}

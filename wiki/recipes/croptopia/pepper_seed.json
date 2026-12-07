@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:pepper_seed",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:pepper"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

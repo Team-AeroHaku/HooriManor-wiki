@@ -1,0 +1,17 @@
+{
+  "group": "fd_hanging_canvas_sign",
+  "category": "misc",
+  "result": {
+    "id": "farmersdelight:green_hanging_canvas_sign",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "farmersdelight:hanging_canvas_signs"
+    },
+    {
+      "tag": "c:dyes/green"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

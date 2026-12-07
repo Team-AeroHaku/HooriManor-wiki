@@ -1,0 +1,14 @@
+{
+  "result": {
+    "id": "mio_icif:resource/item_uran",
+    "count": 1
+  },
+  "experience": 0.7,
+  "cookingtime": 200,
+  "group": "uranium",
+  "category": "misc",
+  "ingredient": {
+    "tag": "c:raw_materials/uranium"
+  },
+  "type": "minecraft:smelting"
+}

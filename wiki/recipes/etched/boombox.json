@@ -1,0 +1,24 @@
+{
+  "key": {
+    "I": {
+      "tag": "c:ingots/copper"
+    },
+    "J": {
+      "item": "minecraft:jukebox"
+    },
+    "R": {
+      "tag": "c:dusts/redstone"
+    }
+  },
+  "pattern": [
+    " I ",
+    "IRI",
+    "IJI"
+  ],
+  "result": {
+    "id": "etched:boombox",
+    "count": 1
+  },
+  "category": "equipment",
+  "type": "minecraft:crafting_shaped"
+}

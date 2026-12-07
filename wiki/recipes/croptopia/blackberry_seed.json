@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:blackberry_seed",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:blackberries"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

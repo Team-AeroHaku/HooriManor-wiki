@@ -1,0 +1,18 @@
+{
+  "key": {
+    "~": {
+      "item": "minecraft:string"
+    }
+  },
+  "pattern": [
+    "~~ ",
+    "~~ ",
+    "  ~"
+  ],
+  "result": {
+    "id": "minecraft:lead",
+    "count": 2
+  },
+  "category": "equipment",
+  "type": "minecraft:crafting_shaped"
+}

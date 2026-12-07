@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "immersiveengineering:alu_scaffolding_grate_top",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "immersiveengineering:alu_scaffolding_standard"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,23 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "mio_icif:resource/item_cf_dust",
+    "count": 3
+  },
+  "ingredients": [
+    {
+      "tag": "c:dusts/clay"
+    },
+    {
+      "fluid": "minecraft:water",
+      "type": "mio_icif:fluid_cell"
+    },
+    {
+      "item": "minecraft:redstone"
+    },
+    {
+      "tag": "c:dusts/coal"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,28 @@
+{
+  "key": {
+    "C": {
+      "fluid": "minecraft:empty",
+      "type": "mio_icif:fluid_cell"
+    },
+    "I": {
+      "tag": "c:casings/iron"
+    },
+    "A": {
+      "item": "mio_icif:producer/block_machine_hull_basic"
+    },
+    "B": {
+      "tag": "c:circuits/basic"
+    }
+  },
+  "pattern": [
+    "CIC",
+    "CAC",
+    "IBI"
+  ],
+  "result": {
+    "id": "mio_icif:producer/block_condenser",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

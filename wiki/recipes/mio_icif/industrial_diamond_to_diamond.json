@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "minecraft:diamond",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "mio_icif:normal/item_industrial_diamond"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

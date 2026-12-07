@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "immersive_paintings:glow_graffiti",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "immersive_paintings:graffiti"
+    },
+    {
+      "item": "minecraft:glow_ink_sac"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

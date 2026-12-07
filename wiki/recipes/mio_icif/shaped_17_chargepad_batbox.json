@@ -1,0 +1,27 @@
+{
+  "key": {
+    "B": {
+      "item": "mio_icif:wiring/block_bat_box",
+      "type": "mio_icif:electric"
+    },
+    "R": {
+      "tag": "c:rubber"
+    },
+    "C": {
+      "tag": "c:circuits/basic"
+    },
+    "P": {
+      "item": "minecraft:stone_pressure_plate"
+    }
+  },
+  "pattern": [
+    "CPC",
+    "RBR"
+  ],
+  "result": {
+    "id": "mio_icif:wiring/block_batbox_charger",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

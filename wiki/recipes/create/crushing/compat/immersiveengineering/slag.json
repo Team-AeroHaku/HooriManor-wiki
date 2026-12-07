@@ -1,0 +1,16 @@
+{
+  "ingredients": [
+    [
+      {
+        "item": "immersiveengineering:slag"
+      }
+    ]
+  ],
+  "results": [
+    {
+      "id": "immersiveengineering:slag_gravel"
+    }
+  ],
+  "processing_time": 200,
+  "type": "create:crushing"
+}

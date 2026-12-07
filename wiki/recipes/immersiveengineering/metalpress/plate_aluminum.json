@@ -1,0 +1,11 @@
+{
+  "result": {
+    "tag": "c:plates/aluminum"
+  },
+  "input": {
+    "tag": "c:ingots/aluminum"
+  },
+  "mold": "immersiveengineering:mold_plate",
+  "energy": 2400,
+  "type": "immersiveengineering:metal_press"
+}

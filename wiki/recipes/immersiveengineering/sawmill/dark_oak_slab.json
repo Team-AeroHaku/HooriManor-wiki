@@ -1,0 +1,17 @@
+{
+  "result": {
+    "id": "minecraft:dark_oak_slab",
+    "count": 2
+  },
+  "input": {
+    "item": "minecraft:dark_oak_planks"
+  },
+  "energy": 800,
+  "strippingSecondaries": [
+    {
+      "tag": "c:dusts/wood"
+    }
+  ],
+  "secondaryOutputs": [],
+  "type": "immersiveengineering:sawmill"
+}

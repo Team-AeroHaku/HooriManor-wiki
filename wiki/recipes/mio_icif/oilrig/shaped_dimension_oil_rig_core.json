@@ -1,0 +1,25 @@
+{
+  "key": {
+    "C": {
+      "item": "mio_icif:oilrig/block_oil_rig_core",
+      "type": "mio_icif:electric"
+    },
+    "S": {
+      "tag": "c:circuits/ultimate"
+    },
+    "M": {
+      "tag": "mio_icif:nano_living_metals"
+    }
+  },
+  "pattern": [
+    "MCM",
+    "CSC",
+    "MCM"
+  ],
+  "result": {
+    "id": "mio_icif:oilrig/block_dimension_oil_rig_core",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

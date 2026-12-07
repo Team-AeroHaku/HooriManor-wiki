@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "mio_icif:build/item_painter_brown",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "mio_icif:build/item_painter"
+    },
+    {
+      "item": "minecraft:brown_dye"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

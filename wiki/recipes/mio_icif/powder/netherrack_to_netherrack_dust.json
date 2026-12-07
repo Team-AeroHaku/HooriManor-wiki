@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "item": "minecraft:netherrack"
+  },
+  "result": {
+    "id": "mio_icif:resource/item_netherrack_dust",
+    "count": 1
+  },
+  "type": "mio_icif:powder"
+}

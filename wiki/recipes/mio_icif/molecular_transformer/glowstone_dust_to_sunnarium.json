@@ -1,0 +1,15 @@
+{
+  "eu_cost": 1000000,
+  "duration": 1,
+  "process": {
+    "kind": "exotic"
+  },
+  "input": {
+    "item": "minecraft:glowstone_dust"
+  },
+  "result": {
+    "id": "mio_icif:resource/item_sunnarium_small",
+    "count": 1
+  },
+  "type": "mio_icif:molecular_transformer"
+}

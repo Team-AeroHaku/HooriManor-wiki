@@ -1,0 +1,33 @@
+{
+  "key": {
+    "B": {
+      "item": "sophisticatedbackpacks:mob_catcher_upgrade"
+    },
+    "D": {
+      "tag": "c:gems/diamond"
+    },
+    "E": {
+      "item": "minecraft:ender_eye"
+    },
+    "G": {
+      "tag": "c:ingots/gold"
+    },
+    "H": {
+      "item": "minecraft:wither_skeleton_skull"
+    },
+    "S": {
+      "item": "minecraft:soul_sand"
+    }
+  },
+  "pattern": [
+    "HDE",
+    "GBG",
+    "SSS"
+  ],
+  "result": {
+    "id": "sophisticatedbackpacks:advanced_mob_catcher_upgrade",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "sophisticatedcore:upgrade_next_tier"
+}

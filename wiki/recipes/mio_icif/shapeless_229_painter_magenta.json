@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "mio_icif:build/item_painter_magenta",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "mio_icif:build/item_painter"
+    },
+    {
+      "item": "minecraft:magenta_dye"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

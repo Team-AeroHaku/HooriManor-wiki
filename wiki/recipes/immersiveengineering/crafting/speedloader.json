@@ -1,0 +1,23 @@
+{
+  "key": {
+    "c": {
+      "item": "immersiveengineering:component_iron"
+    },
+    "d": {
+      "tag": "c:plates/plastic"
+    },
+    "s": {
+      "tag": "c:rods/iron"
+    }
+  },
+  "pattern": [
+    "sd",
+    "dc"
+  ],
+  "result": {
+    "id": "immersiveengineering:speedloader",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

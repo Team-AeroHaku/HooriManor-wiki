@@ -1,0 +1,29 @@
+{
+  "key": {
+    "M": {
+      "item": "mio_icif:wiring/block_mfe",
+      "type": "mio_icif:electric"
+    },
+    "A": {
+      "item": "mio_icif:producer/block_machine_hull_advanced"
+    },
+    "C": {
+      "tag": "c:circuits/advanced"
+    },
+    "L": {
+      "item": "mio_icif:normal/item_lapotron_crystal_lev0",
+      "type": "mio_icif:electric"
+    }
+  },
+  "pattern": [
+    "LCL",
+    "LML",
+    "LAL"
+  ],
+  "result": {
+    "id": "mio_icif:wiring/block_mfsu",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

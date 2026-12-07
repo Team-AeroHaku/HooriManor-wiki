@@ -1,0 +1,14 @@
+{
+  "result": {
+    "id": "butchery:cooked_pillager_meat",
+    "count": 1
+  },
+  "experience": 1.0,
+  "cookingtime": 200,
+  "group": "pillager",
+  "category": "misc",
+  "ingredient": {
+    "item": "butchery:raw_pillager_meat"
+  },
+  "type": "minecraft:smelting"
+}

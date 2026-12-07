@@ -1,0 +1,21 @@
+{
+  "key": {
+    "B": {
+      "item": "sophisticatedbackpacks:iron_backpack"
+    },
+    "G": {
+      "tag": "c:ingots/gold"
+    }
+  },
+  "pattern": [
+    "GGG",
+    "GBG",
+    "GGG"
+  ],
+  "result": {
+    "id": "sophisticatedbackpacks:gold_backpack",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "sophisticatedbackpacks:backpack_upgrade"
+}

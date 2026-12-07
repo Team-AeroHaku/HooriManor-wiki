@@ -1,0 +1,12 @@
+{
+  "result": {
+    "id": "mio_icif:resource/item_nitre_dust",
+    "count": 1
+  },
+  "processingtime": 150,
+  "energypertick": 12,
+  "ingredient": {
+    "tag": "c:dusts/flint"
+  },
+  "type": "mio_icif:extractor"
+}

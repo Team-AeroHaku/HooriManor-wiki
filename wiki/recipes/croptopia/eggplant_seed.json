@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:eggplant_seed",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:eggplants"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

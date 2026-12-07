@@ -1,0 +1,14 @@
+{
+  "result": {
+    "id": "butchery:cooked_fox_meat",
+    "count": 1
+  },
+  "experience": 1.0,
+  "cookingtime": 200,
+  "group": "fox",
+  "category": "misc",
+  "ingredient": {
+    "item": "butchery:raw_fox_meat"
+  },
+  "type": "minecraft:smelting"
+}

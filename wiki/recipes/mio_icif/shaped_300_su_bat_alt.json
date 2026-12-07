@@ -1,0 +1,24 @@
+{
+  "key": {
+    "c": {
+      "item": "mio_icif:wiring/cable/block_tin_cable"
+    },
+    "C": {
+      "item": "mio_icif:wiring/cable/block_cable"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "pattern": [
+    "c",
+    "C",
+    "R"
+  ],
+  "result": {
+    "id": "mio_icif:normal/item_su_bat",
+    "count": 8
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

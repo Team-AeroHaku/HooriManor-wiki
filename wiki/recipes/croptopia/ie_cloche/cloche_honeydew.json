@@ -1,0 +1,22 @@
+{
+  "results": [
+    {
+      "id": "croptopia:honeydew"
+    },
+    {
+      "id": "croptopia:honeydew_seed"
+    }
+  ],
+  "input": {
+    "item": "croptopia:honeydew_seed"
+  },
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 640,
+  "render": {
+    "block": "croptopia:honeydew_crop",
+    "type": "immersiveengineering:crop"
+  },
+  "type": "immersiveengineering:cloche"
+}

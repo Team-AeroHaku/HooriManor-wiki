@@ -1,0 +1,25 @@
+{
+  "key": {
+    "a": {
+      "item": "minecraft:stripped_acacia_wood"
+    },
+    "b": {
+      "item": "minecraft:acacia_planks"
+    },
+    "c": {
+      "item": "minecraft:acacia_slab"
+    }
+  },
+  "pattern": [
+    "aaa",
+    "bcb",
+    "b b"
+  ],
+  "result": {
+    "id": "butchery:acacia_butchers_table",
+    "count": 1
+  },
+  "group": "butchers_table",
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

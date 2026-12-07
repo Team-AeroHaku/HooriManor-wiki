@@ -1,0 +1,14 @@
+{
+  "result": {
+    "id": "butchery:cooked_guardian_meat",
+    "count": 1
+  },
+  "experience": 1.0,
+  "cookingtime": 200,
+  "group": "guardian",
+  "category": "misc",
+  "ingredient": {
+    "item": "butchery:raw_guardian_meat"
+  },
+  "type": "minecraft:smelting"
+}

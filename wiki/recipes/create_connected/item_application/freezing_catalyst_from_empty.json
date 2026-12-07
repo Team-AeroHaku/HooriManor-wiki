@@ -1,0 +1,16 @@
+{
+  "ingredients": [
+    {
+      "item": "create_connected:empty_fan_catalyst"
+    },
+    {
+      "item": "minecraft:powder_snow_bucket"
+    }
+  ],
+  "results": [
+    {
+      "id": "create_connected:fan_freezing_catalyst"
+    }
+  ],
+  "type": "create:item_application"
+}

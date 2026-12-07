@@ -1,0 +1,36 @@
+{
+  "key": {
+    "C": {
+      "item": "mio_icif:normal/item_field_generator"
+    },
+    "F": {
+      "tag": "c:plates/neutron"
+    },
+    "S": {
+      "tag": "c:circuits/ultimate"
+    },
+    "B": {
+      "item": "mio_icif:wiring/block_eesu",
+      "type": "mio_icif:electric"
+    },
+    "P": {
+      "tag": "c:dense_plates/super_iridium"
+    },
+    "I": {
+      "item": "mio_icif:wiring/transformer_ev_sc",
+      "type": "mio_icif:electric"
+    }
+  },
+  "pattern": [
+    "PIP",
+    "SBS",
+    "CFC"
+  ],
+  "result": {
+    "id": "mio_icif:wiring/block_gesu_output_iv",
+    "count": 1
+  },
+  "group": "mio_icif",
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

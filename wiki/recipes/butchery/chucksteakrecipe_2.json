@@ -1,0 +1,14 @@
+{
+  "result": {
+    "id": "butchery:cooked_chuck_steak",
+    "count": 1
+  },
+  "experience": 0.5,
+  "cookingtime": 120,
+  "group": "beef",
+  "category": "misc",
+  "ingredient": {
+    "item": "butchery:raw_chuck_steak"
+  },
+  "type": "minecraft:smoking"
+}

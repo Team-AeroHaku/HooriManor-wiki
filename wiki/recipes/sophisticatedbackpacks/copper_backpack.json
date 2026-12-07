@@ -1,0 +1,21 @@
+{
+  "key": {
+    "B": {
+      "item": "sophisticatedbackpacks:backpack"
+    },
+    "C": {
+      "tag": "c:ingots/copper"
+    }
+  },
+  "pattern": [
+    "CCC",
+    "CBC",
+    "CCC"
+  ],
+  "result": {
+    "id": "sophisticatedbackpacks:copper_backpack",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "sophisticatedbackpacks:backpack_upgrade"
+}

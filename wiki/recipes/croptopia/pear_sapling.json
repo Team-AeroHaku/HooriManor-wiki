@@ -1,0 +1,19 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:pear_sapling",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:pears"
+    },
+    {
+      "tag": "c:pears"
+    },
+    {
+      "tag": "minecraft:saplings"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

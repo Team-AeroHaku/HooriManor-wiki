@@ -1,0 +1,13 @@
+{
+  "ingredients": [
+    {
+      "item": "minecraft:weathered_copper_door"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:exposed_copper_door"
+    }
+  ],
+  "type": "create:sandpaper_polishing"
+}

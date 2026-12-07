@@ -1,0 +1,24 @@
+{
+  "result": {
+    "id": "hoori_cuisine:dragon_tiger_fight",
+    "count": 1
+  },
+  "experience": 0.35,
+  "cookingtime": 400,
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    {
+      "item": "butchery:cooked_cat_meat"
+    },
+    {
+      "item": "butchery:cooked_chicken_leg"
+    },
+    {
+      "item": "butchery:cooked_lamb_shoulder"
+    },
+    {
+      "item": "farmersdelight:onion"
+    }
+  ],
+  "type": "farmersdelight:cooking"
+}

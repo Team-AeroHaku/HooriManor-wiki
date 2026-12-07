@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:turnip_seed",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:turnips"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,22 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:corn_husk",
+    "count": 8
+  },
+  "ingredients": [
+    {
+      "tag": "c:corn"
+    },
+    {
+      "tag": "c:corn"
+    },
+    {
+      "tag": "c:corn"
+    },
+    {
+      "tag": "c:corn"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,23 @@
+{
+  "results": [
+    {
+      "id": "mio_icif:resource/item_ender_pearl_dust",
+      "count": 2
+    }
+  ],
+  "input": {
+    "plant": "mio_icif:ender_blossom",
+    "min_gain": 16,
+    "max_gain": 23,
+    "type": "mio_icif:crop_seed"
+  },
+  "soil": {
+    "item": "minecraft:end_stone"
+  },
+  "time": 2080,
+  "render": {
+    "block": "minecraft:chorus_flower",
+    "type": "immersiveengineering:generic"
+  },
+  "type": "immersiveengineering:cloche"
+}

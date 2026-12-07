@@ -1,0 +1,10 @@
+{
+  "result": {
+    "id": "minecraft:gravel"
+  },
+  "input": {
+    "tag": "c:cobblestones"
+  },
+  "energy": 1600,
+  "type": "immersiveengineering:crusher"
+}

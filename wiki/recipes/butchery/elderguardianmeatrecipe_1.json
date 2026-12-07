@@ -1,0 +1,13 @@
+{
+  "result": {
+    "id": "butchery:cooked_elder_guardian_meat",
+    "count": 1
+  },
+  "experience": 1.2,
+  "cookingtime": 450,
+  "category": "misc",
+  "ingredient": {
+    "item": "butchery:raw_elder_guardian_meat"
+  },
+  "type": "minecraft:smelting"
+}

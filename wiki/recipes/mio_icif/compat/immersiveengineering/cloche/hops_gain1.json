@@ -1,0 +1,23 @@
+{
+  "results": [
+    {
+      "id": "mio_icif:normal/item_hops",
+      "count": 3
+    }
+  ],
+  "input": {
+    "plant": "mio_icif:hops",
+    "min_gain": 8,
+    "max_gain": 15,
+    "type": "mio_icif:crop_seed"
+  },
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 1280,
+  "render": {
+    "block": "minecraft:fern",
+    "type": "immersiveengineering:generic"
+  },
+  "type": "immersiveengineering:cloche"
+}

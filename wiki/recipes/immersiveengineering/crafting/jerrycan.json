@@ -1,0 +1,21 @@
+{
+  "key": {
+    "b": {
+      "item": "minecraft:bucket"
+    },
+    "i": {
+      "tag": "c:plates/iron"
+    }
+  },
+  "pattern": [
+    " ii",
+    "ibb",
+    "ibb"
+  ],
+  "result": {
+    "id": "immersiveengineering:jerrycan",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

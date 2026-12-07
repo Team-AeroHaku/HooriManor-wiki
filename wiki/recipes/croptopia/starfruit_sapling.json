@@ -1,0 +1,19 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:starfruit_sapling",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:starfruits"
+    },
+    {
+      "tag": "c:starfruits"
+    },
+    {
+      "tag": "minecraft:saplings"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

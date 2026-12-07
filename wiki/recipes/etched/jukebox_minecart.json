@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "etched:jukebox_minecart",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:jukebox"
+    },
+    {
+      "item": "minecraft:minecart"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

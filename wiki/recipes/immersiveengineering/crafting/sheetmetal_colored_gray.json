@@ -1,0 +1,21 @@
+{
+  "key": {
+    "d": {
+      "tag": "c:dyes/gray"
+    },
+    "s": {
+      "tag": "c:sheetmetals"
+    }
+  },
+  "pattern": [
+    "sss",
+    "sds",
+    "sss"
+  ],
+  "result": {
+    "id": "immersiveengineering:sheetmetal_colored_gray",
+    "count": 8
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

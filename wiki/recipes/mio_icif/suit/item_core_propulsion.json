@@ -1,0 +1,36 @@
+{
+  "key": {
+    "S": {
+      "tag": "c:dense_plates/super_iridium"
+    },
+    "B": {
+      "item": "mio_icif:normal/item_super_lapotron_crystal",
+      "type": "mio_icif:electric"
+    },
+    "R": {
+      "item": "mio_icif:item_electric_first_aid_life_support",
+      "type": "mio_icif:electric"
+    },
+    "C": {
+      "tag": "c:circuits/elite"
+    },
+    "D": {
+      "item": "mio_icif:armor/item_armor_jetpack_electric",
+      "type": "mio_icif:electric"
+    },
+    "A": {
+      "item": "mio_icif:module/item_core_graviton"
+    }
+  },
+  "pattern": [
+    "SBS",
+    "RCD",
+    "SAS"
+  ],
+  "result": {
+    "id": "mio_icif:module/item_core_propulsion",
+    "count": 1
+  },
+  "category": "equipment",
+  "type": "minecraft:crafting_shaped"
+}

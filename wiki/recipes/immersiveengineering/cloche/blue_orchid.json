@@ -1,0 +1,19 @@
+{
+  "results": [
+    {
+      "id": "minecraft:blue_orchid"
+    }
+  ],
+  "input": {
+    "item": "minecraft:blue_orchid"
+  },
+  "soil": {
+    "item": "minecraft:mud"
+  },
+  "time": 480,
+  "render": {
+    "block": "minecraft:blue_orchid",
+    "type": "immersiveengineering:generic"
+  },
+  "type": "immersiveengineering:cloche"
+}

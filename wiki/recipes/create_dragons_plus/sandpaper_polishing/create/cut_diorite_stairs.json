@@ -1,0 +1,13 @@
+{
+  "ingredients": [
+    {
+      "item": "create:cut_diorite_stairs"
+    }
+  ],
+  "results": [
+    {
+      "id": "create:polished_cut_diorite_stairs"
+    }
+  ],
+  "type": "create:sandpaper_polishing"
+}

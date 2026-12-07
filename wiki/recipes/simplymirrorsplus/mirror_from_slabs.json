@@ -1,0 +1,17 @@
+{
+  "key": {
+    "S": {
+      "item": "simplymirrorsplus:mirror_slab"
+    }
+  },
+  "pattern": [
+    "S",
+    "S"
+  ],
+  "result": {
+    "id": "simplymirrorsplus:mirror",
+    "count": 1
+  },
+  "category": "building",
+  "type": "minecraft:crafting_shaped"
+}

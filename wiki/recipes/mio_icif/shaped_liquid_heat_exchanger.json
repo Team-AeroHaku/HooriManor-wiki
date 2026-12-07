@@ -1,0 +1,28 @@
+{
+  "key": {
+    "G": {
+      "item": "minecraft:glass"
+    },
+    "C": {
+      "fluid": "minecraft:empty",
+      "type": "mio_icif:fluid_cell"
+    },
+    "I": {
+      "tag": "c:casings/iron"
+    },
+    "H": {
+      "item": "mio_icif:resource/item_heatconductor"
+    }
+  },
+  "pattern": [
+    "GCG",
+    "GCG",
+    "IHI"
+  ],
+  "result": {
+    "id": "mio_icif:hugenerator/block_heat_source_fluid",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

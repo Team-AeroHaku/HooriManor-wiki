@@ -1,0 +1,13 @@
+{
+  "result": {
+    "basePredicate": {
+      "item": "minecraft:redstone"
+    },
+    "count": 6
+  },
+  "input": {
+    "tag": "c:ores/redstone"
+  },
+  "energy": 6000,
+  "type": "immersiveengineering:crusher"
+}

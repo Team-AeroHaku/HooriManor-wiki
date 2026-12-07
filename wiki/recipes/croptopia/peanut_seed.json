@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:peanut_seed",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:peanuts"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,27 @@
+{
+  "key": {
+    "p": {
+      "tag": "c:plates/copper"
+    },
+    "r": {
+      "tag": "c:dusts/redstone"
+    },
+    "s": {
+      "tag": "c:sheetmetals/iron"
+    },
+    "w": {
+      "item": "immersiveengineering:wirecoil_copper"
+    }
+  },
+  "pattern": [
+    "pwp",
+    "wsw",
+    "prp"
+  ],
+  "result": {
+    "id": "immersiveengineering:furnace_heater",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

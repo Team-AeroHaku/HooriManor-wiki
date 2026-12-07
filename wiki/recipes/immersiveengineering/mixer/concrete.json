@@ -1,0 +1,26 @@
+{
+  "result": {
+    "id": "immersiveengineering:concrete",
+    "amount": 500
+  },
+  "fluid": {
+    "tag": "minecraft:water",
+    "amount": 500
+  },
+  "inputs": [
+    {
+      "basePredicate": {
+        "tag": "c:sands"
+      },
+      "count": 2
+    },
+    {
+      "tag": "c:gravels"
+    },
+    {
+      "tag": "c:clay"
+    }
+  ],
+  "energy": 3200,
+  "type": "immersiveengineering:mixer"
+}

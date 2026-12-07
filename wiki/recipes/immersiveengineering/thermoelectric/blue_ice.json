@@ -1,0 +1,5 @@
+{
+  "tempKelvin": 200,
+  "singleBlock": "minecraft:blue_ice",
+  "type": "immersiveengineering:thermoelectric_source"
+}

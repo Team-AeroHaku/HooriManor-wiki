@@ -1,0 +1,31 @@
+{
+  "key": {
+    "B": {
+      "item": "mio_icif:normal/item_super_lapotron_crystal",
+      "type": "mio_icif:electric"
+    },
+    "T": {
+      "item": "mio_icif:wiring/transformer_luv_zpmv",
+      "type": "mio_icif:electric"
+    },
+    "M": {
+      "item": "mio_icif:wiring/block_gesu_output_iv",
+      "type": "mio_icif:electric"
+    },
+    "I": {
+      "tag": "c:circuits/elite"
+    }
+  },
+  "pattern": [
+    " B ",
+    "IMT",
+    " B "
+  ],
+  "result": {
+    "id": "mio_icif:wiring/block_gesu_output_luv",
+    "count": 1
+  },
+  "group": "mio_icif",
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "item": "minecraft:sulfur_bricks"
+  },
+  "result": {
+    "id": "minecraft:sulfur_brick_slab",
+    "count": 2
+  },
+  "type": "minecraft:stonecutting"
+}

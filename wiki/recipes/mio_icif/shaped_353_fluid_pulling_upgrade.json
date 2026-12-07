@@ -1,0 +1,24 @@
+{
+  "key": {
+    "T": {
+      "tag": "c:plates/tin"
+    },
+    "E": {
+      "item": "mio_icif:resource/item_motor"
+    },
+    "X": {
+      "item": "mio_icif:item_tool_wooden_treetap"
+    }
+  },
+  "pattern": [
+    "TXT",
+    " E ",
+    "T T"
+  ],
+  "result": {
+    "id": "mio_icif:upgrade/fluid_pulling_upgrade",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

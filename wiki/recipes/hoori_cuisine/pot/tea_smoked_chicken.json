@@ -1,0 +1,23 @@
+{
+  "result": {
+    "id": "hoori_cuisine:tea_smoked_chicken",
+    "count": 1
+  },
+  "experience": 0.35,
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    {
+      "item": "butchery:raw_chicken_leg"
+    },
+    {
+      "item": "create:builders_tea"
+    },
+    {
+      "item": "butchery:salt"
+    },
+    {
+      "item": "farmersdelight:onion"
+    }
+  ],
+  "type": "farmersdelight:cooking"
+}

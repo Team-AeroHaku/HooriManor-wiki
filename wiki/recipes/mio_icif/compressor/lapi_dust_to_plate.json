@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "tag": "c:dusts/lapis"
+  },
+  "result": {
+    "id": "mio_icif:resource/item_lapi_plate",
+    "count": 1
+  },
+  "type": "mio_icif:compressor"
+}

@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "item": "minecraft:chain"
+  },
+  "result": {
+    "id": "minecraft:iron_nugget",
+    "count": 11
+  },
+  "type": "mio_icif:powder"
+}

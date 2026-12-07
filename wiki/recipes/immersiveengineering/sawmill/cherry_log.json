@@ -1,0 +1,24 @@
+{
+  "result": {
+    "id": "minecraft:cherry_planks",
+    "count": 6
+  },
+  "stripped": {
+    "id": "minecraft:stripped_cherry_log"
+  },
+  "input": {
+    "item": "minecraft:cherry_log"
+  },
+  "energy": 1600,
+  "strippingSecondaries": [
+    {
+      "tag": "c:dusts/wood"
+    }
+  ],
+  "secondaryOutputs": [
+    {
+      "tag": "c:dusts/wood"
+    }
+  ],
+  "type": "immersiveengineering:sawmill"
+}

@@ -1,0 +1,32 @@
+{
+  "power": 0.1,
+  "result": {
+    "id": "touhou_little_maid:maid_backpack_small",
+    "count": 1
+  },
+  "entity": "minecraft:item",
+  "lang": "jei.touhou_little_maid.altar_craft.item_craft.result",
+  "group": "altar_recipe",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:red_wool"
+    },
+    {
+      "item": "minecraft:red_wool"
+    },
+    {
+      "item": "minecraft:red_wool"
+    },
+    {
+      "item": "minecraft:red_wool"
+    },
+    {
+      "tag": "c:ingots/iron"
+    },
+    {
+      "item": "minecraft:red_wool"
+    }
+  ],
+  "type": "touhou_little_maid:altar_recipe_serializers"
+}

@@ -1,0 +1,22 @@
+{
+  "results": [
+    {
+      "tag": "c:ingots/iron"
+    }
+  ],
+  "secondaries": [
+    {
+      "output": {
+        "tag": "c:ingots/iron"
+      },
+      "chance": 0.5
+    }
+  ],
+  "time": 100,
+  "energy": 25600,
+  "input": {
+    "tag": "c:raw_materials/iron"
+  },
+  "additives": [],
+  "type": "immersiveengineering:arc_furnace"
+}

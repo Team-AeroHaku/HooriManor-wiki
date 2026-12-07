@@ -1,0 +1,23 @@
+{
+  "key": {
+    "c": {
+      "item": "immersiveengineering:connector_redstone"
+    },
+    "g": {
+      "tag": "c:glass_panes"
+    },
+    "p": {
+      "item": "immersiveengineering:component_electronic"
+    }
+  },
+  "pattern": [
+    " c ",
+    "gpg"
+  ],
+  "result": {
+    "id": "immersiveengineering:connector_probe",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

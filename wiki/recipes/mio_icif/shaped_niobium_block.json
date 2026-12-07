@@ -1,0 +1,18 @@
+{
+  "key": {
+    "I": {
+      "tag": "c:ingots/niobium"
+    }
+  },
+  "pattern": [
+    "III",
+    "III",
+    "III"
+  ],
+  "result": {
+    "id": "mio_icif:block_niobium",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

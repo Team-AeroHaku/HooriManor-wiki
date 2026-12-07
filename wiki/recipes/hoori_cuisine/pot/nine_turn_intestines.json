@@ -1,0 +1,27 @@
+{
+  "result": {
+    "id": "hoori_cuisine:nine_turn_intestines",
+    "count": 1
+  },
+  "experience": 0.35,
+  "cookingtime": 250,
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    {
+      "item": "butchery:intestines"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "farmersdelight:apple_cider"
+    },
+    {
+      "item": "farmersdelight:onion"
+    },
+    {
+      "item": "butchery:salt"
+    }
+  ],
+  "type": "farmersdelight:cooking"
+}

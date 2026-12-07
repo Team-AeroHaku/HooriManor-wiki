@@ -1,0 +1,15 @@
+{
+  "category": "components",
+  "result": {
+    "id": "immersiveengineering:circuit_board"
+  },
+  "inputs": [
+    {
+      "tag": "c:plates/plastic"
+    },
+    {
+      "tag": "c:plates/copper"
+    }
+  ],
+  "type": "immersiveengineering:blueprint"
+}

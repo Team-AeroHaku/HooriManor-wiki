@@ -1,0 +1,24 @@
+{
+  "key": {
+    "E": {
+      "tag": "mio_icif:plant_extracts"
+    },
+    "O": {
+      "tag": "c:crushed_ores/copper"
+    },
+    "S": {
+      "item": "minecraft:wheat_seeds"
+    }
+  },
+  "pattern": [
+    "EOE",
+    "OSO",
+    "EOE"
+  ],
+  "result": {
+    "id": "mio_icif:crop/copper_rich_seed",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

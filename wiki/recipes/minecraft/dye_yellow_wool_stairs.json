@@ -1,0 +1,17 @@
+{
+  "group": "wool_stairs",
+  "category": "building",
+  "result": {
+    "id": "minecraft:yellow_wool_stairs",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:yellow_dye"
+    },
+    {
+      "tag": "minecraft:wool_stairs"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,21 @@
+{
+  "key": {
+    "i": {
+      "tag": "c:ingots/steel"
+    },
+    "p": {
+      "tag": "c:plates/constantan"
+    }
+  },
+  "pattern": [
+    "p  ",
+    "ip ",
+    " ip"
+  ],
+  "result": {
+    "id": "immersiveengineering:toolupgrade_railgun_capacitors",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

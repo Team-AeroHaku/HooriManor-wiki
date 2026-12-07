@@ -1,0 +1,15 @@
+{
+  "materials": [
+    {
+      "ingredient": {
+        "item": "minecraft:spruce_planks"
+      },
+      "count": 4
+    }
+  ],
+  "result": {
+    "id": "refurbished_furniture:spruce_chair",
+    "count": 1
+  },
+  "type": "refurbished_furniture:workbench_constructing"
+}

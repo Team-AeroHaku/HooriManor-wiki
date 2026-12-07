@@ -1,0 +1,13 @@
+{
+  "result": {
+    "id": "butchery:cooked_enderman_kidney",
+    "count": 1
+  },
+  "experience": 1.0,
+  "cookingtime": 200,
+  "category": "misc",
+  "ingredient": {
+    "item": "butchery:enderman_kidney"
+  },
+  "type": "minecraft:campfire_cooking"
+}

@@ -1,0 +1,12 @@
+{
+  "result": {
+    "id": "minecraft:mud",
+    "count": 1
+  },
+  "processingtime": 100,
+  "energypertick": 10,
+  "ingredient": {
+    "item": "minecraft:muddy_mangrove_roots"
+  },
+  "type": "mio_icif:extractor"
+}

@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:bellpepper_seed",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:bellpeppers"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

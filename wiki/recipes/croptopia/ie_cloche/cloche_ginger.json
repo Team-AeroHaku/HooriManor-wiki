@@ -1,0 +1,22 @@
+{
+  "results": [
+    {
+      "id": "croptopia:ginger"
+    },
+    {
+      "id": "croptopia:ginger_seed"
+    }
+  ],
+  "input": {
+    "item": "croptopia:ginger_seed"
+  },
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 640,
+  "render": {
+    "block": "croptopia:ginger_crop",
+    "type": "immersiveengineering:crop"
+  },
+  "type": "immersiveengineering:cloche"
+}

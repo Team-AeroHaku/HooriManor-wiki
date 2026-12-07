@@ -1,0 +1,14 @@
+{
+  "result": {
+    "id": "butchery:cooked_lamb_loin",
+    "count": 1
+  },
+  "experience": 1.0,
+  "cookingtime": 200,
+  "group": "lamb",
+  "category": "misc",
+  "ingredient": {
+    "item": "butchery:raw_lamb_loin"
+  },
+  "type": "minecraft:smelting"
+}

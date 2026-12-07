@@ -1,0 +1,19 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:cashew_sapling",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:cashews"
+    },
+    {
+      "tag": "c:cashews"
+    },
+    {
+      "tag": "minecraft:saplings"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

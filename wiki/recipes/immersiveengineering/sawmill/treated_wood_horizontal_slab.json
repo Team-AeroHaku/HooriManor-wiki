@@ -1,0 +1,17 @@
+{
+  "result": {
+    "id": "immersiveengineering:slab_treated_wood_horizontal",
+    "count": 2
+  },
+  "input": {
+    "item": "immersiveengineering:treated_wood_horizontal"
+  },
+  "energy": 800,
+  "strippingSecondaries": [
+    {
+      "tag": "c:dusts/wood"
+    }
+  ],
+  "secondaryOutputs": [],
+  "type": "immersiveengineering:sawmill"
+}

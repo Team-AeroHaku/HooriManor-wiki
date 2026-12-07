@@ -1,0 +1,19 @@
+{
+  "key": {
+    "#": {
+      "item": "minecraft:stripped_birch_log"
+    }
+  },
+  "pattern": [
+    "###",
+    "   ",
+    "###"
+  ],
+  "result": {
+    "id": "minecraft:birch_shelf",
+    "count": 6
+  },
+  "group": "shelf",
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

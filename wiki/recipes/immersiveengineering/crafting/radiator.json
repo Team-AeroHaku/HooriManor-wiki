@@ -1,0 +1,27 @@
+{
+  "quarter_turn": true,
+  "key": {
+    "b": {
+      "tag": "minecraft:water",
+      "amount": 1000,
+      "type": "immersiveengineering:fluid_stack"
+    },
+    "c": {
+      "tag": "c:plates/constantan"
+    },
+    "i": {
+      "tag": "c:sheetmetals/steel"
+    }
+  },
+  "pattern": [
+    "ici",
+    "cbc",
+    "ici"
+  ],
+  "result": {
+    "id": "immersiveengineering:radiator",
+    "count": 4
+  },
+  "category": "misc",
+  "type": "immersiveengineering:turn_and_copy"
+}

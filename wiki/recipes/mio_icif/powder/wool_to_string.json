@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "tag": "minecraft:wool"
+  },
+  "result": {
+    "id": "minecraft:string",
+    "count": 2
+  },
+  "type": "mio_icif:powder"
+}

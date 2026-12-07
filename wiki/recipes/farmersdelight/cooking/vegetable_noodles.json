@@ -1,0 +1,32 @@
+{
+  "result": {
+    "id": "farmersdelight:vegetable_noodles",
+    "count": 1
+  },
+  "experience": 1.0,
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    {
+      "tag": "c:crops/carrot"
+    },
+    {
+      "tag": "c:mushrooms"
+    },
+    {
+      "tag": "c:foods/pasta"
+    },
+    {
+      "tag": "c:foods/leafy_green"
+    },
+    {
+      "base": {
+        "tag": "c:foods/vegetable"
+      },
+      "subtracted": {
+        "item": "minecraft:melon_slice"
+      },
+      "type": "neoforge:difference"
+    }
+  ],
+  "type": "farmersdelight:cooking"
+}

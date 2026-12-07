@@ -1,0 +1,21 @@
+{
+  "key": {
+    "i": {
+      "item": "immersiveengineering:ingot_lead"
+    },
+    "s": {
+      "tag": "c:ingots/lead"
+    }
+  },
+  "pattern": [
+    "sss",
+    "sis",
+    "sss"
+  ],
+  "result": {
+    "id": "immersiveengineering:storage_lead",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

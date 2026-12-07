@@ -1,0 +1,20 @@
+{
+  "key": {
+    "1": {
+      "item": "croptopia:peanut_butter"
+    },
+    "2": {
+      "tag": "c:celery"
+    }
+  },
+  "pattern": [
+    " 2",
+    "1 "
+  ],
+  "result": {
+    "id": "croptopia:peanut_butter_with_celery",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

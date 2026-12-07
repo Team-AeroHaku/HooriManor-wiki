@@ -1,0 +1,14 @@
+{
+  "result": {
+    "id": "butchery:crackling",
+    "count": 1
+  },
+  "experience": 1.0,
+  "cookingtime": 100,
+  "group": "pig",
+  "category": "misc",
+  "ingredient": {
+    "item": "butchery:pig_skin"
+  },
+  "type": "minecraft:smoking"
+}

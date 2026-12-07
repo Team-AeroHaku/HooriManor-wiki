@@ -1,0 +1,25 @@
+{
+  "key": {
+    "a": {
+      "item": "minecraft:iron_ingot"
+    },
+    "b": {
+      "item": "minecraft:iron_nugget"
+    },
+    "c": {
+      "item": "minecraft:iron_bars"
+    }
+  },
+  "pattern": [
+    "ab ",
+    "a c",
+    "ab "
+  ],
+  "result": {
+    "id": "butchery:sausage_attachment",
+    "count": 1
+  },
+  "group": "sausage_attachment",
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

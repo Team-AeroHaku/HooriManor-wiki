@@ -1,0 +1,14 @@
+{
+  "result": {
+    "id": "mio_icif:resource/item_silver_ingot",
+    "count": 1
+  },
+  "experience": 0.7,
+  "cookingtime": 200,
+  "group": "silver",
+  "category": "misc",
+  "ingredient": {
+    "tag": "c:raw_materials/silver"
+  },
+  "type": "minecraft:smelting"
+}

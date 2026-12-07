@@ -1,0 +1,16 @@
+{
+  "key": {
+    "P": {
+      "item": "mio_icif:build/rubber_planks"
+    }
+  },
+  "pattern": [
+    "P"
+  ],
+  "result": {
+    "id": "mio_icif:build/rubber_button",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

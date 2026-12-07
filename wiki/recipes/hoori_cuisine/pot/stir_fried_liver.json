@@ -1,0 +1,23 @@
+{
+  "result": {
+    "id": "hoori_cuisine:stir_fried_liver",
+    "count": 1
+  },
+  "experience": 0.35,
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    {
+      "item": "butchery:liver"
+    },
+    {
+      "item": "butchery:intestines"
+    },
+    {
+      "item": "farmersdelight:onion"
+    },
+    {
+      "item": "farmersdelight:wheat_dough"
+    }
+  ],
+  "type": "farmersdelight:cooking"
+}

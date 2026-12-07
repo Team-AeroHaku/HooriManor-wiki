@@ -1,0 +1,26 @@
+{
+  "results": [
+    {
+      "id": "immersiveengineering:hemp_fiber"
+    },
+    {
+      "output": {
+        "id": "immersiveengineering:seed"
+      },
+      "chance": 0.5
+    }
+  ],
+  "input": {
+    "item": "immersiveengineering:seed"
+  },
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 800,
+  "render": {
+    "block": "immersiveengineering:hemp",
+    "doublingAge": 3,
+    "type": "immersiveengineering:doublecrop"
+  },
+  "type": "immersiveengineering:cloche"
+}

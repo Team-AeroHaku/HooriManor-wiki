@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:grape_seed",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:grapes"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

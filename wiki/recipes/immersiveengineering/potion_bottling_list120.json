@@ -1,0 +1,25 @@
+{
+  "results": [
+    {
+      "id": "minecraft:potion",
+      "components": {
+        "minecraft:potion_contents": {
+          "potion": "minecraft:water"
+        }
+      }
+    }
+  ],
+  "input": {
+    "item": "minecraft:glass_bottle"
+  },
+  "fluid": {
+    "tag": "minecraft:water",
+    "amount": 250
+  },
+  "type": "immersiveengineering:bottling_machine",
+  "flexwiki_runtime": {
+    "kind": "ie_generated_child",
+    "parent_recipe": "immersiveengineering:potion_bottling_list",
+    "native_recipe_id": "immersiveengineering:potion_bottling_list120"
+  }
+}

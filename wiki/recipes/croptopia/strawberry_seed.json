@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:strawberry_seed",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:strawberries"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

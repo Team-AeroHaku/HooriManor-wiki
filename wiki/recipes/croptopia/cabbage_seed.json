@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:cabbage_seed",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:cabbage"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,13 @@
+{
+  "ingredients": [
+    {
+      "item": "create:cut_diorite"
+    }
+  ],
+  "results": [
+    {
+      "id": "create:polished_cut_diorite"
+    }
+  ],
+  "type": "create:sandpaper_polishing"
+}

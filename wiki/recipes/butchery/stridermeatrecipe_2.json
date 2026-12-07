@@ -1,0 +1,14 @@
+{
+  "result": {
+    "id": "butchery:cooked_strider_meat",
+    "count": 1
+  },
+  "experience": 1.0,
+  "cookingtime": 100,
+  "group": "strider",
+  "category": "misc",
+  "ingredient": {
+    "item": "butchery:raw_strider_meat"
+  },
+  "type": "minecraft:smoking"
+}

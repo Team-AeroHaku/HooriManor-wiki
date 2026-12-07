@@ -1,0 +1,18 @@
+{
+  "ingredients": [
+    {
+      "tag": "c:ingots/gold"
+    },
+    {
+      "tag": "c:ingots/silver"
+    }
+  ],
+  "results": [
+    {
+      "id": "createaddition:electrum_ingot",
+      "count": 2
+    }
+  ],
+  "heat_requirement": "heated",
+  "type": "create:mixing"
+}

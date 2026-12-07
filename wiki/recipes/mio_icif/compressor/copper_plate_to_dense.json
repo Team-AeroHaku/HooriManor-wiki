@@ -1,0 +1,13 @@
+{
+  "processingtime": 400,
+  "energypertick": 20,
+  "count": 9,
+  "ingredient": {
+    "tag": "c:plates/copper"
+  },
+  "result": {
+    "id": "mio_icif:resource/item_copper_denseplate",
+    "count": 1
+  },
+  "type": "mio_icif:compressor"
+}

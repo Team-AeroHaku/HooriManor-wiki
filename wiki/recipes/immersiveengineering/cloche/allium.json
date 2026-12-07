@@ -1,0 +1,19 @@
+{
+  "results": [
+    {
+      "id": "minecraft:allium"
+    }
+  ],
+  "input": {
+    "item": "minecraft:allium"
+  },
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 480,
+  "render": {
+    "block": "minecraft:allium",
+    "type": "immersiveengineering:generic"
+  },
+  "type": "immersiveengineering:cloche"
+}

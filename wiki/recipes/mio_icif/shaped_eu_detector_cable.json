@@ -1,0 +1,24 @@
+{
+  "key": {
+    "C": {
+      "tag": "c:circuits/basic"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "I": {
+      "item": "mio_icif:wiring/cable/block_iron_cable_1"
+    }
+  },
+  "pattern": [
+    " C ",
+    "RIR",
+    " R "
+  ],
+  "result": {
+    "id": "mio_icif:wiring/block_eu_detector_cable",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

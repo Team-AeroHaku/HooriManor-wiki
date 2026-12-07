@@ -1,0 +1,40 @@
+{
+  "key": {
+    "B": {
+      "items": [
+        "slashblade:slashblade_wood"
+      ],
+      "request": {
+        "refine": 10,
+        "enchantments": [
+          {
+            "id": "minecraft:unbreaking"
+          }
+        ],
+        "proud_soul": 1000
+      },
+      "type": "slashblade:blade"
+    },
+    "D": {
+      "item": "minecraft:ender_pearl"
+    },
+    "E": {
+      "item": "minecraft:ender_eye"
+    },
+    "S": {
+      "item": "slashblade:proudsoul_sphere"
+    }
+  },
+  "pattern": [
+    "SES",
+    "DBD",
+    "SES"
+  ],
+  "result": {
+    "id": "slashblade:slashblade",
+    "count": 1
+  },
+  "blade": "slashblade:tagayasan",
+  "category": "equipment",
+  "type": "slashblade:shaped_blade"
+}

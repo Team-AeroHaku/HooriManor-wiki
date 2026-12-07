@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "immersiveengineering:treated_wood_vertical",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "immersiveengineering:treated_wood_horizontal"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

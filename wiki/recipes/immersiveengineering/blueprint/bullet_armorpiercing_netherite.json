@@ -1,0 +1,25 @@
+{
+  "category": "bullet",
+  "result": {
+    "id": "immersiveengineering:bullet_armor_piercing",
+    "count": 4
+  },
+  "inputs": [
+    {
+      "basePredicate": {
+        "item": "immersiveengineering:empty_casing"
+      },
+      "count": 4
+    },
+    {
+      "tag": "c:gunpowders"
+    },
+    {
+      "basePredicate": {
+        "tag": "c:nuggets/netherite"
+      },
+      "count": 3
+    }
+  ],
+  "type": "immersiveengineering:blueprint"
+}

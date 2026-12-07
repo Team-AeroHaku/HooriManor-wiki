@@ -1,0 +1,21 @@
+# Slash Blade:Resharpened · 物品
+
+[模组主页](wiki:slashblade:index)
+
+- [立式单刀挂台](wiki:slashblade:item/bladestand_1)
+- [挂式单刀挂台](wiki:slashblade:item/bladestand_1w)
+- [立式双刀挂台](wiki:slashblade:item/bladestand_2)
+- [挂式双刀挂台](wiki:slashblade:item/bladestand_2w)
+- [立式短刀挂台](wiki:slashblade:item/bladestand_s)
+- [立式竖刀挂台](wiki:slashblade:item/bladestand_v)
+- [耀魂碎片](wiki:slashblade:item/proudsoul)
+- [耀魂结晶](wiki:slashblade:item/proudsoul_crystal)
+- [耀魂铁锭](wiki:slashblade:item/proudsoul_ingot)
+- [耀魂宝珠](wiki:slashblade:item/proudsoul_sphere)
+- [破碎的耀魂](wiki:slashblade:item/proudsoul_tiny)
+- [耀偏方三八面魂](wiki:slashblade:item/proudsoul_trapezohedron)
+- [无铭「无名」](wiki:slashblade:item/slashblade)
+- [无铭刀「竹光」](wiki:slashblade:item/slashblade_bamboo)
+- [名刀「银纸竹光」](wiki:slashblade:item/slashblade_silverbamboo)
+- [利刀「白鞘」](wiki:slashblade:item/slashblade_white)
+- [无铭刀「木偶」](wiki:slashblade:item/slashblade_wood)

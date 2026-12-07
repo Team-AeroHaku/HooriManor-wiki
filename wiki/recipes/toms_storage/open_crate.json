@@ -1,0 +1,27 @@
+{
+  "key": {
+    "P": {
+      "tag": "minecraft:planks"
+    },
+    "C": {
+      "tag": "c:chests"
+    },
+    "S": {
+      "tag": "c:rods/wooden"
+    },
+    "T": {
+      "tag": "minecraft:trapdoors"
+    }
+  },
+  "pattern": [
+    "PSP",
+    "PCP",
+    "PTP"
+  ],
+  "result": {
+    "id": "toms_storage:open_crate",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

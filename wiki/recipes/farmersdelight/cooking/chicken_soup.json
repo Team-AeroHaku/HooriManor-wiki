@@ -1,0 +1,29 @@
+{
+  "result": {
+    "id": "farmersdelight:chicken_soup",
+    "count": 1
+  },
+  "experience": 1.0,
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    {
+      "tag": "c:foods/raw_chicken"
+    },
+    {
+      "tag": "c:crops/carrot"
+    },
+    {
+      "tag": "c:foods/leafy_green"
+    },
+    {
+      "base": {
+        "tag": "c:foods/vegetable"
+      },
+      "subtracted": {
+        "item": "minecraft:melon_slice"
+      },
+      "type": "neoforge:difference"
+    }
+  ],
+  "type": "farmersdelight:cooking"
+}

@@ -1,0 +1,18 @@
+{
+  "result": {
+    "tag": "c:dusts/copper"
+  },
+  "input": {
+    "tag": "c:raw_materials/copper"
+  },
+  "energy": 6000,
+  "secondaries": [
+    {
+      "output": {
+        "tag": "c:dusts/copper"
+      },
+      "chance": 0.33333334
+    }
+  ],
+  "type": "immersiveengineering:crusher"
+}

@@ -1,0 +1,13 @@
+{
+  "result": {
+    "id": "immersiveengineering:ingot_lead",
+    "count": 1
+  },
+  "experience": 0.7,
+  "cookingtime": 100,
+  "category": "misc",
+  "ingredient": {
+    "item": "immersiveengineering:ore_lead"
+  },
+  "type": "minecraft:blasting"
+}

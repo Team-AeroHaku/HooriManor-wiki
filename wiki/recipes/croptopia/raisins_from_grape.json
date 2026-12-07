@@ -1,0 +1,13 @@
+{
+  "result": {
+    "id": "croptopia:raisins",
+    "count": 1
+  },
+  "experience": 0.2,
+  "cookingtime": 200,
+  "category": "food",
+  "ingredient": {
+    "item": "croptopia:grape"
+  },
+  "type": "minecraft:smelting"
+}

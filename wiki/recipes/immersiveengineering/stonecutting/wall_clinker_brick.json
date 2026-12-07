@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "item": "immersiveengineering:clinker_brick"
+  },
+  "result": {
+    "id": "immersiveengineering:wall_clinker_brick",
+    "count": 1
+  },
+  "type": "minecraft:stonecutting"
+}

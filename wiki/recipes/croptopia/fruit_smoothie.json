@@ -1,0 +1,28 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:fruit_smoothie",
+    "count": 2
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:glass_bottle"
+    },
+    {
+      "tag": "c:fruits"
+    },
+    {
+      "tag": "c:fruits"
+    },
+    {
+      "tag": "c:fruits"
+    },
+    {
+      "item": "minecraft:ice"
+    },
+    {
+      "tag": "c:milks"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,18 @@
+{
+  "result": {
+    "tag": "c:dusts/nickel"
+  },
+  "input": {
+    "tag": "c:raw_materials/nickel"
+  },
+  "energy": 6000,
+  "secondaries": [
+    {
+      "output": {
+        "tag": "c:dusts/nickel"
+      },
+      "chance": 0.33333334
+    }
+  ],
+  "type": "immersiveengineering:crusher"
+}

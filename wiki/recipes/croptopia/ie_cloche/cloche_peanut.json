@@ -1,0 +1,22 @@
+{
+  "results": [
+    {
+      "id": "croptopia:peanut"
+    },
+    {
+      "id": "croptopia:peanut_seed"
+    }
+  ],
+  "input": {
+    "item": "croptopia:peanut_seed"
+  },
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 640,
+  "render": {
+    "block": "croptopia:peanut_crop",
+    "type": "immersiveengineering:crop"
+  },
+  "type": "immersiveengineering:cloche"
+}

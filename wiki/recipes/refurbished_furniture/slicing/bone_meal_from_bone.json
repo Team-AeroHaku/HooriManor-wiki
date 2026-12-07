@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "item": "minecraft:bone"
+  },
+  "result": {
+    "id": "minecraft:bone_meal",
+    "count": 4
+  },
+  "type": "refurbished_furniture:cutting_board_slicing"
+}

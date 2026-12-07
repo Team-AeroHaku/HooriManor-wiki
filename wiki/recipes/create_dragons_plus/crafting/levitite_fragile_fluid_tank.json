@@ -1,0 +1,21 @@
+{
+  "key": {
+    "l": {
+      "item": "create_dragons_plus:fragile_fluid_tank"
+    },
+    "t": {
+      "item": "aeronautics:levitite_blend_bucket"
+    }
+  },
+  "pattern": [
+    "lll",
+    "ltl",
+    "lll"
+  ],
+  "result": {
+    "id": "create_dragons_plus:levitite_fragile_fluid_tank",
+    "count": 8
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

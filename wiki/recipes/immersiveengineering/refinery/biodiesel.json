@@ -1,0 +1,19 @@
+{
+  "result": {
+    "id": "immersiveengineering:biodiesel",
+    "amount": 16
+  },
+  "input0": {
+    "tag": "c:plantoil",
+    "amount": 8
+  },
+  "input1": {
+    "tag": "c:ethanol",
+    "amount": 8
+  },
+  "catalyst": {
+    "tag": "c:dusts/saltpeter"
+  },
+  "energy": 80,
+  "type": "immersiveengineering:refinery"
+}

@@ -1,0 +1,21 @@
+{
+  "key": {
+    "i": {
+      "tag": "c:ingots/steel"
+    },
+    "s": {
+      "tag": "c:rods/treated_wood"
+    }
+  },
+  "pattern": [
+    "i",
+    "s",
+    "s"
+  ],
+  "result": {
+    "id": "immersiveengineering:shovel_steel",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

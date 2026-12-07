@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "item": "minecraft:mangrove_roots"
+  },
+  "result": {
+    "id": "minecraft:stick",
+    "count": 8
+  },
+  "type": "refurbished_furniture:cutting_board_slicing"
+}

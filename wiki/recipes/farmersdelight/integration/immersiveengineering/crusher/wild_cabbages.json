@@ -1,0 +1,15 @@
+{
+  "result": {
+    "item": "farmersdelight:cabbage_seeds"
+  },
+  "input": {
+    "item": "farmersdelight:wild_cabbages"
+  },
+  "energy": 3200,
+  "secondaries": [
+    {
+      "item": "minecraft:yellow_dye"
+    }
+  ],
+  "type": "immersiveengineering:crusher"
+}

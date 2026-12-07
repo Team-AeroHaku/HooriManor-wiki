@@ -1,0 +1,27 @@
+{
+  "key": {
+    "S": {
+      "tag": "c:rubber"
+    },
+    "P": {
+      "item": "minecraft:stone_pressure_plate"
+    },
+    "M": {
+      "item": "mio_icif:wiring/block_eesu",
+      "type": "mio_icif:electric"
+    },
+    "C": {
+      "tag": "c:circuits/advanced"
+    }
+  },
+  "pattern": [
+    "CPC",
+    "SMS"
+  ],
+  "result": {
+    "id": "mio_icif:wiring/block_eesu_charger",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

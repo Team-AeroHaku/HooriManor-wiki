@@ -1,0 +1,31 @@
+{
+  "key": {
+    "P": {
+      "item": "mio_icif:build/block_irradiant_glass_pane"
+    },
+    "A": {
+      "tag": "c:plates/alloy"
+    },
+    "S": {
+      "item": "mio_icif:generator/block_solar_generator",
+      "type": "mio_icif:electric"
+    },
+    "C": {
+      "tag": "c:circuits/advanced"
+    },
+    "I": {
+      "tag": "c:plates/irradiant_reinforced"
+    }
+  },
+  "pattern": [
+    "PPP",
+    "ASA",
+    "CIC"
+  ],
+  "result": {
+    "id": "mio_icif:generator/block_advanced_solar_panel",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,32 @@
+{
+  "key": {
+    "S": {
+      "item": "mio_icif:generator/block_hybrid_solar_panel",
+      "type": "mio_icif:electric"
+    },
+    "C": {
+      "tag": "c:circuits/advanced"
+    },
+    "P": {
+      "tag": "c:plates/iridium"
+    },
+    "G": {
+      "item": "mio_icif:wiring/cable/block_glass_cable"
+    },
+    "T": {
+      "item": "mio_icif:wiring/transformer_hv_ev",
+      "type": "mio_icif:electric"
+    }
+  },
+  "pattern": [
+    " S ",
+    "CPC",
+    "GTG"
+  ],
+  "result": {
+    "id": "mio_icif:module/item_core_solar_array_2",
+    "count": 1
+  },
+  "category": "equipment",
+  "type": "minecraft:crafting_shaped"
+}

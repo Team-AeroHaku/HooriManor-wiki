@@ -1,0 +1,32 @@
+{
+  "power": 0.2,
+  "result": {
+    "id": "touhou_little_maid:maid_beacon",
+    "count": 1
+  },
+  "entity": "minecraft:item",
+  "lang": "jei.touhou_little_maid.altar_craft.item_craft.result",
+  "group": "altar_recipe",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "minecraft:planks"
+    },
+    {
+      "tag": "c:dyes/red"
+    },
+    {
+      "tag": "minecraft:planks"
+    },
+    {
+      "tag": "c:obsidians"
+    },
+    {
+      "tag": "c:gems/diamond"
+    },
+    {
+      "tag": "c:obsidians"
+    }
+  ],
+  "type": "touhou_little_maid:altar_recipe_serializers"
+}

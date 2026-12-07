@@ -1,0 +1,16 @@
+{
+  "key": {
+    "a": {
+      "item": "butchery:dragon_scale_block"
+    }
+  },
+  "pattern": [
+    "a"
+  ],
+  "result": {
+    "id": "butchery:dragon_scale_ingot",
+    "count": 9
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

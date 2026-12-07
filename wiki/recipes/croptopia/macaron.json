@@ -1,0 +1,26 @@
+{
+  "key": {
+    "1": {
+      "item": "minecraft:egg"
+    },
+    "2": {
+      "item": "minecraft:sugar"
+    },
+    "5": {
+      "tag": "c:almonds"
+    },
+    "6": {
+      "item": "croptopia:food_press"
+    }
+  },
+  "pattern": [
+    "122",
+    "565"
+  ],
+  "result": {
+    "id": "croptopia:macaron",
+    "count": 2
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

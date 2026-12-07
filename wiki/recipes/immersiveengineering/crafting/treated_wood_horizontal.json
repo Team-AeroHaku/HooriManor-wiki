@@ -1,0 +1,23 @@
+{
+  "key": {
+    "b": {
+      "tag": "c:creosote",
+      "amount": 1000,
+      "type": "immersiveengineering:fluid_stack"
+    },
+    "w": {
+      "tag": "minecraft:planks"
+    }
+  },
+  "pattern": [
+    "www",
+    "wbw",
+    "www"
+  ],
+  "result": {
+    "id": "immersiveengineering:treated_wood_horizontal",
+    "count": 8
+  },
+  "category": "misc",
+  "type": "immersiveengineering:shaped_fluid"
+}

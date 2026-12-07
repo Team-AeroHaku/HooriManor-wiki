@@ -1,0 +1,18 @@
+{
+  "key": {
+    "s": {
+      "item": "farmersdelight:straw"
+    }
+  },
+  "pattern": [
+    "s",
+    "s"
+  ],
+  "result": {
+    "id": "farmersdelight:rope",
+    "count": 4
+  },
+  "group": "fd_rope",
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,14 @@
+{
+  "result": {
+    "id": "butchery:cooked_dolphin_meat",
+    "count": 1
+  },
+  "experience": 1.0,
+  "cookingtime": 200,
+  "group": "dolphin",
+  "category": "misc",
+  "ingredient": {
+    "item": "butchery:raw_dolphin_meat"
+  },
+  "type": "minecraft:smelting"
+}

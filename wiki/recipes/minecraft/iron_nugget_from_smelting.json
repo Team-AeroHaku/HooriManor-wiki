@@ -23,6 +23,9 @@
       "item": "minecraft:iron_sword"
     },
     {
+      "item": "minecraft:iron_spear"
+    },
+    {
       "item": "minecraft:iron_helmet"
     },
     {
@@ -48,6 +51,9 @@
     },
     {
       "item": "minecraft:chainmail_boots"
+    },
+    {
+      "item": "minecraft:iron_nautilus_armor"
     }
   ],
   "type": "minecraft:smelting"

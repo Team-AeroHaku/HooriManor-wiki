@@ -1,0 +1,12 @@
+{
+  "result": {
+    "id": "minecraft:honeycomb",
+    "count": 2
+  },
+  "processingtime": 100,
+  "energypertick": 10,
+  "ingredient": {
+    "item": "minecraft:bee_nest"
+  },
+  "type": "mio_icif:extractor"
+}

@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "item": "minecraft:clay"
+  },
+  "result": {
+    "id": "mio_icif:resource/item_clay_dust",
+    "count": 2
+  },
+  "type": "mio_icif:powder"
+}

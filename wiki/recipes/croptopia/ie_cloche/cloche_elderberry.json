@@ -1,0 +1,22 @@
+{
+  "results": [
+    {
+      "id": "croptopia:elderberry"
+    },
+    {
+      "id": "croptopia:elderberry_seed"
+    }
+  ],
+  "input": {
+    "item": "croptopia:elderberry_seed"
+  },
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 640,
+  "render": {
+    "block": "croptopia:elderberry_crop",
+    "type": "immersiveengineering:crop"
+  },
+  "type": "immersiveengineering:cloche"
+}

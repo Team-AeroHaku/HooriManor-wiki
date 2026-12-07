@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "mio_icif:resource/item_silver_nugget",
+    "count": 9
+  },
+  "ingredients": [
+    {
+      "tag": "c:ingots/silver"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,31 @@
+{
+  "power": 0.5,
+  "result": {
+    "id": "touhou_little_maid_spell:fragrant_ingenuity",
+    "count": 1
+  },
+  "entity": "minecraft:item",
+  "group": "altar_recipe",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:strings"
+    },
+    {
+      "tag": "c:leathers"
+    },
+    {
+      "item": "minecraft:cake"
+    },
+    {
+      "tag": "c:ingots/gold"
+    },
+    {
+      "tag": "c:strings"
+    },
+    {
+      "tag": "c:leathers"
+    }
+  ],
+  "type": "touhou_little_maid:altar_recipe_serializers"
+}

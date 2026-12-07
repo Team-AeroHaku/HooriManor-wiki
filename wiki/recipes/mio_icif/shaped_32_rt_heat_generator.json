@@ -1,0 +1,25 @@
+{
+  "key": {
+    "I": {
+      "tag": "c:casings/iron"
+    },
+    "C": {
+      "item": "mio_icif:reactor/block_reactor_chamber",
+      "type": "mio_icif:electric"
+    },
+    "G": {
+      "item": "mio_icif:resource/item_heatconductor"
+    }
+  },
+  "pattern": [
+    "III",
+    "ICI",
+    "IGI"
+  ],
+  "result": {
+    "id": "mio_icif:hugenerator/block_rt_heat_generator",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

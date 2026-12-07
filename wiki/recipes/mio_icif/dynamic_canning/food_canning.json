@@ -1,0 +1,11 @@
+{
+  "processingtime": 100,
+  "energypertick": 5,
+  "can": {
+    "item": "mio_icif:normal/item_tin_empty_can"
+  },
+  "food": {
+    "tag": "mio_icif:cannable_foods"
+  },
+  "type": "mio_icif:dynamic_canning"
+}

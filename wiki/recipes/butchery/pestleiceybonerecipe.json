@@ -1,0 +1,12 @@
+{
+  "output": {
+    "id": "butchery:icey_bone_meal",
+    "count": 3
+  },
+  "ingredients": [
+    {
+      "item": "butchery:icey_bone"
+    }
+  ],
+  "type": "butchery:pestleandmortarrecipetype"
+}

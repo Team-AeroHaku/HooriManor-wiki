@@ -1,0 +1,19 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "slashblade:proudsoul_ingot",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "slashblade:proudsoul"
+    },
+    {
+      "item": "slashblade:proudsoul"
+    },
+    {
+      "item": "minecraft:iron_ingot"
+    }
+  ],
+  "type": "slashblade:proudsoul"
+}

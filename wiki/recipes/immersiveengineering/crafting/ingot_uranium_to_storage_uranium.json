@@ -1,0 +1,21 @@
+{
+  "key": {
+    "i": {
+      "item": "immersiveengineering:ingot_uranium"
+    },
+    "s": {
+      "tag": "c:ingots/uranium"
+    }
+  },
+  "pattern": [
+    "sss",
+    "sis",
+    "sss"
+  ],
+  "result": {
+    "id": "immersiveengineering:storage_uranium",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

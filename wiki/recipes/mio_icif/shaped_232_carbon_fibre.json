@@ -1,0 +1,22 @@
+{
+  "key": {
+    "C": [
+      {
+        "tag": "c:dusts/coal"
+      },
+      {
+        "tag": "c:dusts/charcoal"
+      }
+    ]
+  },
+  "pattern": [
+    "CC",
+    "CC"
+  ],
+  "result": {
+    "id": "mio_icif:resource/item_coal_fabre",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

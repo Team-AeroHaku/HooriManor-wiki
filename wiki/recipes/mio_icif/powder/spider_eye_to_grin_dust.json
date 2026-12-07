@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "item": "minecraft:spider_eye"
+  },
+  "result": {
+    "id": "mio_icif:resource/item_grin_dust",
+    "count": 2
+  },
+  "type": "mio_icif:powder"
+}

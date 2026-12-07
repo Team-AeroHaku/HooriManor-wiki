@@ -1,0 +1,13 @@
+{
+  "ingredients": [
+    {
+      "item": "create:cut_granite_slab"
+    }
+  ],
+  "results": [
+    {
+      "id": "create:polished_cut_granite_slab"
+    }
+  ],
+  "type": "create:sandpaper_polishing"
+}

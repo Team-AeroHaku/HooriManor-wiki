@@ -1,0 +1,12 @@
+{
+  "result": {
+    "id": "minecraft:gold_nugget",
+    "count": 4
+  },
+  "processingtime": 100,
+  "energypertick": 10,
+  "ingredient": {
+    "item": "minecraft:gilded_blackstone"
+  },
+  "type": "mio_icif:extractor"
+}

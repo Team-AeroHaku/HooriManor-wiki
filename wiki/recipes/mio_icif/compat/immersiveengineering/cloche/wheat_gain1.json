@@ -1,0 +1,23 @@
+{
+  "results": [
+    {
+      "id": "minecraft:wheat",
+      "count": 3
+    }
+  ],
+  "input": {
+    "plant": "mio_icif:wheat",
+    "min_gain": 8,
+    "max_gain": 15,
+    "type": "mio_icif:crop_seed"
+  },
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 640,
+  "render": {
+    "block": "minecraft:wheat",
+    "type": "immersiveengineering:crop"
+  },
+  "type": "immersiveengineering:cloche"
+}

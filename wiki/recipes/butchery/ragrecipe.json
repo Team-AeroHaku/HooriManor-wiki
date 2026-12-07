@@ -1,0 +1,17 @@
+{
+  "key": {
+    "a": {
+      "item": "minecraft:string"
+    }
+  },
+  "pattern": [
+    "aaa",
+    "aaa"
+  ],
+  "result": {
+    "id": "butchery:rag",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

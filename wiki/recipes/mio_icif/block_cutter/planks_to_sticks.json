@@ -1,0 +1,14 @@
+{
+  "energypertick": 2,
+  "count": 2,
+  "hardness": 1,
+  "ingredient": {
+    "tag": "minecraft:planks"
+  },
+  "result": {
+    "id": "minecraft:stick",
+    "count": 6
+  },
+  "processingtime": 100,
+  "type": "mio_icif:block_cutter"
+}

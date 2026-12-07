@@ -1,0 +1,25 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "hoori_cuisine:boiled_beef_sichuan_platter",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "hoori_cuisine:boiled_beef_sichuan"
+    },
+    {
+      "item": "hoori_cuisine:boiled_beef_sichuan"
+    },
+    {
+      "item": "hoori_cuisine:boiled_beef_sichuan"
+    },
+    {
+      "item": "hoori_cuisine:boiled_beef_sichuan"
+    },
+    {
+      "item": "hoori_cuisine:ceramic_plate"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

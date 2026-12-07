@@ -1,0 +1,24 @@
+{
+  "key": {
+    "I": {
+      "tag": "c:glass_blocks"
+    },
+    "#": {
+      "item": "minecraft:iron_bars"
+    },
+    "X": {
+      "item": "mio_icif:reactor/item_reactor_golden_vent"
+    }
+  },
+  "pattern": [
+    "I#I",
+    "#X#",
+    "I#I"
+  ],
+  "result": {
+    "id": "mio_icif:reactor/item_reactor_steam_vent_overclocked",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

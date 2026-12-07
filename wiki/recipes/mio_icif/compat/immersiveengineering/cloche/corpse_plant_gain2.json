@@ -1,0 +1,23 @@
+{
+  "results": [
+    {
+      "id": "minecraft:rotten_flesh",
+      "count": 4
+    }
+  ],
+  "input": {
+    "plant": "mio_icif:corpse_plant",
+    "min_gain": 16,
+    "max_gain": 23,
+    "type": "mio_icif:crop_seed"
+  },
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 1280,
+  "render": {
+    "block": "minecraft:dead_bush",
+    "type": "immersiveengineering:generic"
+  },
+  "type": "immersiveengineering:cloche"
+}

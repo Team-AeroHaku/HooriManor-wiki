@@ -1,0 +1,22 @@
+{
+  "results": [
+    {
+      "id": "minecraft:cyan_dye",
+      "count": 6
+    }
+  ],
+  "input": {
+    "plant": "mio_icif:cyazint",
+    "min_gain": 24,
+    "type": "mio_icif:crop_seed"
+  },
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 800,
+  "render": {
+    "block": "minecraft:blue_orchid",
+    "type": "immersiveengineering:generic"
+  },
+  "type": "immersiveengineering:cloche"
+}

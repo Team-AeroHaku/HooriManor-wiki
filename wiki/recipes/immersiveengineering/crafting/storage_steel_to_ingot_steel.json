@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "immersiveengineering:ingot_steel",
+    "count": 9
+  },
+  "ingredients": [
+    {
+      "item": "immersiveengineering:storage_steel"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

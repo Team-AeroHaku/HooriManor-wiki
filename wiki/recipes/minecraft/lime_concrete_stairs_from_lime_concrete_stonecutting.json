@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "item": "minecraft:lime_concrete"
+  },
+  "result": {
+    "id": "minecraft:lime_concrete_stairs",
+    "count": 1
+  },
+  "type": "minecraft:stonecutting"
+}

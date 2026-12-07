@@ -1,0 +1,35 @@
+{
+  "power": 0.5,
+  "result": {
+    "id": "touhou_little_maid:entity_placeholder",
+    "count": 1,
+    "components": {
+      "touhou_little_maid:recipe_id": "reborn_maid"
+    }
+  },
+  "entity": "touhou_little_maid:maid",
+  "lang": "jei.touhou_little_maid.altar_craft.reborn_maid.result",
+  "group": "altar_recipe",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "touhou_little_maid:film"
+    },
+    {
+      "tag": "c:gems/lapis"
+    },
+    {
+      "tag": "c:ingots/gold"
+    },
+    {
+      "tag": "c:dusts/redstone"
+    },
+    {
+      "tag": "c:ingots/iron"
+    },
+    {
+      "item": "minecraft:coal"
+    }
+  ],
+  "type": "touhou_little_maid:altar_recipe_serializers"
+}

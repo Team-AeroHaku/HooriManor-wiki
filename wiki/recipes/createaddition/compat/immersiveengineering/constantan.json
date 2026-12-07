@@ -1,0 +1,17 @@
+{
+  "ingredients": [
+    {
+      "tag": "c:ingots/nickel"
+    },
+    {
+      "tag": "c:ingots/copper"
+    }
+  ],
+  "results": [
+    {
+      "id": "immersiveengineering:ingot_constantan",
+      "count": 2
+    }
+  ],
+  "type": "create:mixing"
+}

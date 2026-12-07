@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "refurbished_furniture:mangrove_dark_ceiling_fan",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "refurbished_furniture:mangrove_light_ceiling_fan"
+    },
+    {
+      "item": "minecraft:black_dye"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

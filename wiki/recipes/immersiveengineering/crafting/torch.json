@@ -1,0 +1,25 @@
+{
+  "key": {
+    "c": {
+      "tag": "c:creosote",
+      "amount": 1000,
+      "type": "immersiveengineering:fluid_stack"
+    },
+    "s": {
+      "tag": "c:rods/wooden"
+    },
+    "w": {
+      "tag": "minecraft:wool"
+    }
+  },
+  "pattern": [
+    "wc ",
+    "sss"
+  ],
+  "result": {
+    "id": "minecraft:torch",
+    "count": 12
+  },
+  "category": "misc",
+  "type": "immersiveengineering:shaped_fluid"
+}

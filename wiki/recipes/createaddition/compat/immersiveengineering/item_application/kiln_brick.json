@@ -1,0 +1,16 @@
+{
+  "ingredients": [
+    {
+      "tag": "c:sandstone/blocks"
+    },
+    {
+      "item": "minecraft:brick"
+    }
+  ],
+  "results": [
+    {
+      "id": "immersiveengineering:alloybrick"
+    }
+  ],
+  "type": "create:item_application"
+}

@@ -1,0 +1,32 @@
+{
+  "key": {
+    "I": {
+      "item": "mio_icif:producer/block_industrial_workbench",
+      "type": "mio_icif:electric"
+    },
+    "A": {
+      "tag": "c:circuits/advanced"
+    },
+    "C": {
+      "item": "mio_icif:producer/block_machine_hull_advanced"
+    },
+    "H": {
+      "item": "mio_icif:item_tool_hammer"
+    },
+    "W": {
+      "tag": "c:tools/wrench",
+      "type": "mio_icif:electric"
+    }
+  },
+  "pattern": [
+    " I ",
+    "ACA",
+    "HWH"
+  ],
+  "result": {
+    "id": "mio_icif:producer/block_batch_crafter",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,19 @@
+{
+  "key": {
+    "a": {
+      "item": "butchery:honey_stomach"
+    },
+    "b": {
+      "item": "minecraft:glass_bottle"
+    }
+  },
+  "pattern": [
+    "ab"
+  ],
+  "result": {
+    "id": "minecraft:honey_bottle",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

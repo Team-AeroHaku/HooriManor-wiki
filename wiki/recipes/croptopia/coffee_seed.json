@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:coffee_seed",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:coffee_beans"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,27 @@
+{
+  "key": {
+    "D": {
+      "tag": "c:gems/diamond"
+    },
+    "G": {
+      "tag": "c:ingots/gold"
+    },
+    "R": {
+      "tag": "c:dusts/redstone"
+    },
+    "V": {
+      "item": "sophisticatedbackpacks:restock_upgrade"
+    }
+  },
+  "pattern": [
+    " D ",
+    "GVG",
+    "RRR"
+  ],
+  "result": {
+    "id": "sophisticatedbackpacks:advanced_restock_upgrade",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "sophisticatedcore:upgrade_next_tier"
+}

@@ -1,0 +1,31 @@
+{
+  "result": {
+    "id": "hoori_cuisine:mao_blood_curd",
+    "count": 1
+  },
+  "container": {
+    "id": "minecraft:bowl",
+    "count": 1
+  },
+  "experience": 0.35,
+  "cookingtime": 250,
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    {
+      "item": "hoori_cuisine:blood_tofu"
+    },
+    {
+      "item": "butchery:cooked_stomach"
+    },
+    {
+      "item": "butchery:cooked_intestines"
+    },
+    {
+      "item": "farmersdelight:cabbage"
+    },
+    {
+      "item": "butchery:animal_fat"
+    }
+  ],
+  "type": "farmersdelight:cooking"
+}

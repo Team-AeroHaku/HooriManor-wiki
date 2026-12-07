@@ -1,0 +1,23 @@
+{
+  "key": {
+    "b": {
+      "tag": "c:phenolic_resin",
+      "amount": 1000,
+      "type": "immersiveengineering:fluid_stack"
+    },
+    "w": {
+      "tag": "c:dusts/wood"
+    }
+  },
+  "pattern": [
+    "www",
+    "wbw",
+    "www"
+  ],
+  "result": {
+    "id": "immersiveengineering:fiberboard",
+    "count": 8
+  },
+  "category": "misc",
+  "type": "immersiveengineering:shaped_fluid"
+}

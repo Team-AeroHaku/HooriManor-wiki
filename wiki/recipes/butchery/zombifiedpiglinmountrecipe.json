@@ -1,0 +1,18 @@
+{
+  "output": {
+    "id": "butchery:zombified_piglin_head_mount",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:wheat"
+    },
+    {
+      "item": "butchery:zombified_piglin_head"
+    },
+    {
+      "item": "butchery:empty_head_mount"
+    }
+  ],
+  "type": "butchery:taxidermy"
+}

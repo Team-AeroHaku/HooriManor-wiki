@@ -1,0 +1,13 @@
+{
+  "ingredients": [
+    {
+      "tag": "c:ingots/uranium"
+    }
+  ],
+  "results": [
+    {
+      "id": "immersiveengineering:plate_uranium"
+    }
+  ],
+  "type": "createdieselgenerators:hammering"
+}

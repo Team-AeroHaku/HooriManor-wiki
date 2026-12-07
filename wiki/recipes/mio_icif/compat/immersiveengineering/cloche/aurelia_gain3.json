@@ -1,0 +1,27 @@
+{
+  "results": [
+    {
+      "id": "mio_icif:resource/item_golden_dust_small",
+      "count": 6
+    }
+  ],
+  "input": {
+    "plant": "mio_icif:aurelia",
+    "min_gain": 24,
+    "type": "mio_icif:crop_seed"
+  },
+  "soil": [
+    {
+      "tag": "c:ores/gold"
+    },
+    {
+      "tag": "c:storage_blocks/gold"
+    }
+  ],
+  "time": 1440,
+  "render": {
+    "block": "minecraft:fern",
+    "type": "immersiveengineering:generic"
+  },
+  "type": "immersiveengineering:cloche"
+}

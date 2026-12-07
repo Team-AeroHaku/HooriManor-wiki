@@ -1,0 +1,24 @@
+{
+  "result": {
+    "id": "hoori_cuisine:braised_pork_leg",
+    "count": 1
+  },
+  "experience": 0.35,
+  "cookingtime": 300,
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    {
+      "item": "butchery:raw_pork_belly"
+    },
+    {
+      "item": "butchery:salt"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "farmersdelight:onion"
+    }
+  ],
+  "type": "farmersdelight:cooking"
+}

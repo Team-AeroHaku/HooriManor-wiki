@@ -1,0 +1,18 @@
+{
+  "key": {
+    "S": {
+      "tag": "c:dusts/small_niobium"
+    }
+  },
+  "pattern": [
+    "SSS",
+    "SSS",
+    "SSS"
+  ],
+  "result": {
+    "id": "mio_icif:resource/item_niobium_dust",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

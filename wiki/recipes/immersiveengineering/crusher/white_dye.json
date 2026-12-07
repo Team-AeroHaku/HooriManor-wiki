@@ -1,0 +1,19 @@
+{
+  "result": {
+    "id": "minecraft:white_dye",
+    "count": 2
+  },
+  "input": {
+    "item": "minecraft:bone_meal"
+  },
+  "energy": 1600,
+  "secondaries": [
+    {
+      "output": {
+        "item": "minecraft:light_gray_dye"
+      },
+      "chance": 0.1
+    }
+  ],
+  "type": "immersiveengineering:crusher"
+}

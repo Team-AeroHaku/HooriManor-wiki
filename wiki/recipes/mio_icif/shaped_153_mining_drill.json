@@ -1,0 +1,23 @@
+{
+  "key": {
+    "H": {
+      "item": "mio_icif:resource/item_drill_bit"
+    },
+    "I": {
+      "tag": "c:plates/iron"
+    },
+    "B": {
+      "item": "mio_icif:item_tool_power_unit",
+      "type": "mio_icif:electric"
+    }
+  },
+  "pattern": [
+    " H ",
+    "IBI"
+  ],
+  "result": {
+    "id": "mio_icif:item_tool_iron_driller",
+    "count": 1
+  },
+  "type": "mio_icif:charge_carrying"
+}

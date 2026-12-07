@@ -1,0 +1,20 @@
+{
+  "key": {
+    "D": {
+      "item": "minecraft:pink_dye"
+    },
+    "K": {
+      "tag": "refurbished_furniture:coloured_kitchen_drawers"
+    }
+  },
+  "pattern": [
+    "D",
+    "K"
+  ],
+  "result": {
+    "id": "refurbished_furniture:pink_kitchen_drawer",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:rutabaga_seed",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:rutabagas"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

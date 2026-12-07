@@ -1,0 +1,25 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "hoori_cuisine:claypot_rice_platter",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "hoori_cuisine:claypot_rice"
+    },
+    {
+      "item": "hoori_cuisine:claypot_rice"
+    },
+    {
+      "item": "hoori_cuisine:claypot_rice"
+    },
+    {
+      "item": "hoori_cuisine:claypot_rice"
+    },
+    {
+      "item": "hoori_cuisine:ceramic_plate"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,13 @@
+{
+  "ingredients": [
+    {
+      "item": "create:cut_scoria"
+    }
+  ],
+  "results": [
+    {
+      "id": "create:polished_cut_scoria"
+    }
+  ],
+  "type": "create:sandpaper_polishing"
+}

@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "refurbished_furniture:light_blue_stool",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:light_blue_dye"
+    },
+    {
+      "tag": "refurbished_furniture:stools"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

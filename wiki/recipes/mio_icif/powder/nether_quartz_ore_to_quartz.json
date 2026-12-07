@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "item": "minecraft:nether_quartz_ore"
+  },
+  "result": {
+    "id": "minecraft:quartz",
+    "count": 2
+  },
+  "type": "mio_icif:powder"
+}

@@ -1,0 +1,10 @@
+{
+  "result": {
+    "tag": "c:dusts/steel"
+  },
+  "input": {
+    "tag": "c:ingots/steel"
+  },
+  "energy": 3000,
+  "type": "immersiveengineering:crusher"
+}

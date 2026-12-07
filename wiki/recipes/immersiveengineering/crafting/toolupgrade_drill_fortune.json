@@ -1,0 +1,29 @@
+{
+  "key": {
+    "a": {
+      "tag": "c:redstone_acid",
+      "amount": 1000,
+      "type": "immersiveengineering:fluid_stack"
+    },
+    "c": {
+      "item": "immersiveengineering:component_steel"
+    },
+    "i": {
+      "tag": "c:plates/steel"
+    },
+    "p": {
+      "item": "immersiveengineering:fluid_pipe"
+    }
+  },
+  "pattern": [
+    "ai ",
+    "iai",
+    "ppc"
+  ],
+  "result": {
+    "id": "immersiveengineering:toolupgrade_drill_fortune",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

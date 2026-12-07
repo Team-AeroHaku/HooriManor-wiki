@@ -1,0 +1,21 @@
+{
+  "materials": [
+    {
+      "ingredient": {
+        "item": "minecraft:light_gray_dye"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "tag": "refurbished_furniture:wooden_kitchen_sinks"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "id": "refurbished_furniture:light_gray_kitchen_sink",
+    "count": 1
+  },
+  "type": "refurbished_furniture:workbench_constructing"
+}

@@ -1,0 +1,13 @@
+{
+  "result": {
+    "basePredicate": {
+      "tag": "c:dusts/coal"
+    },
+    "count": 9
+  },
+  "input": {
+    "item": "minecraft:coal_block"
+  },
+  "energy": 4800,
+  "type": "immersiveengineering:crusher"
+}

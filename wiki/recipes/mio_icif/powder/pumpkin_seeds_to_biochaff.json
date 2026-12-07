@@ -1,0 +1,11 @@
+{
+  "count": 16,
+  "ingredient": {
+    "item": "minecraft:pumpkin_seeds"
+  },
+  "result": {
+    "id": "mio_icif:normal/item_biochaff",
+    "count": 1
+  },
+  "type": "mio_icif:powder"
+}

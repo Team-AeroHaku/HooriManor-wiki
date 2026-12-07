@@ -1,0 +1,17 @@
+{
+  "eu_cost": 9000000,
+  "duration": 1,
+  "process": {
+    "kind": "nuclear",
+    "from": "Fe",
+    "to": "Ir"
+  },
+  "input": {
+    "item": "minecraft:iron_ingot"
+  },
+  "result": {
+    "id": "mio_icif:resource/item_iridium",
+    "count": 1
+  },
+  "type": "mio_icif:molecular_transformer"
+}

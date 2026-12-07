@@ -1,0 +1,21 @@
+{
+  "materials": [
+    {
+      "ingredient": {
+        "item": "minecraft:orange_dye"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "tag": "refurbished_furniture:wooden_kitchen_storage_cabinets"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "id": "refurbished_furniture:orange_kitchen_storage_cabinet",
+    "count": 1
+  },
+  "type": "refurbished_furniture:workbench_constructing"
+}

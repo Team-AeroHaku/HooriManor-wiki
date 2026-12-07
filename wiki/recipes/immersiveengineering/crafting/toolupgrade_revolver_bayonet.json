@@ -1,0 +1,23 @@
+{
+  "key": {
+    "i": {
+      "tag": "c:ingots/steel"
+    },
+    "s": {
+      "item": "immersiveengineering:sword_steel"
+    },
+    "w": {
+      "tag": "c:wires/copper"
+    }
+  },
+  "pattern": [
+    "ws",
+    "iw"
+  ],
+  "result": {
+    "id": "immersiveengineering:toolupgrade_revolver_bayonet",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

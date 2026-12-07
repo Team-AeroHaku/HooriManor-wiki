@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "tag": "c:ores/copper"
+  },
+  "result": {
+    "id": "mio_icif:resource/item_copper_ore_crushed",
+    "count": 2
+  },
+  "type": "mio_icif:powder"
+}

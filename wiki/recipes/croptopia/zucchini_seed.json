@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:zucchini_seed",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:zucchini"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

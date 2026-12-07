@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "immersiveengineering:treated_door",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "immersiveengineering:treated_door_framed"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,21 @@
+{
+  "key": {
+    "R": {
+      "tag": "c:rubber"
+    },
+    "O": {
+      "item": "minecraft:yellow_dye"
+    }
+  },
+  "pattern": [
+    "R R",
+    "ROR",
+    "ROR"
+  ],
+  "result": {
+    "id": "mio_icif:armor/item_armor_hazmat_chestplate",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

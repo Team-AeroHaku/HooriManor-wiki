@@ -1,0 +1,13 @@
+{
+  "result": {
+    "id": "butchery:cooked_enderman_liver",
+    "count": 1
+  },
+  "experience": 1.0,
+  "cookingtime": 100,
+  "category": "misc",
+  "ingredient": {
+    "item": "butchery:enderman_liver"
+  },
+  "type": "minecraft:smoking"
+}

@@ -1,0 +1,14 @@
+{
+  "result": {
+    "id": "butchery:cooked_lamb_shoulder",
+    "count": 1
+  },
+  "experience": 1.0,
+  "cookingtime": 100,
+  "group": "lamb",
+  "category": "misc",
+  "ingredient": {
+    "item": "butchery:raw_lamb_shoulder"
+  },
+  "type": "minecraft:smoking"
+}

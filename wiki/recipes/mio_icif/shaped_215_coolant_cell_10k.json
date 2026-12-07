@@ -1,0 +1,22 @@
+{
+  "key": {
+    "W": {
+      "fluid": "mio_icif:coolant",
+      "type": "mio_icif:fluid_cell"
+    },
+    "T": {
+      "tag": "c:plates/tin"
+    }
+  },
+  "pattern": [
+    " T ",
+    "TWT",
+    " T "
+  ],
+  "result": {
+    "id": "mio_icif:reactor/item_reactor_collant_simple",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

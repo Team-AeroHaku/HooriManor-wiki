@@ -1,0 +1,11 @@
+{
+  "result": {
+    "tag": "c:plates/iron"
+  },
+  "input": {
+    "tag": "c:ingots/iron"
+  },
+  "mold": "immersiveengineering:mold_plate",
+  "energy": 2400,
+  "type": "immersiveengineering:metal_press"
+}

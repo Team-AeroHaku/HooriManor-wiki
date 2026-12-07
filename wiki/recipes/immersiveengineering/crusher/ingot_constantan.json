@@ -1,0 +1,10 @@
+{
+  "result": {
+    "tag": "c:dusts/constantan"
+  },
+  "input": {
+    "tag": "c:ingots/constantan"
+  },
+  "energy": 3000,
+  "type": "immersiveengineering:crusher"
+}

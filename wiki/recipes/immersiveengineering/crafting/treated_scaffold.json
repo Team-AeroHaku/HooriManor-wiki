@@ -1,0 +1,21 @@
+{
+  "key": {
+    "i": {
+      "tag": "immersiveengineering:treated_wood"
+    },
+    "s": {
+      "tag": "c:rods/treated_wood"
+    }
+  },
+  "pattern": [
+    "iii",
+    " s ",
+    "s s"
+  ],
+  "result": {
+    "id": "immersiveengineering:treated_scaffold",
+    "count": 6
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,28 @@
+{
+  "result": {
+    "id": "hoori_cuisine:miso_soup",
+    "count": 1
+  },
+  "container": {
+    "id": "minecraft:bowl",
+    "count": 1
+  },
+  "experience": 0.35,
+  "cookingtime": 150,
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    {
+      "item": "croptopia:soybean"
+    },
+    {
+      "item": "butchery:salt"
+    },
+    {
+      "item": "minecraft:dried_kelp"
+    },
+    {
+      "item": "croptopia:tofu"
+    }
+  ],
+  "type": "farmersdelight:cooking"
+}

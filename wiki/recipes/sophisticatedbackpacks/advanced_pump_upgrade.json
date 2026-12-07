@@ -1,0 +1,30 @@
+{
+  "key": {
+    "D": {
+      "tag": "c:gems/diamond"
+    },
+    "G": {
+      "tag": "c:ingots/gold"
+    },
+    "I": {
+      "item": "minecraft:dispenser"
+    },
+    "P": {
+      "item": "sophisticatedbackpacks:pump_upgrade"
+    },
+    "R": {
+      "tag": "c:dusts/redstone"
+    }
+  },
+  "pattern": [
+    "DID",
+    "GPG",
+    "RRR"
+  ],
+  "result": {
+    "id": "sophisticatedbackpacks:advanced_pump_upgrade",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "sophisticatedcore:upgrade_next_tier"
+}

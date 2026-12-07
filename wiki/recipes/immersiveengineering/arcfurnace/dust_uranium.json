@@ -1,0 +1,14 @@
+{
+  "results": [
+    {
+      "tag": "c:ingots/uranium"
+    }
+  ],
+  "time": 100,
+  "energy": 51200,
+  "input": {
+    "tag": "c:dusts/uranium"
+  },
+  "additives": [],
+  "type": "immersiveengineering:arc_furnace"
+}

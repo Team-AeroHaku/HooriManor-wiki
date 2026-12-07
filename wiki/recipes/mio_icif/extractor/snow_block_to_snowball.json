@@ -1,0 +1,12 @@
+{
+  "result": {
+    "id": "minecraft:snowball",
+    "count": 4
+  },
+  "processingtime": 100,
+  "energypertick": 10,
+  "ingredient": {
+    "item": "minecraft:snow_block"
+  },
+  "type": "mio_icif:extractor"
+}

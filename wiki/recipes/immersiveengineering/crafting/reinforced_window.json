@@ -1,0 +1,24 @@
+{
+  "key": {
+    "d": {
+      "tag": "c:plates/plastic"
+    },
+    "g": {
+      "tag": "c:glass_panes"
+    },
+    "r": {
+      "tag": "c:rods/netherite"
+    }
+  },
+  "pattern": [
+    "rgr",
+    "ddd",
+    "rgr"
+  ],
+  "result": {
+    "id": "immersiveengineering:reinforced_window",
+    "count": 4
+  },
+  "category": "misc",
+  "type": "immersiveengineering:shaped_fluid"
+}

@@ -1,0 +1,15 @@
+{
+  "result": {
+    "item": "farmersdelight:tomato_seeds"
+  },
+  "input": {
+    "item": "farmersdelight:wild_tomatoes"
+  },
+  "energy": 3200,
+  "secondaries": [
+    {
+      "item": "minecraft:green_dye"
+    }
+  ],
+  "type": "immersiveengineering:crusher"
+}

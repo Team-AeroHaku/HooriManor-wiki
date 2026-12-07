@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:cucumber_seed",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:cucumbers"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

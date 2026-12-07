@@ -1,0 +1,18 @@
+{
+  "key": {
+    "s": {
+      "tag": "c:rods/all_metal"
+    }
+  },
+  "pattern": [
+    "s s",
+    "sss",
+    "s s"
+  ],
+  "result": {
+    "id": "immersiveengineering:metal_ladder_none",
+    "count": 3
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

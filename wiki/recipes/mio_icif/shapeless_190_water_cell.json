@@ -1,0 +1,17 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "mio_icif:cell/item_cell_water",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "fluid": "minecraft:empty",
+      "type": "mio_icif:fluid_cell"
+    },
+    {
+      "item": "minecraft:water_bucket"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

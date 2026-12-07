@@ -1,0 +1,21 @@
+{
+  "key": {
+    "P": {
+      "tag": "c:plates/titanium"
+    },
+    "T": {
+      "tag": "c:storage_blocks/titanium"
+    }
+  },
+  "pattern": [
+    "PPP",
+    "TTT",
+    "PPP"
+  ],
+  "result": {
+    "id": "mio_icif:build/block_scaffold_titanium",
+    "count": 6
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

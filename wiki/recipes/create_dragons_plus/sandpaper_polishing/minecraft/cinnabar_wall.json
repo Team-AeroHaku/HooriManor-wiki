@@ -1,0 +1,13 @@
+{
+  "ingredients": [
+    {
+      "item": "minecraft:cinnabar_wall"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:polished_cinnabar_wall"
+    }
+  ],
+  "type": "create:sandpaper_polishing"
+}

@@ -1,0 +1,14 @@
+{
+  "result": {
+    "id": "butchery:cooked_evoker_meat",
+    "count": 1
+  },
+  "experience": 1.0,
+  "cookingtime": 200,
+  "group": "evoker",
+  "category": "misc",
+  "ingredient": {
+    "item": "butchery:raw_evoker_meat"
+  },
+  "type": "minecraft:campfire_cooking"
+}

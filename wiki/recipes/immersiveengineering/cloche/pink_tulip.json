@@ -1,0 +1,19 @@
+{
+  "results": [
+    {
+      "id": "minecraft:pink_tulip"
+    }
+  ],
+  "input": {
+    "item": "minecraft:pink_tulip"
+  },
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 480,
+  "render": {
+    "block": "minecraft:pink_tulip",
+    "type": "immersiveengineering:generic"
+  },
+  "type": "immersiveengineering:cloche"
+}

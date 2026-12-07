@@ -1,0 +1,17 @@
+{
+  "result": {
+    "id": "minecraft:cherry_slab",
+    "count": 2
+  },
+  "input": {
+    "item": "minecraft:cherry_planks"
+  },
+  "energy": 800,
+  "strippingSecondaries": [
+    {
+      "tag": "c:dusts/wood"
+    }
+  ],
+  "secondaryOutputs": [],
+  "type": "immersiveengineering:sawmill"
+}

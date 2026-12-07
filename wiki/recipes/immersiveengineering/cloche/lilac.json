@@ -1,0 +1,19 @@
+{
+  "results": [
+    {
+      "id": "minecraft:lilac"
+    }
+  ],
+  "input": {
+    "item": "minecraft:lilac"
+  },
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 480,
+  "render": {
+    "block": "minecraft:lilac",
+    "type": "immersiveengineering:doubleflower"
+  },
+  "type": "immersiveengineering:cloche"
+}

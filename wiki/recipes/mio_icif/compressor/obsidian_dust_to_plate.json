@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "tag": "c:dusts/obsidian"
+  },
+  "result": {
+    "id": "mio_icif:resource/item_obsidian_plate",
+    "count": 1
+  },
+  "type": "mio_icif:compressor"
+}

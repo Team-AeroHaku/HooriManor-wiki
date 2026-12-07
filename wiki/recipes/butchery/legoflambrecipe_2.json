@@ -1,0 +1,14 @@
+{
+  "result": {
+    "id": "butchery:cooked_leg_of_lamb",
+    "count": 1
+  },
+  "experience": 1.0,
+  "cookingtime": 100,
+  "group": "lamb",
+  "category": "misc",
+  "ingredient": {
+    "item": "butchery:raw_leg_of_lamb"
+  },
+  "type": "minecraft:smoking"
+}

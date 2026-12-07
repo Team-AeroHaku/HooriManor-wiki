@@ -1,0 +1,14 @@
+{
+  "result": {
+    "id": "butchery:cooked_llama_steak",
+    "count": 1
+  },
+  "experience": 1.0,
+  "cookingtime": 200,
+  "group": "llama",
+  "category": "misc",
+  "ingredient": {
+    "item": "butchery:raw_llama_steak"
+  },
+  "type": "minecraft:campfire_cooking"
+}

@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:onion_seed",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:onions"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

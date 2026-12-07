@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "tag": "c:raw_materials/titanium"
+  },
+  "result": {
+    "id": "mio_icif:resource/item_titanium_ore_crushed",
+    "count": 2
+  },
+  "type": "mio_icif:powder"
+}

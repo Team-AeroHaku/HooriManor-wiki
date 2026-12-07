@@ -1,0 +1,19 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "patchouli:guide_book",
+    "count": 1,
+    "components": {
+      "patchouli:book": "butchery:butchers_guide"
+    }
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:book"
+    },
+    {
+      "tag": "butchery:raw_meat"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

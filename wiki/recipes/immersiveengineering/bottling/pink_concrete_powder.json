@@ -1,0 +1,15 @@
+{
+  "results": [
+    {
+      "id": "minecraft:pink_concrete"
+    }
+  ],
+  "input": {
+    "item": "minecraft:pink_concrete_powder"
+  },
+  "fluid": {
+    "tag": "minecraft:water",
+    "amount": 125
+  },
+  "type": "immersiveengineering:bottling_machine"
+}

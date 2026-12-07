@@ -1,0 +1,17 @@
+{
+  "group": "bladestand",
+  "category": "misc",
+  "result": {
+    "id": "slashblade:bladestand_2",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "slashblade:proudsoul"
+    },
+    {
+      "tag": "minecraft:wooden_fences"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

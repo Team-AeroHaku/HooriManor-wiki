@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:ravioli",
+    "count": 2
+  },
+  "ingredients": [
+    {
+      "tag": "c:noodles"
+    },
+    {
+      "tag": "c:cheeses"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

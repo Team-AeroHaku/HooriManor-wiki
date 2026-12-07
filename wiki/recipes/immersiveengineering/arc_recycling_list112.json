@@ -1,0 +1,39 @@
+{
+  "results": [
+    {
+      "id": "minecraft:copper_ingot",
+      "count": 2
+    },
+    {
+      "basePredicate": {
+        "tag": "c:nuggets/copper"
+      },
+      "count": 2
+    }
+  ],
+  "time": 100,
+  "energy": 51200,
+  "input": {
+    "item": "minecraft:waxed_exposed_cut_copper"
+  },
+  "additives": [],
+  "specialRecipeType": "recycling",
+  "type": "immersiveengineering:arc_furnace",
+  "flexwiki_runtime": {
+    "kind": "ie_arc_recycling",
+    "parent_recipe": "immersiveengineering:arc_recycling_list",
+    "native_recipe_id": "immersiveengineering:arc_recycling_list112",
+    "output_basis": "undamaged_input",
+    "damage_scaled": true,
+    "fractional_outputs": [
+      {
+        "item": {
+          "id": "minecraft:copper_ingot",
+          "count": 1
+        },
+        "amount": 2.25
+      }
+    ],
+    "fractional_total": 1
+  }
+}

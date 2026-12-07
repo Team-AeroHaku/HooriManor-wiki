@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "tag": "simplymirrorsplus:mirrors"
+  },
+  "result": {
+    "id": "simplymirrorsplus:mirror_inverse_quarter_circle",
+    "count": 1
+  },
+  "type": "minecraft:stonecutting"
+}

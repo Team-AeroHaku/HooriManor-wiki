@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "croptopia:toast_with_jam",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:toasts"
+    },
+    {
+      "tag": "c:jams"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

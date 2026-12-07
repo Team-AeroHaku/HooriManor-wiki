@@ -1,0 +1,47 @@
+{
+  "results": [
+    {
+      "id": "minecraft:lingering_potion",
+      "components": {
+        "minecraft:potion_contents": {
+          "potion": "minecraft:weaving"
+        }
+      }
+    }
+  ],
+  "input": {
+    "item": "minecraft:glass_bottle"
+  },
+  "fluid": {
+    "children": [
+      {
+        "fluids": "immersiveengineering:potion",
+        "components": {
+          "minecraft:potion_contents": {
+            "potion": "minecraft:weaving"
+          },
+          "immersiveengineering:potion_bottle_type": "LINGERING"
+        },
+        "type": "neoforge:components"
+      },
+      {
+        "fluids": "create:potion",
+        "components": {
+          "minecraft:potion_contents": {
+            "potion": "minecraft:weaving"
+          },
+          "create:potion_fluid_bottle_type": "lingering"
+        },
+        "type": "neoforge:components"
+      }
+    ],
+    "type": "neoforge:compound",
+    "amount": 250
+  },
+  "type": "immersiveengineering:bottling_machine",
+  "flexwiki_runtime": {
+    "kind": "ie_generated_child",
+    "parent_recipe": "immersiveengineering:potion_bottling_list",
+    "native_recipe_id": "immersiveengineering:potion_bottling_list083"
+  }
+}

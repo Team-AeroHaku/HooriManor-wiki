@@ -1,0 +1,16 @@
+{
+  "secondaryCount": 54,
+  "primaryResult": {
+    "id": "mio_icif:resource/item_plutonium",
+    "count": 1
+  },
+  "primaryCount": 3,
+  "secondaryResult": {
+    "id": "mio_icif:resource/item_iron_dust",
+    "count": 1
+  },
+  "ingredient": {
+    "item": "mio_icif:resource/item_rtg_pellet"
+  },
+  "type": "mio_icif:centrifuge"
+}

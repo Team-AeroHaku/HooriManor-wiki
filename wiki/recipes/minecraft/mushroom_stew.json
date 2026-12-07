@@ -1,4 +1,5 @@
 {
+  "group": "mushroom_stew",
   "category": "misc",
   "result": {
     "id": "minecraft:mushroom_stew",
@@ -6,10 +7,10 @@
   },
   "ingredients": [
     {
-      "item": "minecraft:brown_mushroom"
+      "tag": "minecraft:mushrooms"
     },
     {
-      "item": "minecraft:red_mushroom"
+      "tag": "minecraft:mushrooms"
     },
     {
       "item": "minecraft:bowl"

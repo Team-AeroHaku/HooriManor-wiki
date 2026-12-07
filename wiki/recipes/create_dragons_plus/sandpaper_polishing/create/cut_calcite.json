@@ -1,0 +1,13 @@
+{
+  "ingredients": [
+    {
+      "item": "create:cut_calcite"
+    }
+  ],
+  "results": [
+    {
+      "id": "create:polished_cut_calcite"
+    }
+  ],
+  "type": "create:sandpaper_polishing"
+}

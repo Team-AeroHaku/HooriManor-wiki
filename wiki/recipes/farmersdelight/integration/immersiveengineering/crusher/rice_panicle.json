@@ -1,0 +1,15 @@
+{
+  "result": {
+    "item": "farmersdelight:rice"
+  },
+  "input": {
+    "item": "farmersdelight:rice_panicle"
+  },
+  "energy": 1600,
+  "secondaries": [
+    {
+      "item": "farmersdelight:straw"
+    }
+  ],
+  "type": "immersiveengineering:crusher"
+}

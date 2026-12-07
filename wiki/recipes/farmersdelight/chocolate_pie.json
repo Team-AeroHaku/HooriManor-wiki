@@ -1,0 +1,28 @@
+{
+  "key": {
+    "O": {
+      "item": "farmersdelight:pie_crust"
+    },
+    "c": {
+      "item": "minecraft:cocoa_beans"
+    },
+    "m": {
+      "tag": "c:drinks/milk"
+    },
+    "x": {
+      "item": "minecraft:sugar"
+    }
+  },
+  "pattern": [
+    "ccc",
+    "mmm",
+    "xOx"
+  ],
+  "result": {
+    "id": "farmersdelight:chocolate_pie",
+    "count": 1
+  },
+  "group": "fd_chocolate_pie",
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

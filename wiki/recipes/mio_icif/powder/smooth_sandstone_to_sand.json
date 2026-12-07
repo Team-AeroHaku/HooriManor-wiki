@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "item": "minecraft:smooth_sandstone"
+  },
+  "result": {
+    "id": "minecraft:sand",
+    "count": 1
+  },
+  "type": "mio_icif:powder"
+}

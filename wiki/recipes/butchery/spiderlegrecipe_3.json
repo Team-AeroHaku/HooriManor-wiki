@@ -1,0 +1,14 @@
+{
+  "result": {
+    "id": "butchery:cooked_spider_leg",
+    "count": 1
+  },
+  "experience": 1.0,
+  "cookingtime": 200,
+  "group": "spider",
+  "category": "misc",
+  "ingredient": {
+    "item": "butchery:raw_spider_leg"
+  },
+  "type": "minecraft:campfire_cooking"
+}

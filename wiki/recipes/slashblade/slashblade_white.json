@@ -1,0 +1,24 @@
+{
+  "key": {
+    "B": {
+      "item": "slashblade:slashblade_wood"
+    },
+    "G": {
+      "tag": "c:ingots/gold"
+    },
+    "L": {
+      "item": "slashblade:proudsoul_ingot"
+    }
+  },
+  "pattern": [
+    "  L",
+    " L ",
+    "BG "
+  ],
+  "result": {
+    "id": "slashblade:slashblade_white",
+    "count": 1
+  },
+  "category": "equipment",
+  "type": "slashblade:shaped_blade"
+}

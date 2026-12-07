@@ -1,0 +1,22 @@
+{
+  "result": {
+    "id": "immersiveengineering:high_power_biodiesel",
+    "amount": 100
+  },
+  "input0": {
+    "tag": "c:biodiesel",
+    "amount": 95
+  },
+  "input1": {
+    "fluids": "immersiveengineering:potion",
+    "components": {
+      "minecraft:potion_contents": {
+        "potion": "minecraft:strength"
+      }
+    },
+    "type": "neoforge:components",
+    "amount": 5
+  },
+  "energy": 80,
+  "type": "immersiveengineering:refinery"
+}

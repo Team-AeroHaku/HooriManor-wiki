@@ -1,0 +1,11 @@
+{
+  "result": {
+    "id": "minecraft:nether_wart",
+    "count": 9
+  },
+  "input": {
+    "item": "minecraft:nether_wart_block"
+  },
+  "energy": 1600,
+  "type": "immersiveengineering:crusher"
+}

@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "item": "minecraft:gravel"
+  },
+  "result": {
+    "id": "minecraft:sand",
+    "count": 1
+  },
+  "type": "mio_icif:powder"
+}

@@ -1,0 +1,22 @@
+{
+  "results": [
+    {
+      "id": "croptopia:mustard"
+    },
+    {
+      "id": "croptopia:mustard_seed"
+    }
+  ],
+  "input": {
+    "item": "croptopia:mustard_seed"
+  },
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 640,
+  "render": {
+    "block": "croptopia:mustard_crop",
+    "type": "immersiveengineering:crop"
+  },
+  "type": "immersiveengineering:cloche"
+}

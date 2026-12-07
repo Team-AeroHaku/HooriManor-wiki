@@ -1,0 +1,20 @@
+{
+  "key": {
+    "l": {
+      "item": "immersiveengineering:metal_ladder_none"
+    },
+    "s": {
+      "tag": "immersiveengineering:scaffoldings/aluminum"
+    }
+  },
+  "pattern": [
+    "s",
+    "l"
+  ],
+  "result": {
+    "id": "immersiveengineering:metal_ladder_alu",
+    "count": 3
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}
