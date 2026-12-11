@@ -1,0 +1,13 @@
+{
+  "category": "building",
+  "result": {
+    "id": "hexcasting:quenched_allay_bricks_small",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "hexcasting:quenched_allay_bricks"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

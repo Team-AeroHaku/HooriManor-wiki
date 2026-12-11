@@ -1,0 +1,18 @@
+{
+  "key": {
+    "W": {
+      "tag": "hexcasting:edified_planks"
+    }
+  },
+  "pattern": [
+    "WWW",
+    "WWW",
+    "WWW"
+  ],
+  "result": {
+    "id": "hexcasting:edified_panel",
+    "count": 9
+  },
+  "category": "building",
+  "type": "minecraft:crafting_shaped"
+}

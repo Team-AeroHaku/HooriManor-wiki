@@ -14,5 +14,381 @@
     "attribution": "MC百科热空气燃烧室条目贡献者；页面列示编辑：Nomani、雪柏ovo、轮回斩仙剑、line_S1",
     "original": "用于热气球/飞艇的热空气加热器，其上必须是密闭的由热空气气囊围成的空间才可使用，否则会漏气。\n\n给红石信号时可以产生一个上升的力（红石信号越大，所产生的热气越接近所设定上限）\n\n最大喷气上限为500m³（可往小了手动调）。\n\n当然，蓝图大炮打印出来的热空气燃烧室可自制超大数字。\n\n如果是更大的飞艇请使用蒸气喷口。\n\n获取\n\n工作台合成\n\n用途\n\n输出热空气\n\n热空气燃烧室被充能时，外观上会变成燃烧状，并能够向其上的气囊结构供应热空气。\n\n热空气燃烧室无需持续的物质投入，仅需充能即可持续输出热空气。其实际输出量取决于设定体积和充能强度S，单个燃烧室的输出体积为设定体积的S/15。\n\n燃烧室的设定体积范围为5~500m^3。如果需要驱动更大的气囊，需要启动更多燃烧室，或者改用蒸汽喷口。\n\n信息设定和显示\n\n将准星对准热空气燃烧室，可以在底座上显示其设定体积；当装备有两种护目镜其一时，可在提示框内显示该燃烧室的输出量、热气球的填充比例条、升力和总容积。\n\n将准星对准设定体积按住右键，可以拖拽设定其输出体积。\n\n热空气燃烧室可以作为显示链接器的信息来源，提供填充比例（长为14字符的进度条）和升力（kpg数值）信息。\n\n火焰性质\n\n手持灵魂沙/灵魂土右键热空气燃烧室，可以将其火焰改变为灵魂火，且不消耗该物品。这是一个纯装饰的特性，不影响工作性能，且除了拆了重装之外不能复原。\n\n当生物位于热空气燃烧室的顶部时会受到火焰伤害，伤害数值与其充能等级成正比，当充能为满级15级时，伤害为2点（♥）/0.5s。",
     "changed": false
+  },
+  {
+    "page": "create:item/crushing_wheel",
+    "source": "https://www.mcmod.cn/item/196534.html",
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "MC百科编辑者",
+    "original": "粉碎轮可执行“粉碎”类的配方，没有配方的物品会被直接销毁。\n\n粉碎轮需成对使用，粉碎轮的旋转方向必须相互配合才能进行加工。\n\n当放置一对粉碎轮后，若其中间一格没有被方块阻挡，则会自动生成一个不可见的方块：粉碎轮控制器（Crushing Wheel Controller）。一对可正常工作的粉碎轮组需要满足以下条件：二者仅间隔 1 个方块且中间未被阻挡；二者轮面平行。\n\n粉碎轮单程处理时间与四个变量有关：粉碎轮的转速(RPM)，配方处理时间(recipe duration)，输入延迟(input delay)，物品的堆栈数量(stack size)。如果两个粉碎轮的转速不同，则由坐标较小的粉碎轮决定速度。直接投放掉落物进入粉碎轮，输入延迟为 27，各种溜槽的输入延迟为 3，各种漏斗的输入延迟为 1。",
+    "changed": false
+  },
+  {
+    "page": "create:item/deployer",
+    "source": "https://www.mcmod.cn/item/227804.html",
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "MC百科编辑者",
+    "original": "机械手拥有两个模式：使用模式与攻击模式。使用扳手可以在两个模式之间切换。\n\n机械手的工作流程为：伸出 → 使用 / 攻击 → 收回 → 等待。当转速小于 4 RPM 时，按 4 RPM 计算；当转速大于 256 RPM 时，按 256 RPM 计算。\n\n在机械手的过滤器插槽放入物品 / 过滤器可以指定不能被输出的物品。当机械手进行剪取羊毛、破坏方块、杀死生物等会产生掉落物的工作时，产生的物品会直接被储存在机械手内。若此时机械手内已有物品，产物会被转移到溢出空间内，机械手会变为溢出状态并停止工作，此时需要通过物流元件将这些溢出的物品取出机械手才能继续工作。\n\n动态结构上的机械手可以自动调取动态结构存储空间内的物品并使用；也可以自动将溢出物品送入动态结构存储空间内。",
+    "changed": false
+  },
+  {
+    "page": "create:item/encased_fan",
+    "source": "https://www.mcmod.cn/item/196532.html",
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "MC百科编辑者",
+    "original": "当为其提供顺时针旋转力时，会使其产生吹力；逆时针旋转力则会使其产生吸力。风力的大小取决于转速的大小。\n\n鼓风机可以与熔岩、水等介质组合使用，对物品进行加工。当鼓风机的气流经过特定的方块时，会转变成对应的加工气流。\n\n加工所需时间的计算公式如下（时间单位：秒）：［向上取整（物品数量 / 16）］* 7.5 / 鼓风机数量。加工速度不受风速影响，仅与鼓风机数量有关。\n\n鼓风机可以与 溜槽 搭配使用，可向上吸引/向下推动溜槽中的物品。通过溜槽的吸取气流可以将掉落物吸取到溜槽内，若出口溜槽为安装了过滤的智能溜槽，则吸取气流会无视被过滤掉的物品，只会吸取对应的物品。",
+    "changed": false
+  },
+  {
+    "page": "create:item/large_water_wheel",
+    "source": "https://www.mcmod.cn/item/701491.html",
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "MC百科编辑者",
+    "original": "大型水车是水车的升级版本，占用3*3格空间。\n\n利用水流旋转产生动力，与水车相比速度减半但应力加倍。\n\n与水车相同，水流覆盖的面数对转速和应力没有任何影响。\n\n可用木板切换大型水车显示的材质。可以使用原版或其他模组的木板（具有 '#minecraft:planks' 方块标签即可），如果使用的木板具有唯一对应的原木，则水轮部分会使用对应原木的材质，否则会使用橡木的材质。",
+    "changed": false
+  },
+  {
+    "page": "create:item/mechanical_mixer",
+    "source": "https://www.mcmod.cn/item/227795.html",
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "MC百科编辑者",
+    "original": "动力搅拌器可以执行“混合搅拌”“自动搅拌”和“自动酿造”类型的配方。\n\n“自动酿造”为自动适配的 酿造台 配方，并且可以用 1 个原料制作出 4 瓶药水（使用酿造台为 3 瓶）。所有自动酿造配方都需要烈焰人燃烧室的加热。\n\n动力搅拌器需要配合 工作盆 加工物品。将动力搅拌器放置于工作盆上方第二格，当工作盆内有有效配方的物品时开始加工。\n\n动力通过侧面的齿轮传动输入（大小齿轮均可，且符合传动规则），且需要 30RPM 以上的转速才能工作。",
+    "changed": false
+  },
+  {
+    "page": "create:item/steam_engine",
+    "source": "https://www.mcmod.cn/item/608196.html",
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "MC百科编辑者",
+    "original": "蒸汽引擎须安装在 流体储罐 的任意一面，随后该流体储罐会成为 锅炉。为了使蒸汽引擎能够产出动力，需要在其前方放置 传动杆，使用物品传动杆对蒸汽引擎右击即可。\n\n锅炉产生的应力会平均分布在锅炉上每个蒸汽引擎上。单个蒸汽引擎最多能输出 16384su 应力，因此应力大于 16384su 时需要放置更多的蒸汽引擎来输出所有应力，否则剩余的应力会被浪费。安装与锅炉等级同等数量的蒸汽引擎即可完全输出锅炉的应力。\n\n当蒸汽引擎的数量已经足以输出所有应力，放置更多的蒸汽引擎不会提高效率，而是被所有蒸汽引擎平分。例如：9 级锅炉用了 18 个蒸汽引擎（18级标准），每个引擎的输出应力就变成了8192su。",
+    "changed": false
+  },
+  {
+    "page": "create:block/crushing_wheel",
+    "source": "https://www.mcmod.cn/item/196534.html",
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "MC百科编辑者",
+    "original": "粉碎轮可执行“粉碎”类的配方，没有配方的物品会被直接销毁。\n\n粉碎轮需成对使用，粉碎轮的旋转方向必须相互配合才能进行加工。\n\n当放置一对粉碎轮后，若其中间一格没有被方块阻挡，则会自动生成一个不可见的方块：粉碎轮控制器（Crushing Wheel Controller）。一对可正常工作的粉碎轮组需要满足以下条件：二者仅间隔 1 个方块且中间未被阻挡；二者轮面平行。\n\n粉碎轮单程处理时间与四个变量有关：粉碎轮的转速(RPM)，配方处理时间(recipe duration)，输入延迟(input delay)，物品的堆栈数量(stack size)。如果两个粉碎轮的转速不同，则由坐标较小的粉碎轮决定速度。直接投放掉落物进入粉碎轮，输入延迟为 27，各种溜槽的输入延迟为 3，各种漏斗的输入延迟为 1。",
+    "changed": false
+  },
+  {
+    "page": "create:block/deployer",
+    "source": "https://www.mcmod.cn/item/227804.html",
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "MC百科编辑者",
+    "original": "机械手拥有两个模式：使用模式与攻击模式。使用扳手可以在两个模式之间切换。\n\n机械手的工作流程为：伸出 → 使用 / 攻击 → 收回 → 等待。当转速小于 4 RPM 时，按 4 RPM 计算；当转速大于 256 RPM 时，按 256 RPM 计算。\n\n在机械手的过滤器插槽放入物品 / 过滤器可以指定不能被输出的物品。当机械手进行剪取羊毛、破坏方块、杀死生物等会产生掉落物的工作时，产生的物品会直接被储存在机械手内。若此时机械手内已有物品，产物会被转移到溢出空间内，机械手会变为溢出状态并停止工作，此时需要通过物流元件将这些溢出的物品取出机械手才能继续工作。\n\n动态结构上的机械手可以自动调取动态结构存储空间内的物品并使用；也可以自动将溢出物品送入动态结构存储空间内。",
+    "changed": false
+  },
+  {
+    "page": "create:block/encased_fan",
+    "source": "https://www.mcmod.cn/item/196532.html",
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "MC百科编辑者",
+    "original": "当为其提供顺时针旋转力时，会使其产生吹力；逆时针旋转力则会使其产生吸力。风力的大小取决于转速的大小。\n\n鼓风机可以与熔岩、水等介质组合使用，对物品进行加工。当鼓风机的气流经过特定的方块时，会转变成对应的加工气流。\n\n加工所需时间的计算公式如下（时间单位：秒）：［向上取整（物品数量 / 16）］* 7.5 / 鼓风机数量。加工速度不受风速影响，仅与鼓风机数量有关。\n\n鼓风机可以与 溜槽 搭配使用，可向上吸引/向下推动溜槽中的物品。通过溜槽的吸取气流可以将掉落物吸取到溜槽内，若出口溜槽为安装了过滤的智能溜槽，则吸取气流会无视被过滤掉的物品，只会吸取对应的物品。",
+    "changed": false
+  },
+  {
+    "page": "create:block/large_water_wheel",
+    "source": "https://www.mcmod.cn/item/701491.html",
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "MC百科编辑者",
+    "original": "大型水车是水车的升级版本，占用3*3格空间。\n\n利用水流旋转产生动力，与水车相比速度减半但应力加倍。\n\n与水车相同，水流覆盖的面数对转速和应力没有任何影响。\n\n可用木板切换大型水车显示的材质。可以使用原版或其他模组的木板（具有 '#minecraft:planks' 方块标签即可），如果使用的木板具有唯一对应的原木，则水轮部分会使用对应原木的材质，否则会使用橡木的材质。",
+    "changed": false
+  },
+  {
+    "page": "create:block/mechanical_mixer",
+    "source": "https://www.mcmod.cn/item/227795.html",
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "MC百科编辑者",
+    "original": "动力搅拌器可以执行“混合搅拌”“自动搅拌”和“自动酿造”类型的配方。\n\n“自动酿造”为自动适配的 酿造台 配方，并且可以用 1 个原料制作出 4 瓶药水（使用酿造台为 3 瓶）。所有自动酿造配方都需要烈焰人燃烧室的加热。\n\n动力搅拌器需要配合 工作盆 加工物品。将动力搅拌器放置于工作盆上方第二格，当工作盆内有有效配方的物品时开始加工。\n\n动力通过侧面的齿轮传动输入（大小齿轮均可，且符合传动规则），且需要 30RPM 以上的转速才能工作。",
+    "changed": false
+  },
+  {
+    "page": "create:block/steam_engine",
+    "source": "https://www.mcmod.cn/item/608196.html",
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "MC百科编辑者",
+    "original": "蒸汽引擎须安装在 流体储罐 的任意一面，随后该流体储罐会成为 锅炉。为了使蒸汽引擎能够产出动力，需要在其前方放置 传动杆，使用物品传动杆对蒸汽引擎右击即可。\n\n锅炉产生的应力会平均分布在锅炉上每个蒸汽引擎上。单个蒸汽引擎最多能输出 16384su 应力，因此应力大于 16384su 时需要放置更多的蒸汽引擎来输出所有应力，否则剩余的应力会被浪费。安装与锅炉等级同等数量的蒸汽引擎即可完全输出锅炉的应力。\n\n当蒸汽引擎的数量已经足以输出所有应力，放置更多的蒸汽引擎不会提高效率，而是被所有蒸汽引擎平分。例如：9 级锅炉用了 18 个蒸汽引擎（18级标准），每个引擎的输出应力就变成了8192su。",
+    "changed": false
+  },
+  {
+    "page": "farmersdelight:item/rich_soil",
+    "source": "https://www.mcmod.cn/item/382016.html",
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "MC百科编辑者",
+    "original": "沃土上可以直接种植部分作物，并且沃土会随机的对其生长产生加速效果，对种植在沃土上的树苗也有作用。\n\n每次沃土获得随机刻时，沃土上种植的棕色蘑菇和红色蘑菇可以生长为对应种类的菌落。版本 1.2 之后，可以无视亮度需求在沃土上种植棕色蘑菇和红色蘑菇。\n\n加速生长效果对沃土上方的草方块、草、蕨、缠怨藤、沙生灌木、菌落、野生作物和大型花无效。对于用绳加高的番茄，只对最低层的一块有效。\n\n沃土可以被锄开垦为沃土耕地。沃土耕地不会因缺水、生物踩踏或者上方是西瓜或南瓜等原因退化为沃土、泥土或有机肥料。",
+    "changed": false
+  },
+  {
+    "page": "farmersdelight:block/rich_soil",
+    "source": "https://www.mcmod.cn/item/382016.html",
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "MC百科编辑者",
+    "original": "沃土上可以直接种植部分作物，并且沃土会随机的对其生长产生加速效果，对种植在沃土上的树苗也有作用。\n\n每次沃土获得随机刻时，沃土上种植的棕色蘑菇和红色蘑菇可以生长为对应种类的菌落。版本 1.2 之后，可以无视亮度需求在沃土上种植棕色蘑菇和红色蘑菇。\n\n加速生长效果对沃土上方的草方块、草、蕨、缠怨藤、沙生灌木、菌落、野生作物和大型花无效。对于用绳加高的番茄，只对最低层的一块有效。\n\n沃土可以被锄开垦为沃土耕地。沃土耕地不会因缺水、生物踩踏或者上方是西瓜或南瓜等原因退化为沃土、泥土或有机肥料。",
+    "changed": false
+  },
+  {
+    "page": "hexcasting:item/abacus",
+    "source": "https://www.mcmod.cn/item/599699.html",
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "MC百科编辑者",
+    "original": "施法道具之一，可以较为方便地输出自身所存储的数值iota。\n\n手持算盘潜行或者使用法杖施法时滚动鼠标滚轮可以快速修改算盘所存储的数值。\n\n主手手持时修改个位数部分[-1/+1]，副手手持时修改十分位部分[+0.1/-0.1]。\n\n主手手持并且按下ctrl键时修改十位数部分[-10/+10]，副手手持并且按下ctrl键时修改百分位部分[+0.01/-0.01]。\n\n手持算盘使用 书吏之精思 即可读取所存的数值iota。",
+    "changed": false
+  },
+  {
+    "page": "hexcasting:item/akashic_bookshelf",
+    "source": "https://www.mcmod.cn/item/599745.html",
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "MC百科编辑者",
+    "original": "阿卡夏书架是阿卡夏图书馆的存储单元。\n\n每一个阿卡夏书架可存储一个任意类型的iota，根据存储iota类型的不同，阿卡夏书架可以通过红石比较器输出强度为1~6的红石信号。\n\n携带探知透镜可以查看阿卡夏书架所存储的iota，对阿卡夏书架使用空白卷轴可以将书架上的图案复制到卷轴上，潜行状态下右击阿卡夏书架可以清除阿卡夏书架上所存储的iota。",
+    "changed": false
+  },
+  {
+    "page": "hexcasting:item/akashic_ligature",
+    "source": "https://www.mcmod.cn/item/599745.html",
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "MC百科编辑者",
+    "original": "阿卡夏桥接块是阿卡夏图书馆的组成部分之一。\n\n阿卡夏桥接块本身并无存储与控制功能，但是可以用于连接阿卡夏记录与阿卡夏书架，从而有效增加阿卡夏图书馆的体积。\n\n值得一提的是，阿卡夏桥接块可以被粘性活塞推拉，而另外两种方块不能。",
+    "changed": false
+  },
+  {
+    "page": "hexcasting:item/akashic_record",
+    "source": "https://www.mcmod.cn/item/599745.html",
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "MC百科编辑者",
+    "original": "阿卡夏记录是阿卡夏图书馆的控制核心，通过对 交易等级到达大师的图书管理员 与 阿卡夏桥接块 使用 剥离意识 法术可以将阿卡夏桥接块转换成阿卡夏记录。\n\n【1.19+】阿卡夏记录不再直接参与控制阿卡夏书架存储iota，当阿卡夏记录与阿卡夏书架断开连接后，阿卡夏书架上存储的iota不会立刻消失。",
+    "changed": false
+  },
+  {
+    "page": "hexcasting:item/amethyst_dust",
+    "source": "https://www.mcmod.cn/item/599695.html",
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "MC百科编辑者",
+    "original": "破坏紫水晶簇时掉落2-4个，每级时运增加1个上限。（请注意：本模组会降低紫水晶碎片的掉率）\n\n含有10,000点媒质。\n\n同时也是本模组重要的合成材料。",
+    "changed": false
+  },
+  {
+    "page": "hexcasting:item/battery",
+    "source": "https://www.mcmod.cn/item/599705.html",
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "MC百科编辑者",
+    "original": "媒质之瓶是封装媒质的玻璃瓶，是能有效节省施法消耗的道具之一。\n\n想要制作媒质之瓶，玩家需要先找到制作试剂瓶之远古卷轴，然后将用于充能的媒质（紫水晶类物品）丢在地上以实体（掉落物）的形式存在。\n\n手持空玻璃瓶，对着媒质实体使用 意识之精思➡指南针之纯化➡意识之精思➡照准仪之纯化➡侦察员之馏化➡制作试剂瓶 法术即可制作媒质之瓶。\n\n媒质之瓶的大小取决于制作媒质之瓶时所丢出的媒质实体的媒质含量，未充满媒质的媒质之瓶可用 重新充能 法术进行媒质补充。\n\n生存模式下能制作的媒质之瓶最大容量为640个紫水晶粉（一组充能紫水晶），媒质之瓶一经制作则无法变回玻璃瓶（即使消耗完里面的媒质）。\n\n媒质之瓶可以消耗含有小数的紫水晶粉数，因此可以节省不必要的消耗。",
+    "changed": false
+  },
+  {
+    "page": "hexcasting:item/focus",
+    "source": "https://www.mcmod.cn/item/599699.html",
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "MC百科编辑者",
+    "original": "法术存储道具之一，可以存储所有类型的iota，也可以用于方便的执行较为复杂的法术。\n\n可通过与蜜脾合成用来防止 书吏之策略 修改核心的内容。\n\n使用 书吏之策略 存入iota，使用 书吏之精思 读取iota，使用 清除物品 可清除所存的iota并且去除蜜脾影响。",
+    "changed": false
+  },
+  {
+    "page": "hexcasting:item/spellbook",
+    "source": "https://www.mcmod.cn/item/599701.html",
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "MC百科编辑者",
+    "original": "法术存储道具，一共有64页，每页可存储一个独立的iota，通过铁砧可以对每一页单独命名。\n\n手持法术书潜行或者在使用法杖时滚动鼠标滚轮即可在不同页面切换，法术书可通过与蜜脾合成用来防止 书吏之策略 修改此页的内容。\n\n使用 书吏之策略 存入iota，使用 书吏之精思 读取此页iota，使用 清除物品 可清除此页iota并且去除蜜脾影响。",
+    "changed": false
+  },
+  {
+    "page": "hexcasting:item/staff/oak",
+    "source": "https://www.mcmod.cn/item/599686.html",
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "MC百科编辑者",
+    "original": "法杖是咒法学模组中最重要的道具之一，通过使用法杖绘制图案来进行施法等操作，由不同材料所做成的法杖仅有外观差别，并无实际差距。",
+    "changed": false
+  },
+  {
+    "page": "hexcasting:item/thought_knot",
+    "source": "https://www.mcmod.cn/item/599699.html",
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "MC百科编辑者",
+    "original": "结念绳通过使用线和紫水晶粉合成获取，用于作为一种比较便宜的存储iota的方式。\n\n在副手持有结念绳的情况下使用 书吏之策略 即可移除栈顶iota，并将其存储至结念绳。副手持有存有iota的结念绳使用 书吏之精思 即可读取其中的iota。\n\n存有iota的结念绳纹理上会出现一个绳结，绳结的颜色取决于其中存储的iota的类型。\n\n结念绳一旦存入iota便无法再清除或覆写，所以在存储iota时要谨慎对待。",
+    "changed": false
+  },
+  {
+    "page": "hexcasting:block/akashic_bookshelf",
+    "source": "https://www.mcmod.cn/item/599745.html",
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "MC百科编辑者",
+    "original": "阿卡夏书架是阿卡夏图书馆的存储单元。\n\n每一个阿卡夏书架可存储一个任意类型的iota，根据存储iota类型的不同，阿卡夏书架可以通过红石比较器输出强度为1~6的红石信号。\n\n携带探知透镜可以查看阿卡夏书架所存储的iota，对阿卡夏书架使用空白卷轴可以将书架上的图案复制到卷轴上，潜行状态下右击阿卡夏书架可以清除阿卡夏书架上所存储的iota。",
+    "changed": false
+  },
+  {
+    "page": "hexcasting:block/akashic_ligature",
+    "source": "https://www.mcmod.cn/item/599745.html",
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "MC百科编辑者",
+    "original": "阿卡夏桥接块是阿卡夏图书馆的组成部分之一。\n\n阿卡夏桥接块本身并无存储与控制功能，但是可以用于连接阿卡夏记录与阿卡夏书架，从而有效增加阿卡夏图书馆的体积。\n\n值得一提的是，阿卡夏桥接块可以被粘性活塞推拉，而另外两种方块不能。",
+    "changed": false
+  },
+  {
+    "page": "hexcasting:block/akashic_record",
+    "source": "https://www.mcmod.cn/item/599745.html",
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "MC百科编辑者",
+    "original": "阿卡夏记录是阿卡夏图书馆的控制核心，通过对 交易等级到达大师的图书管理员 与 阿卡夏桥接块 使用 剥离意识 法术可以将阿卡夏桥接块转换成阿卡夏记录。\n\n【1.19+】阿卡夏记录不再直接参与控制阿卡夏书架存储iota，当阿卡夏记录与阿卡夏书架断开连接后，阿卡夏书架上存储的iota不会立刻消失。",
+    "changed": false
+  },
+  {
+    "page": "immersiveengineering:item/arc_furnace",
+    "source": "https://www.mcmod.cn/item/36383.html",
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "MC百科编辑者",
+    "original": "顶部 3 格用于放入石墨电极，右上为内置储能条，最高储能 64000RF，左侧 12 格用于输入原料，右侧 4 格用于输入辅料，底部 6 格将输出成品，右下 1 格将输出矿渣。\n\n原料和辅料可从电弧炉顶部左右两导管分别输入，最高可同时冶炼 12 组物品，成品可通过电弧炉正面的通道自动输导出到与其相邻的容器或传送带里。与成品相似，矿渣可从电弧炉背面下方自动导出。能源（RF）则需要从背面上方三个接口输入，支持高压，每格物品的冶炼消耗 512RF/t，12格都有物品时，总计消耗 6144RF/t，对设备正面红色点处输入红石信号可关闭机器。\n\n石墨电极必须时刻满三根才可运行，运行时每根同时消耗耐久，石墨电极在满耐久且无耐久附魔时可续航10000s（≈2.8h）。",
+    "changed": false
+  },
+  {
+    "page": "immersiveengineering:item/biodiesel_bucket",
+    "source": "https://www.mcmod.cn/item/78232.html",
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "MC百科编辑者",
+    "original": "由乙醇和植物油在炼油厂中加工而成，用于柴油发电机发电。桶装的生物柴油，可以从炼油厂那里通过加工乙醇和植物油获得，用来给采矿机械钻和柴油发电机装填燃料。",
+    "changed": false
+  },
+  {
+    "page": "immersiveengineering:item/diesel_generator",
+    "source": "https://www.mcmod.cn/item/30958.html",
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "MC百科编辑者",
+    "original": "左面中央的红石工程块可以通入红石信号，通入红石信号会关闭机器，使用工程师螺丝刀可以反转红石信号。前面上方的三个黄点都是能量输出端，前面下侧左右的蓝点是柴油输入口。\n\n柴油发电机的功率默认为 4096RF/t，没有内部电力缓存，具有 24000mB，也即 24 桶的液体缓存，无 GUI。会将输出尽可能平均分配在所有接有可传电设备的输出端上。某个输出端电能导出速度不够时，额外的电能会浪费。在没有输出端可以输出电能时会停机（烟囱仍然冒烟，也有音效，但是不消耗燃料）。\n\n配平参考：使用 17 个园艺玻璃罩，7 个种植工业大麻，10 个种植马铃薯，配合 1 台工业挤压机，1 台工业发酵机和 1 台精炼厂，即可保证单台柴油发电机生物柴油供给充足。",
+    "changed": false
+  },
+  {
+    "page": "immersiveengineering:block/arc_furnace",
+    "source": "https://www.mcmod.cn/item/36383.html",
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "MC百科编辑者",
+    "original": "顶部 3 格用于放入石墨电极，右上为内置储能条，最高储能 64000RF，左侧 12 格用于输入原料，右侧 4 格用于输入辅料，底部 6 格将输出成品，右下 1 格将输出矿渣。\n\n原料和辅料可从电弧炉顶部左右两导管分别输入，最高可同时冶炼 12 组物品，成品可通过电弧炉正面的通道自动输导出到与其相邻的容器或传送带里。与成品相似，矿渣可从电弧炉背面下方自动导出。能源（RF）则需要从背面上方三个接口输入，支持高压，每格物品的冶炼消耗 512RF/t，12格都有物品时，总计消耗 6144RF/t，对设备正面红色点处输入红石信号可关闭机器。\n\n石墨电极必须时刻满三根才可运行，运行时每根同时消耗耐久，石墨电极在满耐久且无耐久附魔时可续航10000s（≈2.8h）。",
+    "changed": false
+  },
+  {
+    "page": "immersiveengineering:block/diesel_generator",
+    "source": "https://www.mcmod.cn/item/30958.html",
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "MC百科编辑者",
+    "original": "左面中央的红石工程块可以通入红石信号，通入红石信号会关闭机器，使用工程师螺丝刀可以反转红石信号。前面上方的三个黄点都是能量输出端，前面下侧左右的蓝点是柴油输入口。\n\n柴油发电机的功率默认为 4096RF/t，没有内部电力缓存，具有 24000mB，也即 24 桶的液体缓存，无 GUI。会将输出尽可能平均分配在所有接有可传电设备的输出端上。某个输出端电能导出速度不够时，额外的电能会浪费。在没有输出端可以输出电能时会停机（烟囱仍然冒烟，也有音效，但是不消耗燃料）。\n\n配平参考：使用 17 个园艺玻璃罩，7 个种植工业大麻，10 个种植马铃薯，配合 1 台工业挤压机，1 台工业发酵机和 1 台精炼厂，即可保证单台柴油发电机生物柴油供给充足。",
+    "changed": false
+  },
+  {
+    "page": "immersiveengineering:fluid/biodiesel",
+    "source": "https://www.mcmod.cn/item/78232.html",
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "MC百科编辑者",
+    "original": "由乙醇和植物油在炼油厂中加工而成，用于柴油发电机发电。桶装的生物柴油，可以从炼油厂那里通过加工乙醇和植物油获得，用来给采矿机械钻和柴油发电机装填燃料。",
+    "changed": false
+  },
+  {
+    "page": "immersiveengineering:fluid/biodiesel_flowing",
+    "source": "https://www.mcmod.cn/item/78232.html",
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "MC百科编辑者",
+    "original": "由乙醇和植物油在炼油厂中加工而成，用于柴油发电机发电。桶装的生物柴油，可以从炼油厂那里通过加工乙醇和植物油获得，用来给采矿机械钻和柴油发电机装填燃料。",
+    "changed": false
+  },
+  {
+    "page": "irons_spellbooks:item/alchemist_cauldron",
+    "source": "https://www.mcmod.cn/item/715507.html",
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "MC百科编辑者",
+    "original": "炼金锅有四级水位（每级 250mB，四级为 1 桶水）、四个药水位与四个材料位；所有功能均需先保持锅内有水位。\n\n法术卷轴还原为墨水：有水位时将法术卷轴放入材料位，法术卷轴会消耗并有 50% 的概率生成对应品质墨水（占用一个药水位），使用玻璃瓶右键即可取出。\n\n提升墨水品质：在药水位放入 4 瓶同级墨水，材料位投入对应升级金属——平凡墨水+铜锭→卓越墨水；卓越墨水+铁锭→高级墨水；高级墨水+金锭→史诗墨水；史诗墨水+紫水晶碎片→传说墨水。\n\n此外还可用于酿造原版药水（每次产出 4 瓶且不消耗烈焰粉）、熬煮猩红精华、制作冰霜毒液与永恒浆液以及各类模组专属药剂。",
+    "changed": false
+  },
+  {
+    "page": "irons_spellbooks:item/arcane_anvil",
+    "source": "https://www.mcmod.cn/item/699084.html",
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "MC百科编辑者",
+    "original": "可以将法术卷轴注入武器、部分高级法袍或黯淡皇冠上，使玩家在手持该武器或穿戴该装备时可按施法键施放对应法术；注入武器的法术享有 50% 的冷却缩减。\n\n使用忏悔石可将装备上已注入的法术清除（不会返还卷轴）。\n\n在 3.3.0 及之后版本中，可将法术卷轴与对应等级的墨水结合以提升卷轴等级；使用各类升级法球可为盔甲与法杖附加属性强化（默认最多可强化 3 次）。",
+    "changed": false
+  },
+  {
+    "page": "irons_spellbooks:item/inscription_table",
+    "source": "https://www.mcmod.cn/item/699103.html",
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "MC百科编辑者",
+    "original": "法术抄写台是一种占用2个方块空间的功能性方块，可用于编辑玩家的法术书内含的法术。\n\n玩家放在 Curios 饰品栏中 Spell Book 栏位内的法术书会被自动填充入编辑槽；放入法术卷轴并选定空槽位点击嵌入按钮即可将法术写入法术书（消耗卷轴）。\n\n如需回收法术卷轴，选定已嵌入法术的槽位后点击界面右下角生成的对应卷轴即可无损取回。同一种法术无法重复嵌入同一本法术书；带锁定标志的固定法术槽无法编辑或取出。",
+    "changed": false
+  },
+  {
+    "page": "irons_spellbooks:item/scroll_forge",
+    "source": "https://www.mcmod.cn/item/699147.html",
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "MC百科编辑者",
+    "original": "放置墨水，墨水的品质决定了卷轴的品质，撰写出来的法术的等级将会是该品质中最低的。\n\n放置纸，书写一张卷轴需要消耗一张纸。\n\n放置“标志性的制作素材”（标志），标志可以决定法术流派。放置标志后，会显示出可撰写的法术。部分法术可能会显示问号图样，可尝试使用更高等级的墨水来撰写。\n\n撰写完毕的卷轴只有鼠标左键将其拿出才会消耗原材料。",
+    "changed": false
+  },
+  {
+    "page": "irons_spellbooks:block/alchemist_cauldron",
+    "source": "https://www.mcmod.cn/item/715507.html",
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "MC百科编辑者",
+    "original": "炼金锅有四级水位（每级 250mB，四级为 1 桶水）、四个药水位与四个材料位；所有功能均需先保持锅内有水位。\n\n法术卷轴还原为墨水：有水位时将法术卷轴放入材料位，法术卷轴会消耗并有 50% 的概率生成对应品质墨水（占用一个药水位），使用玻璃瓶右键即可取出。\n\n提升墨水品质：在药水位放入 4 瓶同级墨水，材料位投入对应升级金属——平凡墨水+铜锭→卓越墨水；卓越墨水+铁锭→高级墨水；高级墨水+金锭→史诗墨水；史诗墨水+紫水晶碎片→传说墨水。\n\n此外还可用于酿造原版药水（每次产出 4 瓶且不消耗烈焰粉）、熬煮猩红精华、制作冰霜毒液与永恒浆液以及各类模组专属药剂。",
+    "changed": false
+  },
+  {
+    "page": "irons_spellbooks:block/arcane_anvil",
+    "source": "https://www.mcmod.cn/item/699084.html",
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "MC百科编辑者",
+    "original": "可以将法术卷轴注入武器、部分高级法袍或黯淡皇冠上，使玩家在手持该武器或穿戴该装备时可按施法键施放对应法术；注入武器的法术享有 50% 的冷却缩减。\n\n使用忏悔石可将装备上已注入的法术清除（不会返还卷轴）。\n\n在 3.3.0 及之后版本中，可将法术卷轴与对应等级的墨水结合以提升卷轴等级；使用各类升级法球可为盔甲与法杖附加属性强化（默认最多可强化 3 次）。",
+    "changed": false
+  },
+  {
+    "page": "irons_spellbooks:block/inscription_table",
+    "source": "https://www.mcmod.cn/item/699103.html",
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "MC百科编辑者",
+    "original": "法术抄写台是一种占用2个方块空间的功能性方块，可用于编辑玩家的法术书内含的法术。\n\n玩家放在 Curios 饰品栏中 Spell Book 栏位内的法术书会被自动填充入编辑槽；放入法术卷轴并选定空槽位点击嵌入按钮即可将法术写入法术书（消耗卷轴）。\n\n如需回收法术卷轴，选定已嵌入法术的槽位后点击界面右下角生成的对应卷轴即可无损取回。同一种法术无法重复嵌入同一本法术书；带锁定标志的固定法术槽无法编辑或取出。",
+    "changed": false
+  },
+  {
+    "page": "irons_spellbooks:block/scroll_forge",
+    "source": "https://www.mcmod.cn/item/699147.html",
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "MC百科编辑者",
+    "original": "放置墨水，墨水的品质决定了卷轴的品质，撰写出来的法术的等级将会是该品质中最低的。\n\n放置纸，书写一张卷轴需要消耗一张纸。\n\n放置“标志性的制作素材”（标志），标志可以决定法术流派。放置标志后，会显示出可撰写的法术。部分法术可能会显示问号图样，可尝试使用更高等级的墨水来撰写。\n\n撰写完毕的卷轴只有鼠标左键将其拿出才会消耗原材料。",
+    "changed": false
+  },
+  {
+    "page": "slashblade:item/bladestand_1",
+    "source": "https://www.mcmod.cn/item/9802.html",
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "MC百科编辑者",
+    "original": "作用：装饰、展示、附魔拔刀剑、制作刀魂结晶、制作耀偏方三八面体、制作部分拔刀剑。\n\n拔刀剑附魔方式：将拔刀剑右键放置于刀挂台上，手持带有附魔的耀魂材料（破碎的耀魂、耀魂碎片、耀魂铁锭和耀魂宝珠，即印魂）左键即可。\n\n刀挂台在未放置拔刀剑时 Shift+左键可拆除（拆除后刀挂台会消失）。刀挂台特性：在放置刀挂台的周边 1 格会反弹弓箭、三叉戟的远程攻击。",
+    "changed": false
+  },
+  {
+    "page": "sophisticatedbackpacks:item/backpack",
+    "source": "https://www.mcmod.cn/item/443458.html",
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "MC百科编辑者",
+    "original": "精妙背包可以在GUI右上角的设置目录进行背包设置、忽略整理设置、槽位记忆设置、物品显示设置。\n\n可以在手持时右键打开背包，也可以将背包放在物品栏、胸甲栏位或饰品栏内按快捷键（默认为B）打开。可以装备在胸甲栏，饰品栏位类型：背饰。\n\n手持背包shift+右键能将其放在地上，地上的背包可以shift+右键拾取。\n\n容量与升级槽阶梯：铜制 45 格（1 槽）→ 铁制 54 格（2 槽）→ 金制 81 格（3 槽，装备后猪灵中立）→ 钻石 108 格（5 槽）→ 下界合金 120 格（7 槽，掉落物防火且放置形态防爆）。",
+    "changed": false
+  },
+  {
+    "page": "toms_storage:item/inventory_connector",
+    "source": "https://www.mcmod.cn/item/360638.html",
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "MC百科编辑者",
+    "original": "放在一个容器旁（六个面皆可，甚至漏斗都算一个容器），它就可以自动识别并链接这个容器，此时右击存储连接器，将显示它链接到的容器所拥有的总空间和剩余空间格数。\n\n如果这个容器和其他容器相邻，存储连接器会将这些容器一并视为一个整体连接，其极限连接距离为欧几里得距离小于 16 格。如果将能连接的范围内全部放上容器，则最终容器们的形状类似一个直径略小于 33 格的球。\n\n一个存储连接器可以通过存储线缆连接器访问到另一个存储连接器，并通过这个连接器访问到其他容器。但不可对这个结构中的“连接器”等模组方块本体直接做物品导出，否则极易引起循环错误或卡住导出（对所连接的木桶、箱子等存储方块做物流导出是安全的）。",
+    "changed": false
+  },
+  {
+    "page": "toms_storage:block/inventory_connector",
+    "source": "https://www.mcmod.cn/item/360638.html",
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "MC百科编辑者",
+    "original": "放在一个容器旁（六个面皆可，甚至漏斗都算一个容器），它就可以自动识别并链接这个容器，此时右击存储连接器，将显示它链接到的容器所拥有的总空间和剩余空间格数。\n\n如果这个容器和其他容器相邻，存储连接器会将这些容器一并视为一个整体连接，其极限连接距离为欧几里得距离小于 16 格。如果将能连接的范围内全部放上容器，则最终容器们的形状类似一个直径略小于 33 格的球。\n\n一个存储连接器可以通过存储线缆连接器访问到另一个存储连接器，并通过这个连接器访问到其他容器。但不可对这个结构中的“连接器”等模组方块本体直接做物品导出，否则极易引起循环错误或卡住导出（对所连接的木桶、箱子等存储方块做物流导出是安全的）。",
+    "changed": false
+  },
+  {
+    "page": "touhou_little_maid:item/hakurei_gohei",
+    "source": "https://www.mcmod.cn/item/192891.html",
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "MC百科编辑者",
+    "original": "祭坛通过消耗玩家的 P 点 来合成物品和触发指定事件，玩家的 P 点可用神社庭灯存储。\n\n祭坛可用红色羊毛或红色混凝土或红木木板（20 个）和任意种类的原木或木头及其去皮变种（18 个）建造，建造完成后用博丽的御币右击红色鸟居指定位置生成祭坛。\n\n玩家按照结构建造后，右击御柱放置物品，潜行 + 右键取下物品，放置正确后消耗足够的 P 点直接合成物品或触发指定事件。安装思索模组后可以在物品栏对准御币长按 [W] 思索来查看方块结构搭建教程。",
+    "changed": false
   }
 ]

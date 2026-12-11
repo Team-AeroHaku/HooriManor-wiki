@@ -4,7 +4,7 @@
     "amount": 1000,
     "components": {
       "minecraft:potion_contents": {
-        "potion": "minecraft:strong_turtle_master"
+        "potion": "minecraft:swiftness"
       },
       "immersiveengineering:potion_bottle_type": "REGULAR"
     }
@@ -14,20 +14,20 @@
       {
         "fluids": "immersiveengineering:potion",
         "components": {
+          "immersiveengineering:potion_bottle_type": "REGULAR",
           "minecraft:potion_contents": {
-            "potion": "minecraft:turtle_master"
-          },
-          "immersiveengineering:potion_bottle_type": "REGULAR"
+            "potion": "minecraft:awkward"
+          }
         },
         "type": "neoforge:components"
       },
       {
         "fluids": "create:potion",
         "components": {
+          "create:potion_fluid_bottle_type": "regular",
           "minecraft:potion_contents": {
-            "potion": "minecraft:turtle_master"
-          },
-          "create:potion_fluid_bottle_type": "regular"
+            "potion": "minecraft:awkward"
+          }
         },
         "type": "neoforge:components"
       }
@@ -37,7 +37,7 @@
   },
   "inputs": [
     {
-      "item": "minecraft:glowstone_dust"
+      "item": "minecraft:sugar"
     }
   ],
   "energy": 6400,

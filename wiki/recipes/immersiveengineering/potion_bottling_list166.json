@@ -4,7 +4,7 @@
       "id": "immersiveengineering:bullet_potion",
       "components": {
         "minecraft:potion_contents": {
-          "potion": "minecraft:long_night_vision"
+          "potion": "minecraft:long_invisibility"
         }
       }
     }
@@ -17,20 +17,20 @@
       {
         "fluids": "immersiveengineering:potion",
         "components": {
+          "immersiveengineering:potion_bottle_type": "REGULAR",
           "minecraft:potion_contents": {
-            "potion": "minecraft:long_night_vision"
-          },
-          "immersiveengineering:potion_bottle_type": "REGULAR"
+            "potion": "minecraft:long_invisibility"
+          }
         },
         "type": "neoforge:components"
       },
       {
         "fluids": "create:potion",
         "components": {
+          "create:potion_fluid_bottle_type": "regular",
           "minecraft:potion_contents": {
-            "potion": "minecraft:long_night_vision"
-          },
-          "create:potion_fluid_bottle_type": "regular"
+            "potion": "minecraft:long_invisibility"
+          }
         },
         "type": "neoforge:components"
       }

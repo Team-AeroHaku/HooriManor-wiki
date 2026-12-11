@@ -1,16 +1,14 @@
 {
   "results": [
     {
-      "id": "minecraft:copper_ingot"
-    },
-    {
-      "tag": "c:nuggets/copper"
+      "id": "minecraft:gold_ingot",
+      "count": 5
     }
   ],
   "time": 100,
   "energy": 51200,
   "input": {
-    "item": "minecraft:exposed_cut_copper_slab"
+    "item": "butchery:gold_hammer"
   },
   "additives": [],
   "specialRecipeType": "recycling",
@@ -24,10 +22,10 @@
     "fractional_outputs": [
       {
         "item": {
-          "id": "minecraft:copper_ingot",
+          "id": "minecraft:gold_ingot",
           "count": 1
         },
-        "amount": 1.125
+        "amount": 5.0
       }
     ],
     "fractional_total": 1

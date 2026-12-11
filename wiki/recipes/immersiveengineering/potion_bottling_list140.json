@@ -4,7 +4,7 @@
       "id": "minecraft:lingering_potion",
       "components": {
         "minecraft:potion_contents": {
-          "potion": "irons_spellbooks:instant_mana_three"
+          "potion": "hexcasting:enlarge_grid"
         }
       }
     }
@@ -17,20 +17,20 @@
       {
         "fluids": "immersiveengineering:potion",
         "components": {
+          "immersiveengineering:potion_bottle_type": "LINGERING",
           "minecraft:potion_contents": {
-            "potion": "irons_spellbooks:instant_mana_three"
-          },
-          "immersiveengineering:potion_bottle_type": "LINGERING"
+            "potion": "hexcasting:enlarge_grid"
+          }
         },
         "type": "neoforge:components"
       },
       {
         "fluids": "create:potion",
         "components": {
+          "create:potion_fluid_bottle_type": "lingering",
           "minecraft:potion_contents": {
-            "potion": "irons_spellbooks:instant_mana_three"
-          },
-          "create:potion_fluid_bottle_type": "lingering"
+            "potion": "hexcasting:enlarge_grid"
+          }
         },
         "type": "neoforge:components"
       }

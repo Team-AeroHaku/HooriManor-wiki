@@ -1,14 +1,14 @@
 {
   "results": [
     {
-      "id": "mio_icif:resource/item_ingot_bronze",
+      "id": "irons_spellbooks:mithril_ingot",
       "count": 2
     }
   ],
   "time": 100,
   "energy": 51200,
   "input": {
-    "item": "mio_icif:item_tool_bronze_hoe"
+    "item": "irons_spellbooks:spellbreaker"
   },
   "additives": [],
   "specialRecipeType": "recycling",
@@ -22,7 +22,7 @@
     "fractional_outputs": [
       {
         "item": {
-          "id": "mio_icif:resource/item_ingot_bronze",
+          "id": "irons_spellbooks:mithril_ingot",
           "count": 1
         },
         "amount": 2.0

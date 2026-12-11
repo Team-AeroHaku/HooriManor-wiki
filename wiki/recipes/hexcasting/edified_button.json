@@ -1,0 +1,13 @@
+{
+  "category": "redstone",
+  "result": {
+    "id": "hexcasting:edified_button",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "hexcasting:edified_planks"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

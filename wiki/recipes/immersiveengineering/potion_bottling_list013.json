@@ -4,7 +4,7 @@
       "id": "minecraft:splash_potion",
       "components": {
         "minecraft:potion_contents": {
-          "potion": "minecraft:long_water_breathing"
+          "potion": "minecraft:long_night_vision"
         }
       }
     }
@@ -17,20 +17,20 @@
       {
         "fluids": "immersiveengineering:potion",
         "components": {
+          "immersiveengineering:potion_bottle_type": "SPLASH",
           "minecraft:potion_contents": {
-            "potion": "minecraft:long_water_breathing"
-          },
-          "immersiveengineering:potion_bottle_type": "SPLASH"
+            "potion": "minecraft:long_night_vision"
+          }
         },
         "type": "neoforge:components"
       },
       {
         "fluids": "create:potion",
         "components": {
+          "create:potion_fluid_bottle_type": "splash",
           "minecraft:potion_contents": {
-            "potion": "minecraft:long_water_breathing"
-          },
-          "create:potion_fluid_bottle_type": "splash"
+            "potion": "minecraft:long_night_vision"
+          }
         },
         "type": "neoforge:components"
       }

@@ -1,0 +1,17 @@
+{
+  "key": {
+    "#": {
+      "item": "minecraft:amethyst_block"
+    }
+  },
+  "pattern": [
+    "#",
+    "#"
+  ],
+  "result": {
+    "id": "hexcasting:amethyst_pillar",
+    "count": 2
+  },
+  "category": "building",
+  "type": "minecraft:crafting_shaped"
+}

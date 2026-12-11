@@ -1,0 +1,20 @@
+{
+  "blockIn": {
+    "block": "hexcasting:impetus/empty",
+    "type": "hexcasting:block"
+  },
+  "entityIn": {
+    "profession": "minecraft:fletcher",
+    "minLevel": 2,
+    "type": "hexcasting:villager"
+  },
+  "cost": 1000000,
+  "result": {
+    "Properties": {
+      "facing": "north",
+      "energized": "false"
+    },
+    "Name": "hexcasting:impetus/look"
+  },
+  "type": "hexcasting:brainsweep"
+}

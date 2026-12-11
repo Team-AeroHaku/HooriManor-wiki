@@ -2,18 +2,12 @@
   "results": [
     {
       "id": "create:zinc_ingot"
-    },
-    {
-      "basePredicate": {
-        "tag": "c:nuggets/zinc"
-      },
-      "count": 2
     }
   ],
   "time": 100,
   "energy": 51200,
   "input": {
-    "item": "minecraft:chain"
+    "item": "createaddition:zinc_sheet"
   },
   "additives": [],
   "specialRecipeType": "recycling",
@@ -30,7 +24,7 @@
           "id": "create:zinc_ingot",
           "count": 1
         },
-        "amount": 1.2222222222222223
+        "amount": 1.0
       }
     ],
     "fractional_total": 1

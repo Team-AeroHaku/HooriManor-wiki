@@ -6,21 +6,22 @@
   "minecraftVersion": "1.21.1",
   "neoForgeVersion": "21.1.267",
   "modVersion": "0.1.0-alpha.14",
-  "generatedAt": "2026-12-07T05:02:53.311021+00:00",
-  "fingerprint": "c6bac45edc9e375da55a2ec65eb47f7975c81887b8dab65f0a7f3b3afa869e8a",
-  "mods": 123,
-  "pages": 14959,
-  "sharedRecipes": 12853,
-  "registeredItems": 8488,
+  "generatedAt": "2026-12-10T16:26:57.323825+00:00",
+  "fingerprint": "90f1f5a0369ad3142ebdbe079b1e97d4afb360a482ec343a723159beaf84f215",
+  "mods": 129,
+  "pages": 15364,
+  "sharedRecipes": 13067,
+  "registeredItems": 8621,
   "counts": {
-    "itemAuthored": 8446,
-    "blockAuthored": 5787,
+    "itemAuthored": 8621,
+    "blockAuthored": 5857,
     "fluidAuthored": 178
   },
-  "files": 27814,
-  "bytes": 56846163,
-  "manifestBytes": 28537205,
-  "licensedFullQuotes": 2,
+  "files": 28448,
+  "images": 14,
+  "bytes": 59708802,
+  "manifestBytes": 29033431,
+  "licensedFullQuotes": 49,
   "sourceFiles": [
     {
       "path": "hoori-rewrite/addon-items.json",
@@ -103,10 +104,27 @@
       "items": 642,
       "blocks": 14,
       "fluids": 21
+    },
+    {
+      "path": "hoori-250-rewrite/foxdream-250.json",
+      "sha256": "467ab30c261e8526cf03e22ad19047ff874409e73675261a6aedb087c2c1d43c",
+      "items": 42,
+      "blocks": 1,
+      "fluids": 0
+    },
+    {
+      "path": "hoori-250-rewrite/hexcasting-250.json",
+      "sha256": "a4eead7c12e2636be7e848ed73b81499cd91222cdb4e6c4094b2040f274087c8",
+      "items": 133,
+      "blocks": 0,
+      "fluids": 0
+    },
+    {
+      "path": "hoori-250-rewrite/community-enrichments-250.json",
+      "sha256": "2e22ae4f4afb0ba489ce1f144e27cd3747f2f1b2fc3d4c23f5d798dfc17d758e",
+      "items": 30,
+      "blocks": 0,
+      "fluids": 0
     }
-  ],
-  "mergedSources": {
-    "legacyBase": "THYuyukoZLAK/HooriManor-wiki@a57dac0",
-    "latest250": "puranya/HooriManor-wiki-2.50-repo@1a9d49e1"
-  }
+  ]
 }

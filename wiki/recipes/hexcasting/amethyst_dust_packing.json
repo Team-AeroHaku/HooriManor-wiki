@@ -1,0 +1,17 @@
+{
+  "key": {
+    "X": {
+      "item": "hexcasting:amethyst_dust"
+    }
+  },
+  "pattern": [
+    "XX",
+    "XX"
+  ],
+  "result": {
+    "id": "hexcasting:amethyst_dust_block",
+    "count": 1
+  },
+  "category": "building",
+  "type": "minecraft:crafting_shaped"
+}

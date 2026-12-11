@@ -1,0 +1,13 @@
+{
+  "category": "building",
+  "result": {
+    "id": "hexcasting:slate_bricks",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "hexcasting:slate_bricks_small"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

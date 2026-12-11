@@ -4,7 +4,7 @@
     "amount": 1000,
     "components": {
       "minecraft:potion_contents": {
-        "potion": "minecraft:long_turtle_master"
+        "potion": "minecraft:long_swiftness"
       },
       "immersiveengineering:potion_bottle_type": "SPLASH"
     }
@@ -14,20 +14,20 @@
       {
         "fluids": "immersiveengineering:potion",
         "components": {
+          "immersiveengineering:potion_bottle_type": "REGULAR",
           "minecraft:potion_contents": {
-            "potion": "minecraft:long_turtle_master"
-          },
-          "immersiveengineering:potion_bottle_type": "REGULAR"
+            "potion": "minecraft:long_swiftness"
+          }
         },
         "type": "neoforge:components"
       },
       {
         "fluids": "create:potion",
         "components": {
+          "create:potion_fluid_bottle_type": "regular",
           "minecraft:potion_contents": {
-            "potion": "minecraft:long_turtle_master"
-          },
-          "create:potion_fluid_bottle_type": "regular"
+            "potion": "minecraft:long_swiftness"
+          }
         },
         "type": "neoforge:components"
       }

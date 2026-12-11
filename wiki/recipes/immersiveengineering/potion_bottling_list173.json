@@ -4,7 +4,7 @@
       "id": "immersiveengineering:bullet_potion",
       "components": {
         "minecraft:potion_contents": {
-          "potion": "minecraft:strong_leaping"
+          "potion": "irons_spellbooks:instant_mana_two"
         }
       }
     }
@@ -17,20 +17,20 @@
       {
         "fluids": "immersiveengineering:potion",
         "components": {
+          "immersiveengineering:potion_bottle_type": "REGULAR",
           "minecraft:potion_contents": {
-            "potion": "minecraft:strong_leaping"
-          },
-          "immersiveengineering:potion_bottle_type": "REGULAR"
+            "potion": "irons_spellbooks:instant_mana_two"
+          }
         },
         "type": "neoforge:components"
       },
       {
         "fluids": "create:potion",
         "components": {
+          "create:potion_fluid_bottle_type": "regular",
           "minecraft:potion_contents": {
-            "potion": "minecraft:strong_leaping"
-          },
-          "create:potion_fluid_bottle_type": "regular"
+            "potion": "irons_spellbooks:instant_mana_two"
+          }
         },
         "type": "neoforge:components"
       }

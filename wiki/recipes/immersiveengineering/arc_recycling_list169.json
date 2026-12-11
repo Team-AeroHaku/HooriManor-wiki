@@ -7,7 +7,7 @@
   "time": 100,
   "energy": 51200,
   "input": {
-    "item": "immersiveengineering:sheetmetal_iron"
+    "item": "immersiveengineering:wirecutter"
   },
   "additives": [],
   "specialRecipeType": "recycling",

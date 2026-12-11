@@ -1,24 +1,23 @@
-# 穗织庄园百科（HooriManor-wiki）
+# 穗织庄园 2.50 百科
 
 AIGC 内容注意
+穗织庄园 Ver.CN 2.50 中文游戏内百科的独立内容仓库，对应 Minecraft 1.21.1、NeoForge 21.1.267。
 
-**Hoori Manor Ver.CN 2.50**（Minecraft 1.21.1 / NeoForge 21.1.267）的官方中文游戏内百科内容仓库。
+## 接入服务器
 
-- **当前版本收录**：**14,959 篇条目**、**12,853 条配方**、**123 个模组**（共 27,814 个文件）
-
-## FlexModeWiki 配置
+在服务器实例的 `config/flexwiki-github.toml` 中配置本仓库（如服务器访问 GitHub 需要代理，可在 `proxy` 项填写 HTTP 或 SOCKS5 代理地址，或设置环境变量 `FLEXWIKI_GITHUB_PROXY`）：
 
 ```toml
 [github]
 enabled = true
-repository = "Team-AeroHaku/HooriManor-wiki"
+repository = "puranya/HooriManor-wiki-2.50-repo"
 ref = "main"
 directory = "wiki"
 proxy = ""
 ```
 
+重启服务器后，执行 `/flexwiki status` 查看已采用的仓库提交与代理状态。
+
 ## 许可与署名
 
-原创中文机制说明沿用 MIT 许可。《热空气燃烧室》的物品页和方块页保留了 MC 百科原文与署名，适用 CC BY-NC-SA 3.0。详见 [CONTENT-LICENSE.md](CONTENT-LICENSE.md)、[LICENSE-MIT.txt](LICENSE-MIT.txt) 与 [audit/licensed-quotes.json](audit/licensed-quotes.json)。
-
-对接模组：[FlexModWiki](https://github.com/THYuyukoZLAK/FlexModWiki)
+原创机制说明与 14 张机制示意图沿用 MIT 许可。部分核心机制条目保留了 MC 百科（mcmod.cn）经核验的机制原文与编辑者署名（共 49 处），适用 CC BY-NC-SA 3.0。逐项出处见 [CONTENT-LICENSE.md](CONTENT-LICENSE.md)、[LICENSE-MIT.txt](LICENSE-MIT.txt) 和 [audit/licensed-quotes.json](audit/licensed-quotes.json)。

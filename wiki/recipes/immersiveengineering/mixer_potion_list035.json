@@ -4,40 +4,18 @@
     "amount": 1000,
     "components": {
       "minecraft:potion_contents": {
-        "potion": "minecraft:weaving"
+        "potion": "minecraft:awkward"
       },
       "immersiveengineering:potion_bottle_type": "REGULAR"
     }
   },
   "fluid": {
-    "children": [
-      {
-        "fluids": "immersiveengineering:potion",
-        "components": {
-          "minecraft:potion_contents": {
-            "potion": "minecraft:awkward"
-          },
-          "immersiveengineering:potion_bottle_type": "REGULAR"
-        },
-        "type": "neoforge:components"
-      },
-      {
-        "fluids": "create:potion",
-        "components": {
-          "minecraft:potion_contents": {
-            "potion": "minecraft:awkward"
-          },
-          "create:potion_fluid_bottle_type": "regular"
-        },
-        "type": "neoforge:components"
-      }
-    ],
-    "type": "neoforge:compound",
+    "tag": "minecraft:water",
     "amount": 1000
   },
   "inputs": [
     {
-      "item": "minecraft:cobweb"
+      "item": "minecraft:nether_wart"
     }
   ],
   "energy": 6400,

@@ -4,7 +4,7 @@
       "id": "immersiveengineering:bullet_potion",
       "components": {
         "minecraft:potion_contents": {
-          "potion": "minecraft:infested"
+          "potion": "hexcasting:shrink_grid_long"
         }
       }
     }
@@ -17,20 +17,20 @@
       {
         "fluids": "immersiveengineering:potion",
         "components": {
+          "immersiveengineering:potion_bottle_type": "REGULAR",
           "minecraft:potion_contents": {
-            "potion": "minecraft:infested"
-          },
-          "immersiveengineering:potion_bottle_type": "REGULAR"
+            "potion": "hexcasting:shrink_grid_long"
+          }
         },
         "type": "neoforge:components"
       },
       {
         "fluids": "create:potion",
         "components": {
+          "create:potion_fluid_bottle_type": "regular",
           "minecraft:potion_contents": {
-            "potion": "minecraft:infested"
-          },
-          "create:potion_fluid_bottle_type": "regular"
+            "potion": "hexcasting:shrink_grid_long"
+          }
         },
         "type": "neoforge:components"
       }

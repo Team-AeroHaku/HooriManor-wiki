@@ -1,0 +1,20 @@
+{
+  "blockIn": {
+    "block": "hexcasting:impetus/empty",
+    "type": "hexcasting:block"
+  },
+  "entityIn": {
+    "profession": "minecraft:toolsmith",
+    "minLevel": 2,
+    "type": "hexcasting:villager"
+  },
+  "cost": 1000000,
+  "result": {
+    "Properties": {
+      "facing": "north",
+      "energized": "false"
+    },
+    "Name": "hexcasting:impetus/rightclick"
+  },
+  "type": "hexcasting:brainsweep"
+}

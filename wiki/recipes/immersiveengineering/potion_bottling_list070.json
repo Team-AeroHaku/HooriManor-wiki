@@ -4,7 +4,7 @@
       "id": "minecraft:splash_potion",
       "components": {
         "minecraft:potion_contents": {
-          "potion": "minecraft:slow_falling"
+          "potion": "minecraft:infested"
         }
       }
     }
@@ -17,20 +17,20 @@
       {
         "fluids": "immersiveengineering:potion",
         "components": {
+          "immersiveengineering:potion_bottle_type": "SPLASH",
           "minecraft:potion_contents": {
-            "potion": "minecraft:slow_falling"
-          },
-          "immersiveengineering:potion_bottle_type": "SPLASH"
+            "potion": "minecraft:infested"
+          }
         },
         "type": "neoforge:components"
       },
       {
         "fluids": "create:potion",
         "components": {
+          "create:potion_fluid_bottle_type": "splash",
           "minecraft:potion_contents": {
-            "potion": "minecraft:slow_falling"
-          },
-          "create:potion_fluid_bottle_type": "splash"
+            "potion": "minecraft:infested"
+          }
         },
         "type": "neoforge:components"
       }

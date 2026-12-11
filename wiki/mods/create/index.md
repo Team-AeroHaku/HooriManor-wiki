@@ -2,6 +2,10 @@
 
 机械动力用旋转、应力和动态结构组织生产。从动力源与基础传动开始，可以建立物品加工、流体输送、自动仓储与列车运输系统。
 
+![机械动力：转速 (RPM)、应力 (SU) 与蒸汽锅炉分级动力链](../../assets/images/create/stress_boiler_flow.png)
+
+![机械动力 & 龙+：鼓风机六大批量加工介质与耗时公式](../../assets/images/create/bulk_fan_processing.png)
+
 ### 内容
 
 - [物品](wiki:create:category/item)

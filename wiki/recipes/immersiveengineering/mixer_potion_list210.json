@@ -4,7 +4,7 @@
     "amount": 1000,
     "components": {
       "minecraft:potion_contents": {
-        "potion": "minecraft:strong_slowness"
+        "potion": "minecraft:strong_swiftness"
       },
       "immersiveengineering:potion_bottle_type": "REGULAR"
     }
@@ -14,20 +14,20 @@
       {
         "fluids": "immersiveengineering:potion",
         "components": {
+          "immersiveengineering:potion_bottle_type": "REGULAR",
           "minecraft:potion_contents": {
-            "potion": "minecraft:slowness"
-          },
-          "immersiveengineering:potion_bottle_type": "REGULAR"
+            "potion": "minecraft:swiftness"
+          }
         },
         "type": "neoforge:components"
       },
       {
         "fluids": "create:potion",
         "components": {
+          "create:potion_fluid_bottle_type": "regular",
           "minecraft:potion_contents": {
-            "potion": "minecraft:slowness"
-          },
-          "create:potion_fluid_bottle_type": "regular"
+            "potion": "minecraft:swiftness"
+          }
         },
         "type": "neoforge:components"
       }

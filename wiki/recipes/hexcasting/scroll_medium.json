@@ -1,0 +1,21 @@
+{
+  "key": {
+    "A": {
+      "item": "hexcasting:amethyst_dust"
+    },
+    "P": {
+      "item": "minecraft:paper"
+    }
+  },
+  "pattern": [
+    "  A",
+    "PP ",
+    "PP "
+  ],
+  "result": {
+    "id": "hexcasting:scroll_medium",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

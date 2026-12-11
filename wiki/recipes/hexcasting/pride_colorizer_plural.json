@@ -1,0 +1,21 @@
+{
+  "key": {
+    "C": {
+      "item": "minecraft:repeater"
+    },
+    "D": {
+      "item": "hexcasting:amethyst_dust"
+    }
+  },
+  "pattern": [
+    " D ",
+    "DCD",
+    " D "
+  ],
+  "result": {
+    "id": "hexcasting:pride_colorizer_plural",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

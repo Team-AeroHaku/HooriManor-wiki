@@ -1,0 +1,27 @@
+{
+  "key": {
+    "A": {
+      "item": "hexcasting:charged_amethyst"
+    },
+    "G": {
+      "tag": "c:dusts/glowstone"
+    },
+    "L": {
+      "tag": "c:leathers"
+    },
+    "P": {
+      "item": "minecraft:paper"
+    }
+  },
+  "pattern": [
+    "GLG",
+    "PAP",
+    "GLG"
+  ],
+  "result": {
+    "id": "hexcasting:focus",
+    "count": 1
+  },
+  "category": "equipment",
+  "type": "minecraft:crafting_shaped"
+}

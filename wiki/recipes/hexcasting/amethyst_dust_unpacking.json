@@ -1,0 +1,13 @@
+{
+  "category": "building",
+  "result": {
+    "id": "hexcasting:amethyst_dust",
+    "count": 4
+  },
+  "ingredients": [
+    {
+      "item": "hexcasting:amethyst_dust_block"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

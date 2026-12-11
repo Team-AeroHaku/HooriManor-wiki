@@ -1,16 +1,19 @@
 {
   "results": [
     {
+      "id": "immersiveengineering:ingot_steel"
+    },
+    {
       "basePredicate": {
         "tag": "c:nuggets/adviron"
       },
-      "count": 6
+      "count": 4
     }
   ],
   "time": 100,
   "energy": 51200,
   "input": {
-    "item": "immersiveengineering:steel_scaffolding_standard"
+    "item": "immersiveengineering:gunpart_barrel"
   },
   "additives": [],
   "specialRecipeType": "recycling",
@@ -27,7 +30,7 @@
           "id": "immersiveengineering:ingot_steel",
           "count": 1
         },
-        "amount": 0.75
+        "amount": 1.5
       }
     ],
     "fractional_total": 1

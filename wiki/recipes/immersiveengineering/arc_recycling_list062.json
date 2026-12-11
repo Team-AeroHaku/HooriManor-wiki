@@ -1,14 +1,14 @@
 {
   "results": [
     {
-      "id": "irons_spellbooks:mithril_ingot",
+      "id": "immersiveengineering:ingot_steel",
       "count": 2
     }
   ],
   "time": 100,
   "energy": 51200,
   "input": {
-    "item": "irons_spellbooks:spellbreaker"
+    "item": "immersiveengineering:steel_door"
   },
   "additives": [],
   "specialRecipeType": "recycling",
@@ -22,7 +22,7 @@
     "fractional_outputs": [
       {
         "item": {
-          "id": "irons_spellbooks:mithril_ingot",
+          "id": "immersiveengineering:ingot_steel",
           "count": 1
         },
         "amount": 2.0

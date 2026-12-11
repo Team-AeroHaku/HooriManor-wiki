@@ -2,6 +2,8 @@
 
 法术与魔法书提供卷轴学习、法术书施法、学派装备和魔法加工。法术、法力、冷却与装备属性共同决定施法方式。
 
+![Iron 的法术与魔法书：炼金锅→卷轴撰写台→抄写台→奥术铁砧闭环](../../assets/images/irons_spellbooks/spell_craft_loop.png)
+
 ### 内容
 
 - [物品](wiki:irons_spellbooks:category/item)
@@ -23,6 +25,6 @@
 - [唤魔者魔典](wiki:irons_spellbooks:item/evoker_spell_book)
 - [学徒法术书](wiki:irons_spellbooks:item/gold_spell_book)
 - [霜印之书](wiki:irons_spellbooks:item/ice_spell_book)
-- [法术抄写台](wiki:irons_spellbooks:item/inscription_table)
 - [铁箍书卷](wiki:irons_spellbooks:item/iron_spell_book)
 - [传说墨水](wiki:irons_spellbooks:item/legendary_ink)
+- [irons_spellbooks:legendary_spell_book](wiki:irons_spellbooks:item/legendary_spell_book)

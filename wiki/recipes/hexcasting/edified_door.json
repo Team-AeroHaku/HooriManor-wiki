@@ -1,0 +1,18 @@
+{
+  "key": {
+    "W": {
+      "tag": "hexcasting:edified_planks"
+    }
+  },
+  "pattern": [
+    "WW",
+    "WW",
+    "WW"
+  ],
+  "result": {
+    "id": "hexcasting:edified_door",
+    "count": 3
+  },
+  "category": "redstone",
+  "type": "minecraft:crafting_shaped"
+}

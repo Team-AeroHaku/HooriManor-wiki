@@ -1,16 +1,14 @@
 {
   "results": [
     {
-      "basePredicate": {
-        "tag": "c:nuggets/netherite"
-      },
-      "count": 4
+      "id": "immersiveengineering:ingot_steel",
+      "count": 13
     }
   ],
   "time": 100,
   "energy": 51200,
   "input": {
-    "item": "immersiveengineering:stick_netherite"
+    "item": "immersiveengineering:drillhead_steel"
   },
   "additives": [],
   "specialRecipeType": "recycling",
@@ -24,10 +22,10 @@
     "fractional_outputs": [
       {
         "item": {
-          "id": "minecraft:netherite_ingot",
+          "id": "immersiveengineering:ingot_steel",
           "count": 1
         },
-        "amount": 0.5
+        "amount": 13.0
       }
     ],
     "fractional_total": 1

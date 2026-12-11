@@ -2,7 +2,7 @@
   "results": [
     {
       "basePredicate": {
-        "tag": "c:nuggets/aluminum"
+        "tag": "c:nuggets/iron"
       },
       "count": 4
     }
@@ -10,7 +10,7 @@
   "time": 100,
   "energy": 51200,
   "input": {
-    "item": "immersiveengineering:wire_aluminum"
+    "item": "immersiveengineering:screwdriver"
   },
   "additives": [],
   "specialRecipeType": "recycling",
@@ -24,7 +24,7 @@
     "fractional_outputs": [
       {
         "item": {
-          "id": "immersiveengineering:ingot_aluminum",
+          "id": "minecraft:iron_ingot",
           "count": 1
         },
         "amount": 0.5

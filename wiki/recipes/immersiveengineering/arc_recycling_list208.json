@@ -1,16 +1,16 @@
 {
   "results": [
     {
-      "id": "immersiveengineering:ingot_steel"
-    },
-    {
-      "tag": "c:nuggets/adviron"
+      "basePredicate": {
+        "tag": "c:nuggets/adviron"
+      },
+      "count": 3
     }
   ],
   "time": 100,
   "energy": 51200,
   "input": {
-    "item": "immersiveengineering:stairs_steel_scaffolding_grate_top"
+    "item": "immersiveengineering:slab_steel_scaffolding_grate_top"
   },
   "additives": [],
   "specialRecipeType": "recycling",
@@ -27,7 +27,7 @@
           "id": "immersiveengineering:ingot_steel",
           "count": 1
         },
-        "amount": 1.125
+        "amount": 0.375
       }
     ],
     "fractional_total": 1

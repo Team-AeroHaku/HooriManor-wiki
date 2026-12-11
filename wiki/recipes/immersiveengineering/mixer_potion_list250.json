@@ -4,7 +4,7 @@
     "amount": 1000,
     "components": {
       "minecraft:potion_contents": {
-        "potion": "minecraft:strong_harming"
+        "potion": "minecraft:harming"
       },
       "immersiveengineering:potion_bottle_type": "REGULAR"
     }
@@ -14,20 +14,20 @@
       {
         "fluids": "immersiveengineering:potion",
         "components": {
+          "immersiveengineering:potion_bottle_type": "REGULAR",
           "minecraft:potion_contents": {
-            "potion": "minecraft:strong_poison"
-          },
-          "immersiveengineering:potion_bottle_type": "REGULAR"
+            "potion": "minecraft:healing"
+          }
         },
         "type": "neoforge:components"
       },
       {
         "fluids": "create:potion",
         "components": {
+          "create:potion_fluid_bottle_type": "regular",
           "minecraft:potion_contents": {
-            "potion": "minecraft:strong_poison"
-          },
-          "create:potion_fluid_bottle_type": "regular"
+            "potion": "minecraft:healing"
+          }
         },
         "type": "neoforge:components"
       }

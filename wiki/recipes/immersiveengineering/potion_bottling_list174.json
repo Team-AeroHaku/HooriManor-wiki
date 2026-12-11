@@ -4,7 +4,7 @@
       "id": "immersiveengineering:bullet_potion",
       "components": {
         "minecraft:potion_contents": {
-          "potion": "minecraft:harming"
+          "potion": "minecraft:fire_resistance"
         }
       }
     }
@@ -17,20 +17,20 @@
       {
         "fluids": "immersiveengineering:potion",
         "components": {
+          "immersiveengineering:potion_bottle_type": "REGULAR",
           "minecraft:potion_contents": {
-            "potion": "minecraft:harming"
-          },
-          "immersiveengineering:potion_bottle_type": "REGULAR"
+            "potion": "minecraft:fire_resistance"
+          }
         },
         "type": "neoforge:components"
       },
       {
         "fluids": "create:potion",
         "components": {
+          "create:potion_fluid_bottle_type": "regular",
           "minecraft:potion_contents": {
-            "potion": "minecraft:harming"
-          },
-          "create:potion_fluid_bottle_type": "regular"
+            "potion": "minecraft:fire_resistance"
+          }
         },
         "type": "neoforge:components"
       }

@@ -4,7 +4,7 @@
     "amount": 1000,
     "components": {
       "minecraft:potion_contents": {
-        "potion": "minecraft:long_leaping"
+        "potion": "minecraft:slowness"
       },
       "immersiveengineering:potion_bottle_type": "LINGERING"
     }
@@ -14,20 +14,20 @@
       {
         "fluids": "immersiveengineering:potion",
         "components": {
+          "immersiveengineering:potion_bottle_type": "LINGERING",
           "minecraft:potion_contents": {
             "potion": "minecraft:leaping"
-          },
-          "immersiveengineering:potion_bottle_type": "LINGERING"
+          }
         },
         "type": "neoforge:components"
       },
       {
         "fluids": "create:potion",
         "components": {
+          "create:potion_fluid_bottle_type": "lingering",
           "minecraft:potion_contents": {
             "potion": "minecraft:leaping"
-          },
-          "create:potion_fluid_bottle_type": "lingering"
+          }
         },
         "type": "neoforge:components"
       }
@@ -37,7 +37,7 @@
   },
   "inputs": [
     {
-      "item": "minecraft:redstone"
+      "item": "minecraft:fermented_spider_eye"
     }
   ],
   "energy": 6400,

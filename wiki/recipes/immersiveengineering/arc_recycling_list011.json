@@ -1,13 +1,13 @@
 {
   "results": [
     {
-      "id": "minecraft:copper_ingot"
+      "id": "minecraft:gold_ingot"
     }
   ],
   "time": 100,
   "energy": 51200,
   "input": {
-    "item": "mio_icif:resource/item_copper_plate"
+    "item": "farmersdelight:golden_knife"
   },
   "additives": [],
   "specialRecipeType": "recycling",
@@ -21,7 +21,7 @@
     "fractional_outputs": [
       {
         "item": {
-          "id": "minecraft:copper_ingot",
+          "id": "minecraft:gold_ingot",
           "count": 1
         },
         "amount": 1.0

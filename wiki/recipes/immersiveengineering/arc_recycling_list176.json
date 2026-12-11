@@ -1,20 +1,14 @@
 {
   "results": [
     {
-      "id": "immersiveengineering:ingot_steel",
-      "count": 3
-    },
-    {
-      "basePredicate": {
-        "tag": "c:nuggets/adviron"
-      },
-      "count": 3
+      "id": "minecraft:copper_ingot",
+      "count": 2
     }
   ],
   "time": 100,
   "energy": 51200,
   "input": {
-    "item": "immersiveengineering:steel_post"
+    "item": "butchery:copper_hacksaw"
   },
   "additives": [],
   "specialRecipeType": "recycling",
@@ -28,10 +22,10 @@
     "fractional_outputs": [
       {
         "item": {
-          "id": "immersiveengineering:ingot_steel",
+          "id": "minecraft:copper_ingot",
           "count": 1
         },
-        "amount": 3.3333333333333335
+        "amount": 2.0
       }
     ],
     "fractional_total": 1

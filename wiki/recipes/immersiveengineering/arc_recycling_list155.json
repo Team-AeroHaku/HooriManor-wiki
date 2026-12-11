@@ -1,14 +1,14 @@
 {
   "results": [
     {
-      "id": "minecraft:copper_ingot",
+      "id": "mio_icif:resource/item_ingot_bronze",
       "count": 3
     }
   ],
   "time": 100,
   "energy": 51200,
   "input": {
-    "item": "minecraft:lightning_rod"
+    "item": "mio_icif:item_tool_bronze_pickaxe"
   },
   "additives": [],
   "specialRecipeType": "recycling",
@@ -22,7 +22,7 @@
     "fractional_outputs": [
       {
         "item": {
-          "id": "minecraft:copper_ingot",
+          "id": "mio_icif:resource/item_ingot_bronze",
           "count": 1
         },
         "amount": 3.0

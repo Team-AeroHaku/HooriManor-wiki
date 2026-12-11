@@ -1,0 +1,50 @@
+{
+  "result": {
+    "id": "immersiveengineering:potion",
+    "amount": 1000,
+    "components": {
+      "minecraft:potion_contents": {
+        "potion": "minecraft:long_slowness"
+      },
+      "immersiveengineering:potion_bottle_type": "LINGERING"
+    }
+  },
+  "fluid": {
+    "children": [
+      {
+        "fluids": "immersiveengineering:potion",
+        "components": {
+          "immersiveengineering:potion_bottle_type": "SPLASH",
+          "minecraft:potion_contents": {
+            "potion": "minecraft:long_slowness"
+          }
+        },
+        "type": "neoforge:components"
+      },
+      {
+        "fluids": "create:potion",
+        "components": {
+          "create:potion_fluid_bottle_type": "splash",
+          "minecraft:potion_contents": {
+            "potion": "minecraft:long_slowness"
+          }
+        },
+        "type": "neoforge:components"
+      }
+    ],
+    "type": "neoforge:compound",
+    "amount": 1000
+  },
+  "inputs": [
+    {
+      "item": "minecraft:dragon_breath"
+    }
+  ],
+  "energy": 6400,
+  "type": "immersiveengineering:mixer",
+  "flexwiki_runtime": {
+    "kind": "ie_generated_child",
+    "parent_recipe": "immersiveengineering:mixer_potion_list",
+    "native_recipe_id": "immersiveengineering:mixer_potion_list279"
+  }
+}

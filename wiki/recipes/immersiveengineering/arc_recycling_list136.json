@@ -1,14 +1,14 @@
 {
   "results": [
     {
-      "id": "minecraft:iron_ingot",
+      "id": "minecraft:copper_ingot",
       "count": 2
     }
   ],
   "time": 100,
   "energy": 51200,
   "input": {
-    "item": "butchery:iron_skinning_knife"
+    "item": "butchery:copper_skinning_knife"
   },
   "additives": [],
   "specialRecipeType": "recycling",
@@ -22,7 +22,7 @@
     "fractional_outputs": [
       {
         "item": {
-          "id": "minecraft:iron_ingot",
+          "id": "minecraft:copper_ingot",
           "count": 1
         },
         "amount": 2.0

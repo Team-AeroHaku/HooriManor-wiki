@@ -4,7 +4,7 @@
     "amount": 1000,
     "components": {
       "minecraft:potion_contents": {
-        "potion": "minecraft:strong_healing"
+        "potion": "minecraft:oozing"
       },
       "immersiveengineering:potion_bottle_type": "LINGERING"
     }
@@ -14,20 +14,20 @@
       {
         "fluids": "immersiveengineering:potion",
         "components": {
+          "immersiveengineering:potion_bottle_type": "LINGERING",
           "minecraft:potion_contents": {
-            "potion": "minecraft:healing"
-          },
-          "immersiveengineering:potion_bottle_type": "LINGERING"
+            "potion": "minecraft:awkward"
+          }
         },
         "type": "neoforge:components"
       },
       {
         "fluids": "create:potion",
         "components": {
+          "create:potion_fluid_bottle_type": "lingering",
           "minecraft:potion_contents": {
-            "potion": "minecraft:healing"
-          },
-          "create:potion_fluid_bottle_type": "lingering"
+            "potion": "minecraft:awkward"
+          }
         },
         "type": "neoforge:components"
       }
@@ -37,7 +37,7 @@
   },
   "inputs": [
     {
-      "item": "minecraft:glowstone_dust"
+      "item": "minecraft:slime_block"
     }
   ],
   "energy": 6400,

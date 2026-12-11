@@ -1,14 +1,16 @@
 {
   "results": [
     {
-      "id": "immersiveengineering:ingot_steel",
-      "count": 7
+      "basePredicate": {
+        "tag": "c:nuggets/adviron"
+      },
+      "count": 4
     }
   ],
   "time": 100,
   "energy": 51200,
   "input": {
-    "item": "immersiveengineering:armor_steel_leggings"
+    "item": "immersiveengineering:stick_steel"
   },
   "additives": [],
   "specialRecipeType": "recycling",
@@ -25,7 +27,7 @@
           "id": "immersiveengineering:ingot_steel",
           "count": 1
         },
-        "amount": 7.0
+        "amount": 0.5
       }
     ],
     "fractional_total": 1

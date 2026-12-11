@@ -1,0 +1,68 @@
+{
+  "sequence": [
+    {
+      "ingredients": [
+        [
+          {
+            "item": "railways:track_incomplete_hexcasting_edified_narrow"
+          },
+          {
+            "tag": "railways:compat_slabs/hexcasting/edified"
+          }
+        ]
+      ],
+      "results": [
+        {
+          "id": "railways:track_incomplete_hexcasting_edified_narrow"
+        }
+      ],
+      "type": "create:cutting"
+    },
+    {
+      "ingredients": [
+        {
+          "item": "railways:track_incomplete_hexcasting_edified_narrow"
+        },
+        [
+          {
+            "tag": "c:nuggets/iron"
+          },
+          {
+            "tag": "c:nuggets/zinc"
+          }
+        ]
+      ],
+      "results": [
+        {
+          "id": "railways:track_incomplete_hexcasting_edified_narrow"
+        }
+      ],
+      "type": "create:deploying"
+    },
+    {
+      "ingredients": [
+        {
+          "item": "railways:track_incomplete_hexcasting_edified_narrow"
+        }
+      ],
+      "results": [
+        {
+          "id": "railways:track_incomplete_hexcasting_edified_narrow"
+        }
+      ],
+      "type": "create:pressing"
+    }
+  ],
+  "results": [
+    {
+      "id": "railways:track_hexcasting_edified_narrow"
+    }
+  ],
+  "ingredient": {
+    "tag": "railways:compat_slabs/hexcasting/edified"
+  },
+  "transitional_item": {
+    "id": "railways:track_incomplete_hexcasting_edified_narrow"
+  },
+  "type": "create:sequenced_assembly"
+}

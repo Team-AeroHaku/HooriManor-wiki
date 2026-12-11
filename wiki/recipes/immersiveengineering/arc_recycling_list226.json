@@ -1,14 +1,14 @@
 {
   "results": [
     {
-      "id": "mio_icif:resource/item_titanium_ingot",
+      "id": "minecraft:gold_ingot",
       "count": 4
     }
   ],
   "time": 100,
   "energy": 51200,
   "input": {
-    "item": "mio_icif:armor/item_armor_advanced_jetpack"
+    "item": "irons_spellbooks:paladin_chestplate"
   },
   "additives": [],
   "specialRecipeType": "recycling",
@@ -22,7 +22,7 @@
     "fractional_outputs": [
       {
         "item": {
-          "id": "mio_icif:resource/item_titanium_ingot",
+          "id": "minecraft:gold_ingot",
           "count": 1
         },
         "amount": 4.0

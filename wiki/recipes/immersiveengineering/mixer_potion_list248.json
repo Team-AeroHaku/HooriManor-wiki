@@ -4,7 +4,7 @@
     "amount": 1000,
     "components": {
       "minecraft:potion_contents": {
-        "potion": "minecraft:strong_harming"
+        "potion": "hexcasting:enlarge_grid_strong"
       },
       "immersiveengineering:potion_bottle_type": "SPLASH"
     }
@@ -14,20 +14,20 @@
       {
         "fluids": "immersiveengineering:potion",
         "components": {
+          "immersiveengineering:potion_bottle_type": "REGULAR",
           "minecraft:potion_contents": {
-            "potion": "minecraft:strong_harming"
-          },
-          "immersiveengineering:potion_bottle_type": "REGULAR"
+            "potion": "hexcasting:enlarge_grid_strong"
+          }
         },
         "type": "neoforge:components"
       },
       {
         "fluids": "create:potion",
         "components": {
+          "create:potion_fluid_bottle_type": "regular",
           "minecraft:potion_contents": {
-            "potion": "minecraft:strong_harming"
-          },
-          "create:potion_fluid_bottle_type": "regular"
+            "potion": "hexcasting:enlarge_grid_strong"
+          }
         },
         "type": "neoforge:components"
       }

@@ -1,16 +1,14 @@
 {
   "results": [
     {
-      "basePredicate": {
-        "tag": "c:nuggets/copper"
-      },
-      "count": 4
+      "id": "immersiveengineering:ingot_aluminum",
+      "count": 5
     }
   ],
   "time": 100,
   "energy": 51200,
   "input": {
-    "item": "immersiveengineering:wire_copper"
+    "item": "immersiveengineering:armor_faraday_helmet"
   },
   "additives": [],
   "specialRecipeType": "recycling",
@@ -24,10 +22,10 @@
     "fractional_outputs": [
       {
         "item": {
-          "id": "minecraft:copper_ingot",
+          "id": "immersiveengineering:ingot_aluminum",
           "count": 1
         },
-        "amount": 0.5
+        "amount": 5.0
       }
     ],
     "fractional_total": 1

@@ -1,0 +1,30 @@
+{
+  "key": {
+    "1": {
+      "item": "hexcasting:amethyst_dust"
+    },
+    "2": {
+      "item": "minecraft:amethyst_shard"
+    },
+    "3": {
+      "item": "hexcasting:charged_amethyst"
+    },
+    "L": {
+      "tag": "hexcasting:edified_logs"
+    },
+    "P": {
+      "tag": "hexcasting:edified_planks"
+    }
+  },
+  "pattern": [
+    "LPL",
+    "123",
+    "LPL"
+  ],
+  "result": {
+    "id": "hexcasting:akashic_ligature",
+    "count": 4
+  },
+  "category": "redstone",
+  "type": "minecraft:crafting_shaped"
+}

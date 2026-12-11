@@ -1,0 +1,27 @@
+{
+  "key": {
+    "A": {
+      "item": "hexcasting:charged_amethyst"
+    },
+    "C": {
+      "item": "minecraft:comparator"
+    },
+    "O": {
+      "item": "minecraft:observer"
+    },
+    "S": {
+      "item": "hexcasting:slate_block"
+    }
+  },
+  "pattern": [
+    "CSS",
+    "OAO",
+    "SSC"
+  ],
+  "result": {
+    "id": "hexcasting:directrix/empty",
+    "count": 1
+  },
+  "category": "redstone",
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,14 +1,16 @@
 {
   "results": [
     {
-      "id": "minecraft:gold_ingot",
-      "count": 3
+      "id": "minecraft:iron_ingot"
+    },
+    {
+      "tag": "c:nuggets/iron"
     }
   ],
   "time": 100,
   "energy": 51200,
   "input": {
-    "item": "minecraft:golden_pickaxe"
+    "item": "hexcasting:jeweler_hammer"
   },
   "additives": [],
   "specialRecipeType": "recycling",
@@ -22,10 +24,10 @@
     "fractional_outputs": [
       {
         "item": {
-          "id": "minecraft:gold_ingot",
+          "id": "minecraft:iron_ingot",
           "count": 1
         },
-        "amount": 3.0
+        "amount": 1.1111111111111112
       }
     ],
     "fractional_total": 1

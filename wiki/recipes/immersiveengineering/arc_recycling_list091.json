@@ -1,16 +1,14 @@
 {
   "results": [
     {
-      "basePredicate": {
-        "tag": "c:nuggets/iron"
-      },
-      "count": 6
+      "id": "minecraft:gold_ingot",
+      "count": 2
     }
   ],
   "time": 100,
   "energy": 51200,
   "input": {
-    "item": "immersiveengineering:fluid_pipe"
+    "item": "minecraft:golden_sword"
   },
   "additives": [],
   "specialRecipeType": "recycling",
@@ -24,10 +22,10 @@
     "fractional_outputs": [
       {
         "item": {
-          "id": "minecraft:iron_ingot",
+          "id": "minecraft:gold_ingot",
           "count": 1
         },
-        "amount": 0.75
+        "amount": 2.0
       }
     ],
     "fractional_total": 1

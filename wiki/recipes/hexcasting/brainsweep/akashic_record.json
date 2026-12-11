@@ -1,0 +1,16 @@
+{
+  "blockIn": {
+    "block": "hexcasting:akashic_ligature",
+    "type": "hexcasting:block"
+  },
+  "entityIn": {
+    "profession": "minecraft:librarian",
+    "minLevel": 5,
+    "type": "hexcasting:villager"
+  },
+  "cost": 1000000,
+  "result": {
+    "Name": "hexcasting:akashic_record"
+  },
+  "type": "hexcasting:brainsweep"
+}

@@ -1,20 +1,16 @@
 {
   "results": [
     {
-      "id": "minecraft:iron_ingot",
-      "count": 6
-    },
-    {
       "basePredicate": {
-        "tag": "c:nuggets/iron"
+        "tag": "c:nuggets/aluminum"
       },
-      "count": 4
+      "count": 6
     }
   ],
   "time": 100,
   "energy": 51200,
   "input": {
-    "item": "immersiveengineering:metal_barrel"
+    "item": "immersiveengineering:stairs_alu_scaffolding_grate_top"
   },
   "additives": [],
   "specialRecipeType": "recycling",
@@ -28,10 +24,10 @@
     "fractional_outputs": [
       {
         "item": {
-          "id": "minecraft:iron_ingot",
+          "id": "immersiveengineering:ingot_aluminum",
           "count": 1
         },
-        "amount": 6.5
+        "amount": 0.75
       }
     ],
     "fractional_total": 1

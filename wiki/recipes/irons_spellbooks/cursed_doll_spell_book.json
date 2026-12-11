@@ -27,8 +27,8 @@
       },
       "irons_spellbooks:affinity_data": {
         "bonuses": {
-          "irons_spellbooks:blood_step": 1,
-          "irons_spellbooks:blood_slash": 1
+          "irons_spellbooks:blood_slash": 1,
+          "irons_spellbooks:blood_step": 1
         }
       }
     }

@@ -1,0 +1,19 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "patchouli:guide_book",
+    "count": 1,
+    "components": {
+      "patchouli:book": "hexcasting:thehexbook"
+    }
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:book"
+    },
+    {
+      "item": "hexcasting:amethyst_dust"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

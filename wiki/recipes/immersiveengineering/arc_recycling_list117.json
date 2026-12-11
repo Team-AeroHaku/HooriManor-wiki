@@ -1,14 +1,14 @@
 {
   "results": [
     {
-      "id": "immersiveengineering:ingot_steel",
-      "count": 2
+      "id": "mio_icif:resource/item_ingot_bronze",
+      "count": 8
     }
   ],
   "time": 100,
   "energy": 51200,
   "input": {
-    "item": "immersiveengineering:steel_door"
+    "item": "mio_icif:armor/item_armor_bronze_chestplate"
   },
   "additives": [],
   "specialRecipeType": "recycling",
@@ -22,10 +22,10 @@
     "fractional_outputs": [
       {
         "item": {
-          "id": "immersiveengineering:ingot_steel",
+          "id": "mio_icif:resource/item_ingot_bronze",
           "count": 1
         },
-        "amount": 2.0
+        "amount": 8.0
       }
     ],
     "fractional_total": 1

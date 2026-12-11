@@ -1,36 +1,36 @@
 {
   "results": [
     {
-      "id": "immersiveengineering:bullet_potion",
+      "id": "minecraft:lingering_potion",
       "components": {
         "minecraft:potion_contents": {
-          "potion": "minecraft:long_regeneration"
+          "potion": "minecraft:long_poison"
         }
       }
     }
   ],
   "input": {
-    "item": "immersiveengineering:bullet_potion"
+    "item": "minecraft:glass_bottle"
   },
   "fluid": {
     "children": [
       {
         "fluids": "immersiveengineering:potion",
         "components": {
+          "immersiveengineering:potion_bottle_type": "LINGERING",
           "minecraft:potion_contents": {
-            "potion": "minecraft:long_regeneration"
-          },
-          "immersiveengineering:potion_bottle_type": "REGULAR"
+            "potion": "minecraft:long_poison"
+          }
         },
         "type": "neoforge:components"
       },
       {
         "fluids": "create:potion",
         "components": {
+          "create:potion_fluid_bottle_type": "lingering",
           "minecraft:potion_contents": {
-            "potion": "minecraft:long_regeneration"
-          },
-          "create:potion_fluid_bottle_type": "regular"
+            "potion": "minecraft:long_poison"
+          }
         },
         "type": "neoforge:components"
       }

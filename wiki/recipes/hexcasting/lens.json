@@ -1,0 +1,21 @@
+{
+  "key": {
+    "C": {
+      "item": "minecraft:glass"
+    },
+    "I": {
+      "item": "hexcasting:amethyst_dust"
+    }
+  },
+  "pattern": [
+    " C ",
+    "CIC",
+    " C "
+  ],
+  "result": {
+    "id": "hexcasting:lens",
+    "count": 1
+  },
+  "category": "equipment",
+  "type": "minecraft:crafting_shaped"
+}

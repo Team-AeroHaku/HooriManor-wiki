@@ -4,7 +4,7 @@
       "id": "minecraft:potion",
       "components": {
         "minecraft:potion_contents": {
-          "potion": "minecraft:long_invisibility"
+          "potion": "minecraft:poison"
         }
       }
     }
@@ -17,20 +17,20 @@
       {
         "fluids": "immersiveengineering:potion",
         "components": {
+          "immersiveengineering:potion_bottle_type": "REGULAR",
           "minecraft:potion_contents": {
-            "potion": "minecraft:long_invisibility"
-          },
-          "immersiveengineering:potion_bottle_type": "REGULAR"
+            "potion": "minecraft:poison"
+          }
         },
         "type": "neoforge:components"
       },
       {
         "fluids": "create:potion",
         "components": {
+          "create:potion_fluid_bottle_type": "regular",
           "minecraft:potion_contents": {
-            "potion": "minecraft:long_invisibility"
-          },
-          "create:potion_fluid_bottle_type": "regular"
+            "potion": "minecraft:poison"
+          }
         },
         "type": "neoforge:components"
       }

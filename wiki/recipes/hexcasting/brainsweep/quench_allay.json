@@ -1,0 +1,15 @@
+{
+  "blockIn": {
+    "block": "minecraft:amethyst_block",
+    "type": "hexcasting:block"
+  },
+  "entityIn": {
+    "entityType": "minecraft:allay",
+    "type": "hexcasting:entity_type"
+  },
+  "cost": 100000,
+  "result": {
+    "Name": "hexcasting:quenched_allay"
+  },
+  "type": "hexcasting:brainsweep"
+}

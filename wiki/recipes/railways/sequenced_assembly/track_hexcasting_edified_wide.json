@@ -1,0 +1,63 @@
+{
+  "sequence": [
+    {
+      "ingredients": [
+        [
+          {
+            "item": "railways:track_incomplete_hexcasting_edified_wide"
+          },
+          {
+            "item": "railways:track_hexcasting_edified"
+          }
+        ]
+      ],
+      "results": [
+        {
+          "id": "railways:track_incomplete_hexcasting_edified_wide"
+        }
+      ],
+      "type": "create:cutting"
+    },
+    {
+      "ingredients": [
+        {
+          "item": "railways:track_incomplete_hexcasting_edified_wide"
+        },
+        {
+          "tag": "railways:compat_slabs/hexcasting/edified"
+        }
+      ],
+      "results": [
+        {
+          "id": "railways:track_incomplete_hexcasting_edified_wide"
+        }
+      ],
+      "type": "create:deploying"
+    },
+    {
+      "ingredients": [
+        {
+          "item": "railways:track_incomplete_hexcasting_edified_wide"
+        }
+      ],
+      "results": [
+        {
+          "id": "railways:track_incomplete_hexcasting_edified_wide"
+        }
+      ],
+      "type": "create:pressing"
+    }
+  ],
+  "results": [
+    {
+      "id": "railways:track_hexcasting_edified_wide"
+    }
+  ],
+  "ingredient": {
+    "item": "railways:track_hexcasting_edified"
+  },
+  "transitional_item": {
+    "id": "railways:track_incomplete_hexcasting_edified_wide"
+  },
+  "type": "create:sequenced_assembly"
+}

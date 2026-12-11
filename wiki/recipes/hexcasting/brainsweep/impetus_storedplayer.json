@@ -1,0 +1,21 @@
+{
+  "blockIn": {
+    "block": "hexcasting:impetus/empty",
+    "type": "hexcasting:block"
+  },
+  "entityIn": {
+    "profession": "minecraft:cleric",
+    "minLevel": 2,
+    "type": "hexcasting:villager"
+  },
+  "cost": 1000000,
+  "result": {
+    "Properties": {
+      "powered": "true",
+      "facing": "north",
+      "energized": "false"
+    },
+    "Name": "hexcasting:impetus/redstone"
+  },
+  "type": "hexcasting:brainsweep"
+}

@@ -4,7 +4,7 @@
     "amount": 1000,
     "components": {
       "minecraft:potion_contents": {
-        "potion": "minecraft:night_vision"
+        "potion": "minecraft:slowness"
       },
       "immersiveengineering:potion_bottle_type": "LINGERING"
     }
@@ -14,20 +14,20 @@
       {
         "fluids": "immersiveengineering:potion",
         "components": {
+          "immersiveengineering:potion_bottle_type": "LINGERING",
           "minecraft:potion_contents": {
-            "potion": "minecraft:awkward"
-          },
-          "immersiveengineering:potion_bottle_type": "LINGERING"
+            "potion": "minecraft:swiftness"
+          }
         },
         "type": "neoforge:components"
       },
       {
         "fluids": "create:potion",
         "components": {
+          "create:potion_fluid_bottle_type": "lingering",
           "minecraft:potion_contents": {
-            "potion": "minecraft:awkward"
-          },
-          "create:potion_fluid_bottle_type": "lingering"
+            "potion": "minecraft:swiftness"
+          }
         },
         "type": "neoforge:components"
       }
@@ -37,7 +37,7 @@
   },
   "inputs": [
     {
-      "item": "minecraft:golden_carrot"
+      "item": "minecraft:fermented_spider_eye"
     }
   ],
   "energy": 6400,

@@ -1,19 +1,14 @@
 {
   "results": [
     {
-      "id": "immersiveengineering:ingot_steel"
-    },
-    {
-      "basePredicate": {
-        "tag": "c:nuggets/adviron"
-      },
-      "count": 6
+      "id": "mio_icif:resource/item_ingot_bronze",
+      "count": 2
     }
   ],
   "time": 100,
   "energy": 51200,
   "input": {
-    "item": "immersiveengineering:steel_fence"
+    "item": "mio_icif:item_tool_bronze_sword"
   },
   "additives": [],
   "specialRecipeType": "recycling",
@@ -27,10 +22,10 @@
     "fractional_outputs": [
       {
         "item": {
-          "id": "immersiveengineering:ingot_steel",
+          "id": "mio_icif:resource/item_ingot_bronze",
           "count": 1
         },
-        "amount": 1.6666666666666667
+        "amount": 2.0
       }
     ],
     "fractional_total": 1

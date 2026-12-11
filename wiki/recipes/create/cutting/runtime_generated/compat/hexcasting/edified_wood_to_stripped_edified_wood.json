@@ -1,0 +1,14 @@
+{
+  "ingredients": [
+    {
+      "item": "hexcasting:edified_wood"
+    }
+  ],
+  "results": [
+    {
+      "id": "hexcasting:stripped_edified_wood"
+    }
+  ],
+  "processing_time": 50,
+  "type": "create:cutting"
+}

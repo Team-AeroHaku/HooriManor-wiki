@@ -1,6 +1,6 @@
 ## 穗织庄园 2.50 百科
 
-在背包或 JEI 中指向有条目的物品，按百科快捷键查看摘要，摘要展开时再按即可阅读全文。默认快捷键是 F8。左侧搜索栏支持中文单字、英文前缀、注册 ID、跨字段多关键词检索以及可搜索的模组/类别筛选器。
+穗织庄园 Ver.CN 2.50 中文游戏内百科，收录本整合包全部原版内容、模组条目、机制说明与配方数据。
 
 ### 原版
 
@@ -20,6 +20,7 @@
 - [Better Client](wiki:better_client:index)
 - [Butchery](wiki:butchery:index)
 - [Butchery: Universal Mob Compatibility](wiki:butchery_compat:index)
+- [Caelus API](wiki:caelus:index)
 - [Carry On](wiki:carryon:index)
 - [Chat Heads](wiki:chat_heads:index)
 - [ChatImage](wiki:chatimage:index)
@@ -62,14 +63,17 @@
 - [GameProbe](wiki:gameprobe:index)
 - [GeckoLib 4](wiki:geckolib:index)
 - [Hands-On Delight](wiki:handson_delight:index)
+- [Hex Casting](wiki:hexcasting:index)
 - [Hoori Backport (Private Alpha)](wiki:hoori_backport:index)
 - [Hoori Cuisine](wiki:hoori_cuisine:index)
+- [Hoori Sound & BGM · 穗织庄园音效&背景音乐包](wiki:hoori_soundpack:index)
 - [Hoori UI · 穗织界面](wiki:hooriui:index)
 - [Iceberg](wiki:iceberg:index)
 - [IMBlocker](wiki:imblocker:index)
 - [Immersive Aircraft](wiki:immersive_aircraft:index)
 - [Immersive Paintings](wiki:immersive_paintings:index)
 - [Immersive Engineering](wiki:immersiveengineering:index)
+- [Inline](wiki:inline:index)
 - [Create: Interiors](wiki:interiors:index)
 - [Inventory Profiles Next](wiki:inventoryprofilesnext:index)
 - [Iris](wiki:iris:index)
@@ -88,12 +92,14 @@
 - [Melody](wiki:melody:index)
 - [MezzConfig](wiki:mezz_config:index)
 - [Singularity Iteration](wiki:mio_icif:index)
+- [ModernInline](wiki:moderninline:index)
 - [Modern UI](wiki:modernui:index)
 - [More MobGriefing Options](wiki:moremobgriefingoptions:index)
 - [Murasame](wiki:murasame:index)
 - [NeoForge](wiki:neoforge:index)
 - [Create Offroad](wiki:offroad:index)
 - [Patchouli](wiki:patchouli:index)
+- [P.A.U.C.A.L.](wiki:paucal:index)
 - [Perspective API](wiki:perspective_api:index)
 - [Platform](wiki:platform:index)
 - [Player Animator](wiki:playeranimator:index)

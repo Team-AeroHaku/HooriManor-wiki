@@ -1,0 +1,21 @@
+{
+  "blockIn": {
+    "block": "hexcasting:directrix/empty",
+    "type": "hexcasting:block"
+  },
+  "entityIn": {
+    "profession": "minecraft:shepherd",
+    "minLevel": 1,
+    "type": "hexcasting:villager"
+  },
+  "cost": 1000000,
+  "result": {
+    "Properties": {
+      "state": "neither",
+      "facing": "north",
+      "energized": "false"
+    },
+    "Name": "hexcasting:directrix/boolean"
+  },
+  "type": "hexcasting:brainsweep"
+}

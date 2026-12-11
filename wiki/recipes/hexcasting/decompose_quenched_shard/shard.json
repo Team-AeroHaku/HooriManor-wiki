@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "minecraft:amethyst_shard",
+    "count": 7
+  },
+  "ingredients": [
+    {
+      "item": "hexcasting:quenched_allay_shard"
+    },
+    {
+      "item": "minecraft:amethyst_shard"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

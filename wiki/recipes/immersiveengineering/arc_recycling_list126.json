@@ -1,14 +1,14 @@
 {
   "results": [
     {
-      "id": "minecraft:iron_ingot",
-      "count": 4
+      "id": "immersiveengineering:ingot_steel",
+      "count": 2
     }
   ],
   "time": 100,
   "energy": 51200,
   "input": {
-    "item": "minecraft:iron_boots"
+    "item": "immersiveengineering:steel_trapdoor"
   },
   "additives": [],
   "specialRecipeType": "recycling",
@@ -22,10 +22,10 @@
     "fractional_outputs": [
       {
         "item": {
-          "id": "minecraft:iron_ingot",
+          "id": "immersiveengineering:ingot_steel",
           "count": 1
         },
-        "amount": 4.0
+        "amount": 2.0
       }
     ],
     "fractional_total": 1

@@ -1,13 +1,13 @@
 {
   "results": [
     {
-      "id": "immersiveengineering:ingot_lead"
+      "id": "minecraft:iron_ingot"
     }
   ],
   "time": 100,
   "energy": 51200,
   "input": {
-    "item": "immersiveengineering:plate_lead"
+    "item": "immersiveengineering:plate_iron"
   },
   "additives": [],
   "specialRecipeType": "recycling",
@@ -21,7 +21,7 @@
     "fractional_outputs": [
       {
         "item": {
-          "id": "immersiveengineering:ingot_lead",
+          "id": "minecraft:iron_ingot",
           "count": 1
         },
         "amount": 1.0

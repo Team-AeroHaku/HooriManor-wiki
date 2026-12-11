@@ -1,16 +1,14 @@
 {
   "results": [
     {
-      "id": "minecraft:copper_ingot"
-    },
-    {
-      "tag": "c:nuggets/copper"
+      "id": "minecraft:iron_ingot",
+      "count": 4
     }
   ],
   "time": 100,
   "energy": 51200,
   "input": {
-    "item": "minecraft:cut_copper_slab"
+    "item": "minecraft:iron_trapdoor"
   },
   "additives": [],
   "specialRecipeType": "recycling",
@@ -24,10 +22,10 @@
     "fractional_outputs": [
       {
         "item": {
-          "id": "minecraft:copper_ingot",
+          "id": "minecraft:iron_ingot",
           "count": 1
         },
-        "amount": 1.125
+        "amount": 4.0
       }
     ],
     "fractional_total": 1

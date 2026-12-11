@@ -1,14 +1,14 @@
 {
   "results": [
     {
-      "id": "minecraft:iron_ingot",
+      "id": "minecraft:gold_ingot",
       "count": 2
     }
   ],
   "time": 100,
   "energy": 51200,
   "input": {
-    "item": "minecraft:shears"
+    "item": "butchery:gold_skinning_knife"
   },
   "additives": [],
   "specialRecipeType": "recycling",
@@ -22,7 +22,7 @@
     "fractional_outputs": [
       {
         "item": {
-          "id": "minecraft:iron_ingot",
+          "id": "minecraft:gold_ingot",
           "count": 1
         },
         "amount": 2.0

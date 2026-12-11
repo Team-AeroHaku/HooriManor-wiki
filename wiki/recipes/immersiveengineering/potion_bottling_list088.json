@@ -4,7 +4,7 @@
       "id": "minecraft:splash_potion",
       "components": {
         "minecraft:potion_contents": {
-          "potion": "minecraft:wind_charged"
+          "potion": "minecraft:long_fire_resistance"
         }
       }
     }
@@ -17,20 +17,20 @@
       {
         "fluids": "immersiveengineering:potion",
         "components": {
+          "immersiveengineering:potion_bottle_type": "SPLASH",
           "minecraft:potion_contents": {
-            "potion": "minecraft:wind_charged"
-          },
-          "immersiveengineering:potion_bottle_type": "SPLASH"
+            "potion": "minecraft:long_fire_resistance"
+          }
         },
         "type": "neoforge:components"
       },
       {
         "fluids": "create:potion",
         "components": {
+          "create:potion_fluid_bottle_type": "splash",
           "minecraft:potion_contents": {
-            "potion": "minecraft:wind_charged"
-          },
-          "create:potion_fluid_bottle_type": "splash"
+            "potion": "minecraft:long_fire_resistance"
+          }
         },
         "type": "neoforge:components"
       }

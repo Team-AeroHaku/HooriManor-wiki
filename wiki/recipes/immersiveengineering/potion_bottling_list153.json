@@ -1,36 +1,36 @@
 {
   "results": [
     {
-      "id": "immersiveengineering:bullet_potion",
+      "id": "minecraft:potion",
       "components": {
         "minecraft:potion_contents": {
-          "potion": "minecraft:long_invisibility"
+          "potion": "minecraft:strong_swiftness"
         }
       }
     }
   ],
   "input": {
-    "item": "immersiveengineering:bullet_potion"
+    "item": "minecraft:glass_bottle"
   },
   "fluid": {
     "children": [
       {
         "fluids": "immersiveengineering:potion",
         "components": {
+          "immersiveengineering:potion_bottle_type": "REGULAR",
           "minecraft:potion_contents": {
-            "potion": "minecraft:long_invisibility"
-          },
-          "immersiveengineering:potion_bottle_type": "REGULAR"
+            "potion": "minecraft:strong_swiftness"
+          }
         },
         "type": "neoforge:components"
       },
       {
         "fluids": "create:potion",
         "components": {
+          "create:potion_fluid_bottle_type": "regular",
           "minecraft:potion_contents": {
-            "potion": "minecraft:long_invisibility"
-          },
-          "create:potion_fluid_bottle_type": "regular"
+            "potion": "minecraft:strong_swiftness"
+          }
         },
         "type": "neoforge:components"
       }

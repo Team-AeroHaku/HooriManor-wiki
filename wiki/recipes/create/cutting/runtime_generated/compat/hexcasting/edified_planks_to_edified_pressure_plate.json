@@ -1,0 +1,14 @@
+{
+  "ingredients": [
+    {
+      "item": "hexcasting:edified_planks"
+    }
+  ],
+  "results": [
+    {
+      "id": "hexcasting:edified_pressure_plate"
+    }
+  ],
+  "processing_time": 50,
+  "type": "create:cutting"
+}

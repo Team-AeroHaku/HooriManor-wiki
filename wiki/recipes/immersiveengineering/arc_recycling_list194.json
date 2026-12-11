@@ -2,7 +2,7 @@
   "results": [
     {
       "basePredicate": {
-        "tag": "c:nuggets/copper"
+        "tag": "c:nuggets/aluminum"
       },
       "count": 4
     }
@@ -10,7 +10,7 @@
   "time": 100,
   "energy": 51200,
   "input": {
-    "item": "immersiveengineering:slab_sheetmetal_copper"
+    "item": "immersiveengineering:chute_aluminum"
   },
   "additives": [],
   "specialRecipeType": "recycling",
@@ -24,7 +24,7 @@
     "fractional_outputs": [
       {
         "item": {
-          "id": "minecraft:copper_ingot",
+          "id": "immersiveengineering:ingot_aluminum",
           "count": 1
         },
         "amount": 0.5

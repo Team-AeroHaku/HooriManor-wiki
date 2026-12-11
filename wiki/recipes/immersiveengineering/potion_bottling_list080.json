@@ -4,7 +4,7 @@
       "id": "minecraft:lingering_potion",
       "components": {
         "minecraft:potion_contents": {
-          "potion": "minecraft:night_vision"
+          "potion": "minecraft:weaving"
         }
       }
     }
@@ -17,20 +17,20 @@
       {
         "fluids": "immersiveengineering:potion",
         "components": {
+          "immersiveengineering:potion_bottle_type": "LINGERING",
           "minecraft:potion_contents": {
-            "potion": "minecraft:night_vision"
-          },
-          "immersiveengineering:potion_bottle_type": "LINGERING"
+            "potion": "minecraft:weaving"
+          }
         },
         "type": "neoforge:components"
       },
       {
         "fluids": "create:potion",
         "components": {
+          "create:potion_fluid_bottle_type": "lingering",
           "minecraft:potion_contents": {
-            "potion": "minecraft:night_vision"
-          },
-          "create:potion_fluid_bottle_type": "lingering"
+            "potion": "minecraft:weaving"
+          }
         },
         "type": "neoforge:components"
       }

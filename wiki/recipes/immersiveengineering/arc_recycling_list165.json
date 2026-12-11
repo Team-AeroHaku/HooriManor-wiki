@@ -1,20 +1,19 @@
 {
   "results": [
     {
-      "id": "minecraft:copper_ingot",
-      "count": 2
+      "id": "immersiveengineering:ingot_steel"
     },
     {
       "basePredicate": {
-        "tag": "c:nuggets/copper"
+        "tag": "c:nuggets/adviron"
       },
-      "count": 2
+      "count": 6
     }
   ],
   "time": 100,
   "energy": 51200,
   "input": {
-    "item": "minecraft:cut_copper"
+    "item": "immersiveengineering:steel_fence"
   },
   "additives": [],
   "specialRecipeType": "recycling",
@@ -28,10 +27,10 @@
     "fractional_outputs": [
       {
         "item": {
-          "id": "minecraft:copper_ingot",
+          "id": "immersiveengineering:ingot_steel",
           "count": 1
         },
-        "amount": 2.25
+        "amount": 1.6666666666666667
       }
     ],
     "fractional_total": 1

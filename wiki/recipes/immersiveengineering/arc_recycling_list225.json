@@ -1,18 +1,13 @@
 {
   "results": [
     {
-      "id": "mio_icif:resource/item_alloy_ingot",
-      "count": 2
-    },
-    {
-      "id": "mio_icif:resource/item_iridium_ingot",
-      "count": 4
+      "id": "minecraft:iron_ingot"
     }
   ],
   "time": 100,
   "energy": 51200,
   "input": {
-    "item": "mio_icif:armor/item_armor_quantum_chestplate"
+    "item": "slashblade:slashblade_silverbamboo"
   },
   "additives": [],
   "specialRecipeType": "recycling",
@@ -26,19 +21,12 @@
     "fractional_outputs": [
       {
         "item": {
-          "id": "mio_icif:resource/item_alloy_ingot",
+          "id": "minecraft:iron_ingot",
           "count": 1
         },
-        "amount": 2.0
-      },
-      {
-        "item": {
-          "id": "mio_icif:resource/item_iridium_ingot",
-          "count": 1
-        },
-        "amount": 4.0
+        "amount": 1.0
       }
     ],
-    "fractional_total": 2
+    "fractional_total": 1
   }
 }

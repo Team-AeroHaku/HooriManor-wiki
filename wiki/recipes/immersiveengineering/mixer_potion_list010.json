@@ -4,18 +4,40 @@
     "amount": 1000,
     "components": {
       "minecraft:potion_contents": {
-        "potion": "minecraft:weakness"
+        "potion": "minecraft:strong_healing"
       },
       "immersiveengineering:potion_bottle_type": "REGULAR"
     }
   },
   "fluid": {
-    "tag": "minecraft:water",
+    "children": [
+      {
+        "fluids": "immersiveengineering:potion",
+        "components": {
+          "immersiveengineering:potion_bottle_type": "REGULAR",
+          "minecraft:potion_contents": {
+            "potion": "minecraft:healing"
+          }
+        },
+        "type": "neoforge:components"
+      },
+      {
+        "fluids": "create:potion",
+        "components": {
+          "create:potion_fluid_bottle_type": "regular",
+          "minecraft:potion_contents": {
+            "potion": "minecraft:healing"
+          }
+        },
+        "type": "neoforge:components"
+      }
+    ],
+    "type": "neoforge:compound",
     "amount": 1000
   },
   "inputs": [
     {
-      "item": "minecraft:fermented_spider_eye"
+      "item": "minecraft:glowstone_dust"
     }
   ],
   "energy": 6400,

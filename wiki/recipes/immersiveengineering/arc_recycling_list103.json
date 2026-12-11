@@ -1,14 +1,20 @@
 {
   "results": [
     {
-      "id": "mio_icif:resource/item_ingot_bronze",
-      "count": 4
+      "id": "immersiveengineering:ingot_steel",
+      "count": 3
+    },
+    {
+      "basePredicate": {
+        "tag": "c:nuggets/adviron"
+      },
+      "count": 3
     }
   ],
   "time": 100,
   "energy": 51200,
   "input": {
-    "item": "mio_icif:armor/item_armor_bronze_boots"
+    "item": "immersiveengineering:steel_post"
   },
   "additives": [],
   "specialRecipeType": "recycling",
@@ -22,10 +28,10 @@
     "fractional_outputs": [
       {
         "item": {
-          "id": "mio_icif:resource/item_ingot_bronze",
+          "id": "immersiveengineering:ingot_steel",
           "count": 1
         },
-        "amount": 4.0
+        "amount": 3.3333333333333335
       }
     ],
     "fractional_total": 1

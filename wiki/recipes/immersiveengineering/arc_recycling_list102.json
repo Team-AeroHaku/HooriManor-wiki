@@ -1,14 +1,14 @@
 {
   "results": [
     {
-      "id": "minecraft:iron_ingot",
-      "count": 2
+      "id": "mio_icif:resource/item_ingot_bronze",
+      "count": 7
     }
   ],
   "time": 100,
   "energy": 51200,
   "input": {
-    "item": "minecraft:iron_hoe"
+    "item": "mio_icif:armor/item_armor_bronze_leggings"
   },
   "additives": [],
   "specialRecipeType": "recycling",
@@ -22,10 +22,10 @@
     "fractional_outputs": [
       {
         "item": {
-          "id": "minecraft:iron_ingot",
+          "id": "mio_icif:resource/item_ingot_bronze",
           "count": 1
         },
-        "amount": 2.0
+        "amount": 7.0
       }
     ],
     "fractional_total": 1

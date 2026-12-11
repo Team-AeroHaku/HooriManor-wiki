@@ -1,0 +1,17 @@
+{
+  "key": {
+    "#": {
+      "item": "hexcasting:amethyst_bricks"
+    }
+  },
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "result": {
+    "id": "hexcasting:amethyst_tiles",
+    "count": 4
+  },
+  "category": "building",
+  "type": "minecraft:crafting_shaped"
+}

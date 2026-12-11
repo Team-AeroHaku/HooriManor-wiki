@@ -1,14 +1,16 @@
 {
   "results": [
     {
-      "id": "minecraft:copper_ingot",
-      "count": 4
+      "id": "minecraft:copper_ingot"
+    },
+    {
+      "tag": "c:nuggets/copper"
     }
   ],
   "time": 100,
   "energy": 51200,
   "input": {
-    "item": "create:copper_diving_boots"
+    "item": "minecraft:waxed_exposed_cut_copper_slab"
   },
   "additives": [],
   "specialRecipeType": "recycling",
@@ -25,7 +27,7 @@
           "id": "minecraft:copper_ingot",
           "count": 1
         },
-        "amount": 4.0
+        "amount": 1.125
       }
     ],
     "fractional_total": 1

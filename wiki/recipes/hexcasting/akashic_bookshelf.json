@@ -1,0 +1,24 @@
+{
+  "key": {
+    "C": {
+      "item": "minecraft:book"
+    },
+    "L": {
+      "tag": "hexcasting:edified_logs"
+    },
+    "P": {
+      "tag": "hexcasting:edified_planks"
+    }
+  },
+  "pattern": [
+    "LPL",
+    "CCC",
+    "LPL"
+  ],
+  "result": {
+    "id": "hexcasting:akashic_bookshelf",
+    "count": 1
+  },
+  "category": "redstone",
+  "type": "minecraft:crafting_shaped"
+}

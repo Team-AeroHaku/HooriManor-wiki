@@ -1,0 +1,17 @@
+{
+  "key": {
+    "W": {
+      "item": "hexcasting:edified_log"
+    }
+  },
+  "pattern": [
+    "WW",
+    "WW"
+  ],
+  "result": {
+    "id": "hexcasting:edified_wood",
+    "count": 3
+  },
+  "category": "building",
+  "type": "minecraft:crafting_shaped"
+}

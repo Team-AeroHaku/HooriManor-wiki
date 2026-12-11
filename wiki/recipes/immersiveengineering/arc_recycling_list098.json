@@ -7,7 +7,7 @@
   "time": 100,
   "energy": 51200,
   "input": {
-    "item": "create_things_and_misc:brass_knife"
+    "item": "create:brass_sheet"
   },
   "additives": [],
   "specialRecipeType": "recycling",

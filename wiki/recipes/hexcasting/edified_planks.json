@@ -1,0 +1,13 @@
+{
+  "category": "building",
+  "result": {
+    "id": "hexcasting:edified_planks",
+    "count": 4
+  },
+  "ingredients": [
+    {
+      "tag": "hexcasting:edified_logs"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

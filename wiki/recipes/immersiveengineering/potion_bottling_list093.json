@@ -4,7 +4,7 @@
       "id": "minecraft:potion",
       "components": {
         "minecraft:potion_contents": {
-          "potion": "minecraft:long_slow_falling"
+          "potion": "minecraft:water"
         }
       }
     }
@@ -13,29 +13,7 @@
     "item": "minecraft:glass_bottle"
   },
   "fluid": {
-    "children": [
-      {
-        "fluids": "immersiveengineering:potion",
-        "components": {
-          "minecraft:potion_contents": {
-            "potion": "minecraft:long_slow_falling"
-          },
-          "immersiveengineering:potion_bottle_type": "REGULAR"
-        },
-        "type": "neoforge:components"
-      },
-      {
-        "fluids": "create:potion",
-        "components": {
-          "minecraft:potion_contents": {
-            "potion": "minecraft:long_slow_falling"
-          },
-          "create:potion_fluid_bottle_type": "regular"
-        },
-        "type": "neoforge:components"
-      }
-    ],
-    "type": "neoforge:compound",
+    "tag": "minecraft:water",
     "amount": 250
   },
   "type": "immersiveengineering:bottling_machine",

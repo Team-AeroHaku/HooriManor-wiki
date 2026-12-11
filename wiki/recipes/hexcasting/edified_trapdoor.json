@@ -1,0 +1,17 @@
+{
+  "key": {
+    "W": {
+      "tag": "hexcasting:edified_planks"
+    }
+  },
+  "pattern": [
+    "WWW",
+    "WWW"
+  ],
+  "result": {
+    "id": "hexcasting:edified_trapdoor",
+    "count": 2
+  },
+  "category": "redstone",
+  "type": "minecraft:crafting_shaped"
+}

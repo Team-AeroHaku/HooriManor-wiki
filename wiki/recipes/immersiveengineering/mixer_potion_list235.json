@@ -4,7 +4,7 @@
     "amount": 1000,
     "components": {
       "minecraft:potion_contents": {
-        "potion": "minecraft:long_invisibility"
+        "potion": "minecraft:strong_harming"
       },
       "immersiveengineering:potion_bottle_type": "REGULAR"
     }
@@ -14,20 +14,20 @@
       {
         "fluids": "immersiveengineering:potion",
         "components": {
+          "immersiveengineering:potion_bottle_type": "REGULAR",
           "minecraft:potion_contents": {
-            "potion": "minecraft:invisibility"
-          },
-          "immersiveengineering:potion_bottle_type": "REGULAR"
+            "potion": "minecraft:harming"
+          }
         },
         "type": "neoforge:components"
       },
       {
         "fluids": "create:potion",
         "components": {
+          "create:potion_fluid_bottle_type": "regular",
           "minecraft:potion_contents": {
-            "potion": "minecraft:invisibility"
-          },
-          "create:potion_fluid_bottle_type": "regular"
+            "potion": "minecraft:harming"
+          }
         },
         "type": "neoforge:components"
       }
@@ -37,7 +37,7 @@
   },
   "inputs": [
     {
-      "item": "minecraft:redstone"
+      "item": "minecraft:glowstone_dust"
     }
   ],
   "energy": 6400,

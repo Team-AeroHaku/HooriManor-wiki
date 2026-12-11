@@ -14,7 +14,7 @@
   "time": 100,
   "energy": 51200,
   "input": {
-    "item": "minecraft:waxed_cut_copper_stairs"
+    "item": "minecraft:cut_copper"
   },
   "additives": [],
   "specialRecipeType": "recycling",

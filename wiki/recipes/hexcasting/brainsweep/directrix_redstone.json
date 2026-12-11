@@ -1,0 +1,21 @@
+{
+  "blockIn": {
+    "block": "hexcasting:directrix/empty",
+    "type": "hexcasting:block"
+  },
+  "entityIn": {
+    "profession": "minecraft:mason",
+    "minLevel": 1,
+    "type": "hexcasting:villager"
+  },
+  "cost": 1000000,
+  "result": {
+    "Properties": {
+      "powered": "false",
+      "facing": "north",
+      "energized": "false"
+    },
+    "Name": "hexcasting:directrix/redstone"
+  },
+  "type": "hexcasting:brainsweep"
+}

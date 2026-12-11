@@ -1,0 +1,17 @@
+{
+  "key": {
+    "#": {
+      "item": "hexcasting:slate_block"
+    }
+  },
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "result": {
+    "id": "hexcasting:slate_bricks",
+    "count": 4
+  },
+  "category": "building",
+  "type": "minecraft:crafting_shaped"
+}

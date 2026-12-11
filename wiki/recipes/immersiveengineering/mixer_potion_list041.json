@@ -4,7 +4,7 @@
     "amount": 1000,
     "components": {
       "minecraft:potion_contents": {
-        "potion": "minecraft:poison"
+        "potion": "minecraft:long_weakness"
       },
       "immersiveengineering:potion_bottle_type": "SPLASH"
     }
@@ -14,20 +14,20 @@
       {
         "fluids": "immersiveengineering:potion",
         "components": {
+          "immersiveengineering:potion_bottle_type": "SPLASH",
           "minecraft:potion_contents": {
-            "potion": "minecraft:awkward"
-          },
-          "immersiveengineering:potion_bottle_type": "SPLASH"
+            "potion": "minecraft:weakness"
+          }
         },
         "type": "neoforge:components"
       },
       {
         "fluids": "create:potion",
         "components": {
+          "create:potion_fluid_bottle_type": "splash",
           "minecraft:potion_contents": {
-            "potion": "minecraft:awkward"
-          },
-          "create:potion_fluid_bottle_type": "splash"
+            "potion": "minecraft:weakness"
+          }
         },
         "type": "neoforge:components"
       }
@@ -37,7 +37,7 @@
   },
   "inputs": [
     {
-      "item": "minecraft:spider_eye"
+      "item": "minecraft:redstone"
     }
   ],
   "energy": 6400,

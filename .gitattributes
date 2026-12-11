@@ -1,4 +1,5 @@
-* text=auto eol=lf
-*.json text eol=lf
-*.md text eol=lf
-*.toml text eol=lf
+# Keep document bytes identical to the verified Minecraft publication on every OS.
+wiki/** -text
+audit/** -text
+/.gitattributes text eol=lf
+/README.md text eol=lf

@@ -4,7 +4,7 @@
     "amount": 1000,
     "components": {
       "minecraft:potion_contents": {
-        "potion": "irons_spellbooks:instant_mana_four"
+        "potion": "hexcasting:shrink_grid_long"
       },
       "immersiveengineering:potion_bottle_type": "REGULAR"
     }
@@ -14,20 +14,20 @@
       {
         "fluids": "immersiveengineering:potion",
         "components": {
+          "immersiveengineering:potion_bottle_type": "REGULAR",
           "minecraft:potion_contents": {
-            "potion": "irons_spellbooks:instant_mana_three"
-          },
-          "immersiveengineering:potion_bottle_type": "REGULAR"
+            "potion": "hexcasting:enlarge_grid_long"
+          }
         },
         "type": "neoforge:components"
       },
       {
         "fluids": "create:potion",
         "components": {
+          "create:potion_fluid_bottle_type": "regular",
           "minecraft:potion_contents": {
-            "potion": "irons_spellbooks:instant_mana_three"
-          },
-          "create:potion_fluid_bottle_type": "regular"
+            "potion": "hexcasting:enlarge_grid_long"
+          }
         },
         "type": "neoforge:components"
       }
@@ -37,7 +37,7 @@
   },
   "inputs": [
     {
-      "item": "minecraft:amethyst_cluster"
+      "item": "minecraft:fermented_spider_eye"
     }
   ],
   "energy": 6400,

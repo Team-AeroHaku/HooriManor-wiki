@@ -1,14 +1,14 @@
 {
   "results": [
     {
-      "id": "minecraft:iron_ingot",
+      "id": "immersiveengineering:ingot_steel",
       "count": 7
     }
   ],
   "time": 100,
   "energy": 51200,
   "input": {
-    "item": "minecraft:cauldron"
+    "item": "immersiveengineering:armor_steel_leggings"
   },
   "additives": [],
   "specialRecipeType": "recycling",
@@ -22,7 +22,7 @@
     "fractional_outputs": [
       {
         "item": {
-          "id": "minecraft:iron_ingot",
+          "id": "immersiveengineering:ingot_steel",
           "count": 1
         },
         "amount": 7.0

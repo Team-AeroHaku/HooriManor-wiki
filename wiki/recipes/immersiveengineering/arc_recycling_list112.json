@@ -1,20 +1,16 @@
 {
   "results": [
     {
-      "id": "minecraft:copper_ingot",
-      "count": 2
+      "id": "minecraft:copper_ingot"
     },
     {
-      "basePredicate": {
-        "tag": "c:nuggets/copper"
-      },
-      "count": 2
+      "tag": "c:nuggets/copper"
     }
   ],
   "time": 100,
   "energy": 51200,
   "input": {
-    "item": "minecraft:waxed_exposed_cut_copper"
+    "item": "minecraft:exposed_cut_copper_slab"
   },
   "additives": [],
   "specialRecipeType": "recycling",
@@ -31,7 +27,7 @@
           "id": "minecraft:copper_ingot",
           "count": 1
         },
-        "amount": 2.25
+        "amount": 1.125
       }
     ],
     "fractional_total": 1

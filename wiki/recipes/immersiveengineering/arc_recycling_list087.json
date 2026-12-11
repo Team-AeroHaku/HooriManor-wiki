@@ -1,14 +1,13 @@
 {
   "results": [
     {
-      "id": "minecraft:copper_ingot",
-      "count": 5
+      "id": "immersiveengineering:ingot_electrum"
     }
   ],
   "time": 100,
   "energy": 51200,
   "input": {
-    "item": "create:copper_diving_helmet"
+    "item": "immersiveengineering:sheetmetal_electrum"
   },
   "additives": [],
   "specialRecipeType": "recycling",
@@ -22,10 +21,10 @@
     "fractional_outputs": [
       {
         "item": {
-          "id": "minecraft:copper_ingot",
+          "id": "immersiveengineering:ingot_electrum",
           "count": 1
         },
-        "amount": 5.0
+        "amount": 1.0
       }
     ],
     "fractional_total": 1

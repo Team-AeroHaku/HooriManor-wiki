@@ -1,13 +1,13 @@
 {
   "results": [
     {
-      "id": "minecraft:iron_ingot"
+      "tag": "c:nuggets/aluminum"
     }
   ],
   "time": 100,
   "energy": 51200,
   "input": {
-    "item": "slashblade:slashblade_silverbamboo"
+    "item": "immersiveengineering:alu_catwalk"
   },
   "additives": [],
   "specialRecipeType": "recycling",
@@ -21,10 +21,10 @@
     "fractional_outputs": [
       {
         "item": {
-          "id": "minecraft:iron_ingot",
+          "id": "immersiveengineering:ingot_aluminum",
           "count": 1
         },
-        "amount": 1.0
+        "amount": 0.125
       }
     ],
     "fractional_total": 1
